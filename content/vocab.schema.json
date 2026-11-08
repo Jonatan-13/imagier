@@ -1,0 +1,1043 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"type": "object",
+	"properties": {
+		"$schema": {
+			"type": "string"
+		},
+		"theme": {
+			"type": "string",
+			"enum": [
+				"animals",
+				"places",
+				"objects",
+				"people",
+				"actions",
+				"adjectives",
+				"weather"
+			]
+		},
+		"entries": {
+			"type": "array",
+			"items": {
+				"anyOf": [
+					{
+						"type": "object",
+						"properties": {
+							"id": {
+								"type": "string",
+								"pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+							},
+							"level": {
+								"type": "string",
+								"enum": [
+									"a1",
+									"a2"
+								]
+							},
+							"theme": {
+								"type": "string",
+								"enum": [
+									"animals",
+									"places",
+									"objects",
+									"people",
+									"actions",
+									"adjectives",
+									"weather"
+								]
+							},
+							"status": {
+								"type": "string",
+								"enum": [
+									"draft",
+									"reviewed"
+								]
+							},
+							"translations": {
+								"type": "object",
+								"properties": {
+									"es": {
+										"type": "string",
+										"minLength": 1
+									},
+									"en": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"es",
+									"en"
+								],
+								"additionalProperties": false
+							},
+							"definitions": {
+								"type": "object",
+								"properties": {
+									"fr": {
+										"type": "string",
+										"minLength": 1
+									},
+									"es": {
+										"type": "string",
+										"minLength": 1
+									},
+									"en": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"fr",
+									"es",
+									"en"
+								],
+								"additionalProperties": false
+							},
+							"synonyms": {
+								"default": [],
+								"type": "array",
+								"items": {
+									"type": "string",
+									"minLength": 1
+								}
+							},
+							"antonyms": {
+								"default": [],
+								"type": "array",
+								"items": {
+									"type": "string",
+									"minLength": 1
+								}
+							},
+							"images": {
+								"minItems": 1,
+								"type": "array",
+								"items": {
+									"type": "object",
+									"properties": {
+										"alt": {
+											"type": "object",
+											"properties": {
+												"es": {
+													"type": "string",
+													"minLength": 1
+												},
+												"en": {
+													"type": "string",
+													"minLength": 1
+												}
+											},
+											"required": [
+												"es",
+												"en"
+											],
+											"additionalProperties": false
+										}
+									},
+									"required": [
+										"alt"
+									],
+									"additionalProperties": false
+								}
+							},
+							"examples": {
+								"minItems": 1,
+								"type": "array",
+								"items": {
+									"type": "object",
+									"properties": {
+										"fr": {
+											"type": "string",
+											"minLength": 1
+										},
+										"es": {
+											"type": "string",
+											"minLength": 1
+										},
+										"en": {
+											"type": "string",
+											"minLength": 1
+										},
+										"source": {
+											"type": "string",
+											"enum": [
+												"ai",
+												"tatoeba",
+												"manual"
+											]
+										},
+										"tatoebaId": {
+											"type": "integer",
+											"exclusiveMinimum": 0,
+											"maximum": 9007199254740991
+										},
+										"status": {
+											"type": "string",
+											"enum": [
+												"draft",
+												"reviewed"
+											]
+										}
+									},
+									"required": [
+										"fr",
+										"es",
+										"en",
+										"source",
+										"status"
+									],
+									"additionalProperties": false
+								}
+							},
+							"type": {
+								"type": "string",
+								"const": "noun"
+							},
+							"word": {
+								"type": "string",
+								"minLength": 1
+							},
+							"gender": {
+								"type": "string",
+								"enum": [
+									"m",
+									"f",
+									"mf"
+								]
+							},
+							"article": {
+								"type": "string",
+								"enum": [
+									"le",
+									"la",
+									"l'",
+									"les"
+								]
+							},
+							"articles": {
+								"type": "array",
+								"prefixItems": [
+									{
+										"type": "string",
+										"enum": [
+											"le",
+											"l'"
+										]
+									},
+									{
+										"type": "string",
+										"enum": [
+											"la",
+											"l'"
+										]
+									}
+								]
+							},
+							"plural": {
+								"type": "string",
+								"minLength": 1
+							},
+							"feminine": {
+								"type": "object",
+								"properties": {
+									"word": {
+										"type": "string",
+										"minLength": 1
+									},
+									"article": {
+										"type": "string",
+										"enum": [
+											"la",
+											"l'"
+										]
+									},
+									"plural": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"word",
+									"article",
+									"plural"
+								],
+								"additionalProperties": false
+							}
+						},
+						"required": [
+							"id",
+							"level",
+							"theme",
+							"status",
+							"translations",
+							"definitions",
+							"synonyms",
+							"antonyms",
+							"images",
+							"examples",
+							"type",
+							"word",
+							"gender",
+							"plural"
+						],
+						"additionalProperties": false
+					},
+					{
+						"type": "object",
+						"properties": {
+							"id": {
+								"type": "string",
+								"pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+							},
+							"level": {
+								"type": "string",
+								"enum": [
+									"a1",
+									"a2"
+								]
+							},
+							"theme": {
+								"type": "string",
+								"enum": [
+									"animals",
+									"places",
+									"objects",
+									"people",
+									"actions",
+									"adjectives",
+									"weather"
+								]
+							},
+							"status": {
+								"type": "string",
+								"enum": [
+									"draft",
+									"reviewed"
+								]
+							},
+							"translations": {
+								"type": "object",
+								"properties": {
+									"es": {
+										"type": "string",
+										"minLength": 1
+									},
+									"en": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"es",
+									"en"
+								],
+								"additionalProperties": false
+							},
+							"definitions": {
+								"type": "object",
+								"properties": {
+									"fr": {
+										"type": "string",
+										"minLength": 1
+									},
+									"es": {
+										"type": "string",
+										"minLength": 1
+									},
+									"en": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"fr",
+									"es",
+									"en"
+								],
+								"additionalProperties": false
+							},
+							"synonyms": {
+								"default": [],
+								"type": "array",
+								"items": {
+									"type": "string",
+									"minLength": 1
+								}
+							},
+							"antonyms": {
+								"default": [],
+								"type": "array",
+								"items": {
+									"type": "string",
+									"minLength": 1
+								}
+							},
+							"images": {
+								"minItems": 1,
+								"type": "array",
+								"items": {
+									"type": "object",
+									"properties": {
+										"alt": {
+											"type": "object",
+											"properties": {
+												"es": {
+													"type": "string",
+													"minLength": 1
+												},
+												"en": {
+													"type": "string",
+													"minLength": 1
+												}
+											},
+											"required": [
+												"es",
+												"en"
+											],
+											"additionalProperties": false
+										}
+									},
+									"required": [
+										"alt"
+									],
+									"additionalProperties": false
+								}
+							},
+							"examples": {
+								"minItems": 1,
+								"type": "array",
+								"items": {
+									"type": "object",
+									"properties": {
+										"fr": {
+											"type": "string",
+											"minLength": 1
+										},
+										"es": {
+											"type": "string",
+											"minLength": 1
+										},
+										"en": {
+											"type": "string",
+											"minLength": 1
+										},
+										"source": {
+											"type": "string",
+											"enum": [
+												"ai",
+												"tatoeba",
+												"manual"
+											]
+										},
+										"tatoebaId": {
+											"type": "integer",
+											"exclusiveMinimum": 0,
+											"maximum": 9007199254740991
+										},
+										"status": {
+											"type": "string",
+											"enum": [
+												"draft",
+												"reviewed"
+											]
+										}
+									},
+									"required": [
+										"fr",
+										"es",
+										"en",
+										"source",
+										"status"
+									],
+									"additionalProperties": false
+								}
+							},
+							"type": {
+								"type": "string",
+								"const": "verb"
+							},
+							"word": {
+								"type": "string",
+								"minLength": 1
+							},
+							"group": {
+								"anyOf": [
+									{
+										"type": "number",
+										"const": 1
+									},
+									{
+										"type": "number",
+										"const": 2
+									},
+									{
+										"type": "number",
+										"const": 3
+									}
+								]
+							},
+							"auxiliary": {
+								"type": "string",
+								"enum": [
+									"avoir",
+									"être"
+								]
+							},
+							"participle": {
+								"type": "string",
+								"minLength": 1
+							},
+							"reflexive": {
+								"type": "boolean"
+							},
+							"present": {
+								"type": "object",
+								"properties": {
+									"je": {
+										"type": "string",
+										"minLength": 1
+									},
+									"tu": {
+										"type": "string",
+										"minLength": 1
+									},
+									"il": {
+										"type": "string",
+										"minLength": 1
+									},
+									"nous": {
+										"type": "string",
+										"minLength": 1
+									},
+									"vous": {
+										"type": "string",
+										"minLength": 1
+									},
+									"ils": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"je",
+									"tu",
+									"il",
+									"nous",
+									"vous",
+									"ils"
+								],
+								"additionalProperties": false
+							}
+						},
+						"required": [
+							"id",
+							"level",
+							"theme",
+							"status",
+							"translations",
+							"definitions",
+							"synonyms",
+							"antonyms",
+							"images",
+							"examples",
+							"type",
+							"word",
+							"group",
+							"auxiliary",
+							"participle",
+							"present"
+						],
+						"additionalProperties": false
+					},
+					{
+						"type": "object",
+						"properties": {
+							"id": {
+								"type": "string",
+								"pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+							},
+							"level": {
+								"type": "string",
+								"enum": [
+									"a1",
+									"a2"
+								]
+							},
+							"theme": {
+								"type": "string",
+								"enum": [
+									"animals",
+									"places",
+									"objects",
+									"people",
+									"actions",
+									"adjectives",
+									"weather"
+								]
+							},
+							"status": {
+								"type": "string",
+								"enum": [
+									"draft",
+									"reviewed"
+								]
+							},
+							"translations": {
+								"type": "object",
+								"properties": {
+									"es": {
+										"type": "string",
+										"minLength": 1
+									},
+									"en": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"es",
+									"en"
+								],
+								"additionalProperties": false
+							},
+							"definitions": {
+								"type": "object",
+								"properties": {
+									"fr": {
+										"type": "string",
+										"minLength": 1
+									},
+									"es": {
+										"type": "string",
+										"minLength": 1
+									},
+									"en": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"fr",
+									"es",
+									"en"
+								],
+								"additionalProperties": false
+							},
+							"synonyms": {
+								"default": [],
+								"type": "array",
+								"items": {
+									"type": "string",
+									"minLength": 1
+								}
+							},
+							"antonyms": {
+								"default": [],
+								"type": "array",
+								"items": {
+									"type": "string",
+									"minLength": 1
+								}
+							},
+							"images": {
+								"minItems": 1,
+								"type": "array",
+								"items": {
+									"type": "object",
+									"properties": {
+										"alt": {
+											"type": "object",
+											"properties": {
+												"es": {
+													"type": "string",
+													"minLength": 1
+												},
+												"en": {
+													"type": "string",
+													"minLength": 1
+												}
+											},
+											"required": [
+												"es",
+												"en"
+											],
+											"additionalProperties": false
+										}
+									},
+									"required": [
+										"alt"
+									],
+									"additionalProperties": false
+								}
+							},
+							"examples": {
+								"minItems": 1,
+								"type": "array",
+								"items": {
+									"type": "object",
+									"properties": {
+										"fr": {
+											"type": "string",
+											"minLength": 1
+										},
+										"es": {
+											"type": "string",
+											"minLength": 1
+										},
+										"en": {
+											"type": "string",
+											"minLength": 1
+										},
+										"source": {
+											"type": "string",
+											"enum": [
+												"ai",
+												"tatoeba",
+												"manual"
+											]
+										},
+										"tatoebaId": {
+											"type": "integer",
+											"exclusiveMinimum": 0,
+											"maximum": 9007199254740991
+										},
+										"status": {
+											"type": "string",
+											"enum": [
+												"draft",
+												"reviewed"
+											]
+										}
+									},
+									"required": [
+										"fr",
+										"es",
+										"en",
+										"source",
+										"status"
+									],
+									"additionalProperties": false
+								}
+							},
+							"type": {
+								"type": "string",
+								"const": "adjective"
+							},
+							"word": {
+								"type": "string",
+								"minLength": 1
+							},
+							"forms": {
+								"type": "object",
+								"properties": {
+									"m": {
+										"type": "string",
+										"minLength": 1
+									},
+									"f": {
+										"type": "string",
+										"minLength": 1
+									},
+									"mp": {
+										"type": "string",
+										"minLength": 1
+									},
+									"fp": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"m",
+									"f",
+									"mp",
+									"fp"
+								],
+								"additionalProperties": false
+							}
+						},
+						"required": [
+							"id",
+							"level",
+							"theme",
+							"status",
+							"translations",
+							"definitions",
+							"synonyms",
+							"antonyms",
+							"images",
+							"examples",
+							"type",
+							"word",
+							"forms"
+						],
+						"additionalProperties": false
+					},
+					{
+						"type": "object",
+						"properties": {
+							"id": {
+								"type": "string",
+								"pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+							},
+							"level": {
+								"type": "string",
+								"enum": [
+									"a1",
+									"a2"
+								]
+							},
+							"theme": {
+								"type": "string",
+								"enum": [
+									"animals",
+									"places",
+									"objects",
+									"people",
+									"actions",
+									"adjectives",
+									"weather"
+								]
+							},
+							"status": {
+								"type": "string",
+								"enum": [
+									"draft",
+									"reviewed"
+								]
+							},
+							"translations": {
+								"type": "object",
+								"properties": {
+									"es": {
+										"type": "string",
+										"minLength": 1
+									},
+									"en": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"es",
+									"en"
+								],
+								"additionalProperties": false
+							},
+							"definitions": {
+								"type": "object",
+								"properties": {
+									"fr": {
+										"type": "string",
+										"minLength": 1
+									},
+									"es": {
+										"type": "string",
+										"minLength": 1
+									},
+									"en": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"fr",
+									"es",
+									"en"
+								],
+								"additionalProperties": false
+							},
+							"synonyms": {
+								"default": [],
+								"type": "array",
+								"items": {
+									"type": "string",
+									"minLength": 1
+								}
+							},
+							"antonyms": {
+								"default": [],
+								"type": "array",
+								"items": {
+									"type": "string",
+									"minLength": 1
+								}
+							},
+							"images": {
+								"minItems": 1,
+								"type": "array",
+								"items": {
+									"type": "object",
+									"properties": {
+										"alt": {
+											"type": "object",
+											"properties": {
+												"es": {
+													"type": "string",
+													"minLength": 1
+												},
+												"en": {
+													"type": "string",
+													"minLength": 1
+												}
+											},
+											"required": [
+												"es",
+												"en"
+											],
+											"additionalProperties": false
+										}
+									},
+									"required": [
+										"alt"
+									],
+									"additionalProperties": false
+								}
+							},
+							"examples": {
+								"minItems": 1,
+								"type": "array",
+								"items": {
+									"type": "object",
+									"properties": {
+										"fr": {
+											"type": "string",
+											"minLength": 1
+										},
+										"es": {
+											"type": "string",
+											"minLength": 1
+										},
+										"en": {
+											"type": "string",
+											"minLength": 1
+										},
+										"source": {
+											"type": "string",
+											"enum": [
+												"ai",
+												"tatoeba",
+												"manual"
+											]
+										},
+										"tatoebaId": {
+											"type": "integer",
+											"exclusiveMinimum": 0,
+											"maximum": 9007199254740991
+										},
+										"status": {
+											"type": "string",
+											"enum": [
+												"draft",
+												"reviewed"
+											]
+										}
+									},
+									"required": [
+										"fr",
+										"es",
+										"en",
+										"source",
+										"status"
+									],
+									"additionalProperties": false
+								}
+							},
+							"type": {
+								"type": "string",
+								"const": "phrase"
+							},
+							"word": {
+								"type": "string",
+								"minLength": 1
+							},
+							"grammar": {
+								"anyOf": [
+									{
+										"type": "object",
+										"properties": {
+											"kind": {
+												"type": "string",
+												"const": "nounPhrase"
+											},
+											"gender": {
+												"type": "string",
+												"enum": [
+													"m",
+													"f"
+												]
+											},
+											"number": {
+												"type": "string",
+												"enum": [
+													"singular",
+													"plural"
+												]
+											},
+											"article": {
+												"type": "string",
+												"enum": [
+													"le",
+													"la",
+													"l'",
+													"les"
+												]
+											},
+											"plural": {
+												"type": "string",
+												"minLength": 1
+											}
+										},
+										"required": [
+											"kind",
+											"gender",
+											"number",
+											"article"
+										],
+										"additionalProperties": false
+									},
+									{
+										"type": "object",
+										"properties": {
+											"kind": {
+												"type": "string",
+												"const": "fixed"
+											}
+										},
+										"required": [
+											"kind"
+										],
+										"additionalProperties": false
+									}
+								]
+							}
+						},
+						"required": [
+							"id",
+							"level",
+							"theme",
+							"status",
+							"translations",
+							"definitions",
+							"synonyms",
+							"antonyms",
+							"images",
+							"examples",
+							"type",
+							"word",
+							"grammar"
+						],
+						"additionalProperties": false
+					}
+				]
+			}
+		}
+	},
+	"required": [
+		"theme",
+		"entries"
+	],
+	"additionalProperties": false
+}

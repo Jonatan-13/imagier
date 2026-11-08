@@ -1,0 +1,121 @@
+/* Estilos globales: variables, base y los colores de género.
+   Los colores son provisionales (la paleta final se decide al ver el diseño). */
+
+:root {
+	--bg: #faf8f5;
+	--surface: #ffffff;
+	--surface-2: #f2efe9;
+	--text: #1f2430;
+	--muted: #646b7a;
+	--border: #e4e0d8;
+	--accent: #1f4fd8;
+	--accent-contrast: #ffffff;
+
+	/* Género: nunca se usa el color solo; siempre va acompañado del artículo. */
+	--m: #2b6bd9;
+	--f: #d6336c;
+	--mf: #7a4fd6;
+
+	--radius: 14px;
+	--shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 4px 14px rgb(0 0 0 / 0.05);
+	--font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+	--font-word: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+	--content: 68rem;
+
+	color-scheme: light dark;
+
+	@media (prefers-color-scheme: dark) {
+		--bg: #14161c;
+		--surface: #1d2028;
+		--surface-2: #262a35;
+		--text: #eceef3;
+		--muted: #9aa2b4;
+		--border: #333847;
+		--accent: #7fa2ff;
+		--accent-contrast: #0e1220;
+		--m: #7aa7ff;
+		--f: #ff7aa8;
+		--mf: #b79bff;
+		--shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 4px 14px rgb(0 0 0 / 0.3);
+	}
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font-family: var(--font);
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+	line-height: 1.2;
+	margin: 0;
+}
+
+a {
+	color: var(--accent);
+}
+
+button {
+	font: inherit;
+	color: inherit;
+}
+
+:focus-visible {
+	outline: 3px solid var(--accent);
+	outline-offset: 2px;
+}
+
+.container {
+	width: min(100% - 2rem, var(--content));
+	margin-inline: auto;
+}
+
+/* Palabra francesa: artículo (con color de género) + palabra. */
+.word {
+	font-family: var(--font-word);
+}
+
+.art {
+	font-weight: 700;
+
+	&.m {
+		color: var(--m);
+	}
+	&.f {
+		color: var(--f);
+	}
+	&.mf {
+		color: var(--mf);
+	}
+}
+
+.chip {
+	display: inline-block;
+	padding: 0.1rem 0.6rem;
+	border-radius: 999px;
+	background: var(--surface-2);
+	border: 1px solid var(--border);
+	font-size: 0.8rem;
+	color: var(--muted);
+	white-space: nowrap;
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}

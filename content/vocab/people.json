@@ -1,0 +1,358 @@
+{
+	"theme": "people",
+	"entries": [
+		{
+			"id": "eleve",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "élève",
+			"gender": "mf",
+			"articles": [
+				"l'",
+				"l'"
+			],
+			"plural": "élèves",
+			"translations": {
+				"es": "alumno / alumna",
+				"en": "pupil"
+			},
+			"definitions": {
+				"fr": "Personne qui apprend à l'école.",
+				"es": "Persona que aprende en la escuela.",
+				"en": "A person who learns at school."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una alumna en su pupitre",
+						"en": "A pupil at her desk"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'élève écoute le professeur.",
+					"es": "El alumno escucha al profesor.",
+					"en": "The pupil listens to the teacher.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette élève est très gentille.",
+					"es": "Esta alumna es muy amable.",
+					"en": "This pupil is very kind.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "professeur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "professeur",
+			"gender": "m",
+			"article": "le",
+			"plural": "professeurs",
+			"feminine": {
+				"word": "professeure",
+				"article": "la",
+				"plural": "professeures"
+			},
+			"translations": {
+				"es": "profesor",
+				"en": "teacher"
+			},
+			"definitions": {
+				"fr": "Personne qui enseigne à l'école.",
+				"es": "Persona que enseña en la escuela.",
+				"en": "A person who teaches at school."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Un profesor frente a una pizarra",
+						"en": "A teacher in front of a board"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le professeur explique la leçon.",
+					"es": "El profesor explica la lección.",
+					"en": "The teacher explains the lesson.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Notre professeure est très gentille.",
+					"es": "Nuestra profesora es muy amable.",
+					"en": "Our teacher is very kind.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "boulanger",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "boulanger",
+			"gender": "m",
+			"article": "le",
+			"plural": "boulangers",
+			"feminine": {
+				"word": "boulangère",
+				"article": "la",
+				"plural": "boulangères"
+			},
+			"translations": {
+				"es": "panadero",
+				"en": "baker"
+			},
+			"definitions": {
+				"fr": "Personne qui fait et vend du pain.",
+				"es": "Persona que hace y vende pan.",
+				"en": "A person who makes and sells bread."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Un panadero con pan recién hecho",
+						"en": "A baker with freshly baked bread"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le boulanger fait du pain tôt le matin.",
+					"es": "El panadero hace pan temprano por la mañana.",
+					"en": "The baker makes bread early in the morning.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La boulangère me donne une baguette.",
+					"es": "La panadera me da una baguette.",
+					"en": "The baker gives me a baguette.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "enfant",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "enfant",
+			"gender": "mf",
+			"articles": [
+				"l'",
+				"l'"
+			],
+			"plural": "enfants",
+			"translations": {
+				"es": "niño / niña",
+				"en": "child"
+			},
+			"definitions": {
+				"fr": "Personne jeune qui n'est pas encore adulte.",
+				"es": "Persona joven que todavía no es adulta.",
+				"en": "A young person who is not yet an adult."
+			},
+			"synonyms": [],
+			"antonyms": [
+				"adulte"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Un niño jugando en un jardín",
+						"en": "A child playing in a garden"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'enfant joue dans le jardin.",
+					"es": "El niño juega en el jardín.",
+					"en": "The child is playing in the garden.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette enfant a six ans.",
+					"es": "Esta niña tiene seis años.",
+					"en": "This child is six years old.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ami",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "ami",
+			"gender": "m",
+			"article": "l'",
+			"plural": "amis",
+			"feminine": {
+				"word": "amie",
+				"article": "l'",
+				"plural": "amies"
+			},
+			"translations": {
+				"es": "amigo",
+				"en": "friend"
+			},
+			"definitions": {
+				"fr": "Personne qu'on aime bien et avec qui on passe du temps.",
+				"es": "Persona a la que queremos y con la que pasamos tiempo.",
+				"en": "A person you like and spend time with."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Dos amigos charlando en un banco",
+						"en": "Two friends chatting on a bench"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon ami habite à Paris.",
+					"es": "Mi amigo vive en París.",
+					"en": "My friend lives in Paris.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon amie vient à la maison ce soir.",
+					"es": "Mi amiga viene a casa esta noche.",
+					"en": "My friend is coming to the house tonight.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "voisin",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "voisin",
+			"gender": "m",
+			"article": "le",
+			"plural": "voisins",
+			"feminine": {
+				"word": "voisine",
+				"article": "la",
+				"plural": "voisines"
+			},
+			"translations": {
+				"es": "vecino",
+				"en": "neighbour"
+			},
+			"definitions": {
+				"fr": "Personne qui habite près de chez nous.",
+				"es": "Persona que vive cerca de nuestra casa.",
+				"en": "A person who lives near our home."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Dos vecinos saludándose sobre una valla",
+						"en": "Two neighbours greeting each other over a fence"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon voisin a un grand chien.",
+					"es": "Mi vecino tiene un perro grande.",
+					"en": "My neighbour has a big dog.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La voisine arrose ses fleurs.",
+					"es": "La vecina riega sus flores.",
+					"en": "The neighbour is watering her flowers.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "medecin",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "médecin",
+			"gender": "mf",
+			"articles": [
+				"le",
+				"la"
+			],
+			"plural": "médecins",
+			"translations": {
+				"es": "médico / médica",
+				"en": "doctor"
+			},
+			"definitions": {
+				"fr": "Personne qui soigne les malades.",
+				"es": "Persona que cuida a los enfermos.",
+				"en": "A person who treats sick people."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Un médico con una bata blanca",
+						"en": "A doctor in a white coat"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le médecin examine le malade.",
+					"es": "El médico examina al enfermo.",
+					"en": "The doctor examines the patient.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma mère est médecin.",
+					"es": "Mi madre es médica.",
+					"en": "My mother is a doctor.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

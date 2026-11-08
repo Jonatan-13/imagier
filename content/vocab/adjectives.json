@@ -1,0 +1,316 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "adjectives",
+	"entries": [
+		{
+			"id": "grand",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "grand",
+			"forms": {
+				"m": "grand",
+				"f": "grande",
+				"mp": "grands",
+				"fp": "grandes"
+			},
+			"translations": {
+				"es": "grande, alto",
+				"en": "big, tall"
+			},
+			"definitions": {
+				"fr": "Qui a beaucoup de hauteur ou de taille.",
+				"es": "Que tiene mucha altura o tamaño.",
+				"en": "Having a lot of height or size."
+			},
+			"synonyms": [],
+			"antonyms": [
+				"petit"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Un edificio grande junto a uno pequeño",
+						"en": "A big building next to a small one"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cette maison est très grande.",
+					"es": "Esta casa es muy grande.",
+					"en": "This house is very big.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon frère est grand.",
+					"es": "Mi hermano es alto.",
+					"en": "My brother is tall.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "petit",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "petit",
+			"forms": {
+				"m": "petit",
+				"f": "petite",
+				"mp": "petits",
+				"fp": "petites"
+			},
+			"translations": {
+				"es": "pequeño",
+				"en": "small"
+			},
+			"definitions": {
+				"fr": "Qui a peu de hauteur ou de taille.",
+				"es": "Que tiene poca altura o tamaño.",
+				"en": "Having little height or size."
+			},
+			"synonyms": [],
+			"antonyms": [
+				"grand"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Un objeto pequeño en la palma de una mano",
+						"en": "A small object in the palm of a hand"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai un petit chat.",
+					"es": "Tengo un gato pequeño.",
+					"en": "I have a small cat.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La petite fille joue au parc.",
+					"es": "La niña pequeña juega en el parque.",
+					"en": "The little girl plays in the park.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "content",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "content",
+			"forms": {
+				"m": "content",
+				"f": "contente",
+				"mp": "contents",
+				"fp": "contentes"
+			},
+			"translations": {
+				"es": "contento",
+				"en": "happy, pleased"
+			},
+			"definitions": {
+				"fr": "Qui est satisfait et qui se sent bien.",
+				"es": "Que está satisfecho y se siente bien.",
+				"en": "Satisfied and feeling good."
+			},
+			"synonyms": [
+				"heureux"
+			],
+			"antonyms": [
+				"triste"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Una persona sonriendo con un regalo",
+						"en": "A smiling person holding a gift"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis content de te voir.",
+					"es": "Estoy contento de verte.",
+					"en": "I am happy to see you.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est contente de son cadeau.",
+					"es": "Ella está contenta con su regalo.",
+					"en": "She is pleased with her gift.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "froid",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "froid",
+			"forms": {
+				"m": "froid",
+				"f": "froide",
+				"mp": "froids",
+				"fp": "froides"
+			},
+			"translations": {
+				"es": "frío",
+				"en": "cold"
+			},
+			"definitions": {
+				"fr": "Qui a une température basse.",
+				"es": "Que tiene una temperatura baja.",
+				"en": "Having a low temperature."
+			},
+			"synonyms": [],
+			"antonyms": [
+				"chaud"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Una persona con bufanda en la nieve",
+						"en": "A person wearing a scarf in the snow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'eau est froide.",
+					"es": "El agua está fría.",
+					"en": "The water is cold.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon café est froid.",
+					"es": "Mi café está frío.",
+					"en": "My coffee is cold.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chaud",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "chaud",
+			"forms": {
+				"m": "chaud",
+				"f": "chaude",
+				"mp": "chauds",
+				"fp": "chaudes"
+			},
+			"translations": {
+				"es": "caliente",
+				"en": "hot, warm"
+			},
+			"definitions": {
+				"fr": "Qui a une température élevée.",
+				"es": "Que tiene una temperatura alta.",
+				"en": "Having a high temperature."
+			},
+			"synonyms": [],
+			"antonyms": [
+				"froid"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Una taza de té humeante",
+						"en": "A steaming cup of tea"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le thé est très chaud.",
+					"es": "El té está muy caliente.",
+					"en": "The tea is very hot.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'aime la soupe chaude.",
+					"es": "Me gusta la sopa caliente.",
+					"en": "I like hot soup.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "heureux",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "heureux",
+			"forms": {
+				"m": "heureux",
+				"f": "heureuse",
+				"mp": "heureux",
+				"fp": "heureuses"
+			},
+			"translations": {
+				"es": "feliz",
+				"en": "happy"
+			},
+			"definitions": {
+				"fr": "Qui est très content et se sent bien dans sa vie.",
+				"es": "Que está muy contento y se siente bien en su vida.",
+				"en": "Very pleased and feeling good about life."
+			},
+			"synonyms": [
+				"content"
+			],
+			"antonyms": [
+				"triste"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Una familia sonriendo",
+						"en": "A smiling family"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ils sont heureux ensemble.",
+					"es": "Ellos son felices juntos.",
+					"en": "They are happy together.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est heureuse à Paris.",
+					"es": "Ella es feliz en París.",
+					"en": "She is happy in Paris.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

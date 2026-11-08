@@ -1,0 +1,422 @@
+{
+	"theme": "objects",
+	"entries": [
+		{
+			"id": "lunettes-de-soleil",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "lunettes de soleil",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "gafas de sol",
+				"en": "sunglasses"
+			},
+			"definitions": {
+				"fr": "Lunettes foncées qu'on porte quand il y a beaucoup de soleil.",
+				"es": "Gafas oscuras que se usan cuando hay mucho sol.",
+				"en": "Dark glasses worn when it is very sunny."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Unas gafas de sol sobre una mesa",
+						"en": "Sunglasses on a table"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets mes lunettes de soleil.",
+					"es": "Me pongo las gafas de sol.",
+					"en": "I put on my sunglasses.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a perdu ses lunettes de soleil.",
+					"es": "Ella perdió sus gafas de sol.",
+					"en": "She lost her sunglasses.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "table",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "table",
+			"gender": "f",
+			"article": "la",
+			"plural": "tables",
+			"translations": {
+				"es": "mesa",
+				"en": "table"
+			},
+			"definitions": {
+				"fr": "Meuble avec un plateau et des pieds où on mange ou travaille.",
+				"es": "Mueble con una superficie plana y patas donde se come o se trabaja.",
+				"en": "A piece of furniture with a flat top and legs where people eat or work."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una mesa de madera con platos",
+						"en": "A wooden table with plates"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le repas est sur la table.",
+					"es": "La comida está en la mesa.",
+					"en": "The meal is on the table.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous mettons la table pour le dîner.",
+					"es": "Ponemos la mesa para la cena.",
+					"en": "We set the table for dinner.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chaise",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "chaise",
+			"gender": "f",
+			"article": "la",
+			"plural": "chaises",
+			"translations": {
+				"es": "silla",
+				"en": "chair"
+			},
+			"definitions": {
+				"fr": "Meuble avec un dossier sur lequel on s'assoit.",
+				"es": "Mueble con respaldo en el que uno se sienta.",
+				"en": "A piece of furniture with a back that you sit on."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una silla de madera",
+						"en": "A wooden chair"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Assieds-toi sur cette chaise.",
+					"es": "Siéntate en esta silla.",
+					"en": "Sit on this chair.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a quatre chaises autour de la table.",
+					"es": "Hay cuatro sillas alrededor de la mesa.",
+					"en": "There are four chairs around the table.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "livre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "livre",
+			"gender": "m",
+			"article": "le",
+			"plural": "livres",
+			"translations": {
+				"es": "libro",
+				"en": "book"
+			},
+			"definitions": {
+				"fr": "Objet avec des pages qu'on lit.",
+				"es": "Objeto con páginas que se lee.",
+				"en": "An object with pages that you read."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Un libro abierto sobre una mesa",
+						"en": "An open book on a table"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lis un livre intéressant.",
+					"es": "Leo un libro interesante.",
+					"en": "I am reading an interesting book.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce livre est sur la table.",
+					"es": "Este libro está sobre la mesa.",
+					"en": "This book is on the table.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cle",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "clé",
+			"gender": "f",
+			"article": "la",
+			"plural": "clés",
+			"translations": {
+				"es": "llave",
+				"en": "key"
+			},
+			"definitions": {
+				"fr": "Petit objet en métal qui ouvre une porte.",
+				"es": "Objeto pequeño de metal que abre una puerta.",
+				"en": "A small metal object that opens a door."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una llave de metal sobre una mesa",
+						"en": "A metal key on a table"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Où est ma clé ?",
+					"es": "¿Dónde está mi llave?",
+					"en": "Where is my key?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle ferme la porte avec la clé.",
+					"es": "Ella cierra la puerta con la llave.",
+					"en": "She locks the door with the key.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sac",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "sac",
+			"gender": "m",
+			"article": "le",
+			"plural": "sacs",
+			"translations": {
+				"es": "bolso",
+				"en": "bag"
+			},
+			"definitions": {
+				"fr": "Objet dans lequel on met ses affaires pour les porter.",
+				"es": "Objeto en el que se llevan las cosas.",
+				"en": "An object you put your things in to carry them."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Un bolso marrón sobre una silla",
+						"en": "A brown bag on a chair"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon sac est très lourd.",
+					"es": "Mi bolso pesa mucho.",
+					"en": "My bag is very heavy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle met son livre dans son sac.",
+					"es": "Ella mete su libro en su bolso.",
+					"en": "She puts her book in her bag.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "telephone",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "téléphone",
+			"gender": "m",
+			"article": "le",
+			"plural": "téléphones",
+			"translations": {
+				"es": "teléfono",
+				"en": "phone"
+			},
+			"definitions": {
+				"fr": "Appareil qu'on utilise pour parler avec quelqu'un à distance.",
+				"es": "Aparato que se usa para hablar con alguien a distancia.",
+				"en": "A device you use to talk to someone far away."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Un teléfono móvil sobre una mesa",
+						"en": "A mobile phone on a table"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon téléphone est sur la table.",
+					"es": "Mi teléfono está en la mesa.",
+					"en": "My phone is on the table.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je parle avec ma mère au téléphone.",
+					"es": "Hablo con mi madre por teléfono.",
+					"en": "I talk to my mother on the phone.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "parapluie",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "parapluie",
+			"gender": "m",
+			"article": "le",
+			"plural": "parapluies",
+			"translations": {
+				"es": "paraguas",
+				"en": "umbrella"
+			},
+			"definitions": {
+				"fr": "Objet qu'on ouvre au-dessus de sa tête quand il pleut.",
+				"es": "Objeto que se abre sobre la cabeza cuando llueve.",
+				"en": "An object you open above your head when it rains."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Un paraguas rojo abierto bajo la lluvia",
+						"en": "An open red umbrella in the rain"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Prends un parapluie, il pleut !",
+					"es": "¡Coge un paraguas, está lloviendo!",
+					"en": "Take an umbrella, it's raining!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon parapluie est rouge.",
+					"es": "Mi paraguas es rojo.",
+					"en": "My umbrella is red.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bouteille",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "bouteille",
+			"gender": "f",
+			"article": "la",
+			"plural": "bouteilles",
+			"translations": {
+				"es": "botella",
+				"en": "bottle"
+			},
+			"definitions": {
+				"fr": "Récipient avec un col étroit pour mettre de l'eau ou une autre boisson.",
+				"es": "Recipiente de cuello estrecho para agua u otra bebida.",
+				"en": "A container with a narrow neck for water or another drink."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una botella de agua sobre una mesa",
+						"en": "A water bottle on a table"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'achète une bouteille d'eau.",
+					"es": "Compro una botella de agua.",
+					"en": "I buy a bottle of water.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La bouteille est vide.",
+					"es": "La botella está vacía.",
+					"en": "The bottle is empty.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

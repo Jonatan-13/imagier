@@ -1,0 +1,374 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "places",
+	"entries": [
+		{
+			"id": "maison",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "maison",
+			"gender": "f",
+			"article": "la",
+			"plural": "maisons",
+			"translations": {
+				"es": "casa",
+				"en": "house"
+			},
+			"definitions": {
+				"fr": "Bâtiment où une famille habite.",
+				"es": "Edificio donde vive una familia.",
+				"en": "A building where a family lives."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una casa con jardín",
+						"en": "A house with a garden"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma maison est près de l'école.",
+					"es": "Mi casa está cerca de la escuela.",
+					"en": "My house is near the school.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous rentrons à la maison.",
+					"es": "Volvemos a casa.",
+					"en": "We are going home.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ecole",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "école",
+			"gender": "f",
+			"article": "l'",
+			"plural": "écoles",
+			"translations": {
+				"es": "escuela",
+				"en": "school"
+			},
+			"definitions": {
+				"fr": "Lieu où les enfants apprennent avec un professeur.",
+				"es": "Lugar donde los niños aprenden con un profesor.",
+				"en": "A place where children learn with a teacher."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una escuela con un patio",
+						"en": "A school with a playground"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les enfants vont à l'école à pied.",
+					"es": "Los niños van a la escuela a pie.",
+					"en": "The children walk to school.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'école commence à huit heures.",
+					"es": "La escuela empieza a las ocho.",
+					"en": "School starts at eight o'clock.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "parc",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "parc",
+			"gender": "m",
+			"article": "le",
+			"plural": "parcs",
+			"translations": {
+				"es": "parque",
+				"en": "park"
+			},
+			"definitions": {
+				"fr": "Grand jardin public avec des arbres où on se promène.",
+				"es": "Jardín público grande con árboles donde se pasea.",
+				"en": "A large public garden with trees where people go for walks."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Un parque con árboles y un camino",
+						"en": "A park with trees and a path"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous jouons au ballon dans le parc.",
+					"es": "Jugamos a la pelota en el parque.",
+					"en": "We play ball in the park.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a un lac dans le parc.",
+					"es": "Hay un lago en el parque.",
+					"en": "There is a lake in the park.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "plage",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "plage",
+			"gender": "f",
+			"article": "la",
+			"plural": "plages",
+			"translations": {
+				"es": "playa",
+				"en": "beach"
+			},
+			"definitions": {
+				"fr": "Endroit au bord de la mer avec du sable.",
+				"es": "Lugar junto al mar con arena.",
+				"en": "A place by the sea with sand."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una playa de arena junto al mar",
+						"en": "A sandy beach by the sea"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous allons à la plage en été.",
+					"es": "Vamos a la playa en verano.",
+					"en": "We go to the beach in summer.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a beaucoup de monde sur la plage.",
+					"es": "Hay mucha gente en la playa.",
+					"en": "There are lots of people on the beach.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "marche",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "marché",
+			"gender": "m",
+			"article": "le",
+			"plural": "marchés",
+			"translations": {
+				"es": "mercado",
+				"en": "market"
+			},
+			"definitions": {
+				"fr": "Endroit où on achète des fruits, des légumes et d'autres produits.",
+				"es": "Lugar donde se compran frutas, verduras y otros productos.",
+				"en": "A place where people buy fruit, vegetables and other products."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Un puesto de frutas y verduras en un mercado",
+						"en": "A fruit and vegetable stall at a market"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vais au marché le samedi.",
+					"es": "Voy al mercado los sábados.",
+					"en": "I go to the market on Saturdays.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les légumes du marché sont frais.",
+					"es": "Las verduras del mercado son frescas.",
+					"en": "The vegetables from the market are fresh.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "gare",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "gare",
+			"gender": "f",
+			"article": "la",
+			"plural": "gares",
+			"translations": {
+				"es": "estación de tren",
+				"en": "train station"
+			},
+			"definitions": {
+				"fr": "Lieu où on prend le train.",
+				"es": "Lugar donde se toma el tren.",
+				"en": "A place where you catch the train."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una estación de tren con un tren en el andén",
+						"en": "A train station with a train at the platform"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le train arrive à la gare à midi.",
+					"es": "El tren llega a la estación al mediodía.",
+					"en": "The train arrives at the station at noon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je t'attends devant la gare.",
+					"es": "Te espero delante de la estación.",
+					"en": "I'll wait for you in front of the station.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "boulangerie",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "boulangerie",
+			"gender": "f",
+			"article": "la",
+			"plural": "boulangeries",
+			"translations": {
+				"es": "panadería",
+				"en": "bakery"
+			},
+			"definitions": {
+				"fr": "Magasin où on achète du pain et des gâteaux.",
+				"es": "Tienda donde se compra pan y pasteles.",
+				"en": "A shop where you buy bread and cakes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una panadería con panes en el escaparate",
+						"en": "A bakery with loaves in the window"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'achète une baguette à la boulangerie.",
+					"es": "Compro una baguette en la panadería.",
+					"en": "I buy a baguette at the bakery.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La boulangerie ouvre à sept heures.",
+					"es": "La panadería abre a las siete.",
+					"en": "The bakery opens at seven o'clock.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "hopital",
+			"type": "noun",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "hôpital",
+			"gender": "m",
+			"article": "l'",
+			"plural": "hôpitaux",
+			"translations": {
+				"es": "hospital",
+				"en": "hospital"
+			},
+			"definitions": {
+				"fr": "Lieu où les médecins soignent les malades.",
+				"es": "Lugar donde los médicos cuidan a los enfermos.",
+				"en": "A place where doctors treat sick people."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Un hospital con una entrada",
+						"en": "A hospital with an entrance"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma sœur travaille à l'hôpital.",
+					"es": "Mi hermana trabaja en el hospital.",
+					"en": "My sister works at the hospital.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'hôpital est à côté de la gare.",
+					"es": "El hospital está al lado de la estación.",
+					"en": "The hospital is next to the station.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

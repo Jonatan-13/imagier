@@ -1,0 +1,499 @@
+{
+	"theme": "actions",
+	"entries": [
+		{
+			"id": "aller",
+			"type": "verb",
+			"level": "a1",
+			"theme": "actions",
+			"status": "draft",
+			"word": "aller",
+			"group": 3,
+			"auxiliary": "être",
+			"participle": "allé",
+			"present": {
+				"je": "vais",
+				"tu": "vas",
+				"il": "va",
+				"nous": "allons",
+				"vous": "allez",
+				"ils": "vont"
+			},
+			"translations": {
+				"es": "ir",
+				"en": "to go"
+			},
+			"definitions": {
+				"fr": "Se déplacer d'un endroit à un autre.",
+				"es": "Moverse de un lugar a otro.",
+				"en": "To move from one place to another."
+			},
+			"synonyms": [],
+			"antonyms": [
+				"venir"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Una persona caminando hacia una puerta",
+						"en": "A person walking toward a door"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vais à l'école.",
+					"es": "Voy a la escuela.",
+					"en": "I go to school.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous allons au marché.",
+					"es": "Vamos al mercado.",
+					"en": "We are going to the market.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "manger",
+			"type": "verb",
+			"level": "a1",
+			"theme": "actions",
+			"status": "draft",
+			"word": "manger",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "mangé",
+			"present": {
+				"je": "mange",
+				"tu": "manges",
+				"il": "mange",
+				"nous": "mangeons",
+				"vous": "mangez",
+				"ils": "mangent"
+			},
+			"translations": {
+				"es": "comer",
+				"en": "to eat"
+			},
+			"definitions": {
+				"fr": "Mettre de la nourriture dans la bouche pour se nourrir.",
+				"es": "Tomar alimentos para alimentarse.",
+				"en": "To put food in your mouth in order to feed yourself."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una persona comiendo una manzana",
+						"en": "A person eating an apple"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous mangeons à midi.",
+					"es": "Comemos al mediodía.",
+					"en": "We eat at noon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je mange une pomme.",
+					"es": "Como una manzana.",
+					"en": "I am eating an apple.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "boire",
+			"type": "verb",
+			"level": "a1",
+			"theme": "actions",
+			"status": "draft",
+			"word": "boire",
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "bu",
+			"present": {
+				"je": "bois",
+				"tu": "bois",
+				"il": "boit",
+				"nous": "buvons",
+				"vous": "buvez",
+				"ils": "boivent"
+			},
+			"translations": {
+				"es": "beber",
+				"en": "to drink"
+			},
+			"definitions": {
+				"fr": "Avaler de l'eau ou une autre boisson.",
+				"es": "Tragar agua u otra bebida.",
+				"en": "To swallow water or another drink."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una persona bebiendo agua de un vaso",
+						"en": "A person drinking water from a glass"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je bois de l'eau.",
+					"es": "Bebo agua.",
+					"en": "I drink water.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les enfants boivent du lait.",
+					"es": "Los niños beben leche.",
+					"en": "The children drink milk.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dormir",
+			"type": "verb",
+			"level": "a1",
+			"theme": "actions",
+			"status": "draft",
+			"word": "dormir",
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "dormi",
+			"present": {
+				"je": "dors",
+				"tu": "dors",
+				"il": "dort",
+				"nous": "dormons",
+				"vous": "dormez",
+				"ils": "dorment"
+			},
+			"translations": {
+				"es": "dormir",
+				"en": "to sleep"
+			},
+			"definitions": {
+				"fr": "Se reposer les yeux fermés, surtout la nuit.",
+				"es": "Descansar con los ojos cerrados, sobre todo por la noche.",
+				"en": "To rest with your eyes closed, especially at night."
+			},
+			"synonyms": [],
+			"antonyms": [
+				"se réveiller"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Una persona durmiendo en una cama",
+						"en": "A person sleeping in a bed"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bébé dort dans son lit.",
+					"es": "El bebé duerme en su cama.",
+					"en": "The baby is sleeping in his bed.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je dors huit heures par nuit.",
+					"es": "Duermo ocho horas por noche.",
+					"en": "I sleep eight hours a night.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "courir",
+			"type": "verb",
+			"level": "a1",
+			"theme": "actions",
+			"status": "draft",
+			"word": "courir",
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "couru",
+			"present": {
+				"je": "cours",
+				"tu": "cours",
+				"il": "court",
+				"nous": "courons",
+				"vous": "courez",
+				"ils": "courent"
+			},
+			"translations": {
+				"es": "correr",
+				"en": "to run"
+			},
+			"definitions": {
+				"fr": "Aller très vite à pied.",
+				"es": "Ir muy rápido a pie.",
+				"en": "To go very fast on foot."
+			},
+			"synonyms": [],
+			"antonyms": [
+				"marcher"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Una persona corriendo por un camino",
+						"en": "A person running along a path"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les enfants courent dans le parc.",
+					"es": "Los niños corren en el parque.",
+					"en": "The children run in the park.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je cours tous les matins.",
+					"es": "Corro todas las mañanas.",
+					"en": "I run every morning.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lire",
+			"type": "verb",
+			"level": "a1",
+			"theme": "actions",
+			"status": "draft",
+			"word": "lire",
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "lu",
+			"present": {
+				"je": "lis",
+				"tu": "lis",
+				"il": "lit",
+				"nous": "lisons",
+				"vous": "lisez",
+				"ils": "lisent"
+			},
+			"translations": {
+				"es": "leer",
+				"en": "to read"
+			},
+			"definitions": {
+				"fr": "Regarder des mots écrits et comprendre ce qu'ils disent.",
+				"es": "Mirar palabras escritas y comprender lo que dicen.",
+				"en": "To look at written words and understand what they say."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una persona leyendo un libro",
+						"en": "A person reading a book"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lis un livre le soir.",
+					"es": "Leo un libro por la noche.",
+					"en": "I read a book in the evening.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle lit le journal.",
+					"es": "Ella lee el periódico.",
+					"en": "She is reading the newspaper.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ecrire",
+			"type": "verb",
+			"level": "a1",
+			"theme": "actions",
+			"status": "draft",
+			"word": "écrire",
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "écrit",
+			"present": {
+				"je": "écris",
+				"tu": "écris",
+				"il": "écrit",
+				"nous": "écrivons",
+				"vous": "écrivez",
+				"ils": "écrivent"
+			},
+			"translations": {
+				"es": "escribir",
+				"en": "to write"
+			},
+			"definitions": {
+				"fr": "Faire des lettres et des mots avec un stylo ou un clavier.",
+				"es": "Hacer letras y palabras con un bolígrafo o un teclado.",
+				"en": "To make letters and words with a pen or a keyboard."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una persona escribiendo con un bolígrafo",
+						"en": "A person writing with a pen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'écris une lettre à mon ami.",
+					"es": "Escribo una carta a mi amigo.",
+					"en": "I am writing a letter to my friend.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il écrit son nom sur la feuille.",
+					"es": "Él escribe su nombre en la hoja.",
+					"en": "He writes his name on the sheet.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "parler",
+			"type": "verb",
+			"level": "a1",
+			"theme": "actions",
+			"status": "draft",
+			"word": "parler",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "parlé",
+			"present": {
+				"je": "parle",
+				"tu": "parles",
+				"il": "parle",
+				"nous": "parlons",
+				"vous": "parlez",
+				"ils": "parlent"
+			},
+			"translations": {
+				"es": "hablar",
+				"en": "to speak, to talk"
+			},
+			"definitions": {
+				"fr": "Dire des mots avec sa voix.",
+				"es": "Decir palabras con la voz.",
+				"en": "To say words with your voice."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Dos personas hablando",
+						"en": "Two people talking"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il parle français et espagnol.",
+					"es": "Él habla francés y español.",
+					"en": "He speaks French and Spanish.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je parle avec ma voisine.",
+					"es": "Hablo con mi vecina.",
+					"en": "I am talking with my neighbour.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "finir",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "finir",
+			"group": 2,
+			"auxiliary": "avoir",
+			"participle": "fini",
+			"present": {
+				"je": "finis",
+				"tu": "finis",
+				"il": "finit",
+				"nous": "finissons",
+				"vous": "finissez",
+				"ils": "finissent"
+			},
+			"translations": {
+				"es": "terminar",
+				"en": "to finish"
+			},
+			"definitions": {
+				"fr": "Arriver à la fin de quelque chose.",
+				"es": "Llegar al final de algo.",
+				"en": "To reach the end of something."
+			},
+			"synonyms": [],
+			"antonyms": [
+				"commencer"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Una persona terminando una tarea",
+						"en": "A person finishing a task"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le film finit à dix heures.",
+					"es": "La película termina a las diez.",
+					"en": "The film ends at ten o'clock.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je finis mon travail à six heures.",
+					"es": "Termino mi trabajo a las seis.",
+					"en": "I finish my work at six o'clock.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

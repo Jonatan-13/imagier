@@ -1,0 +1,282 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "weather",
+	"entries": [
+		{
+			"id": "pluie",
+			"type": "noun",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "pluie",
+			"gender": "f",
+			"article": "la",
+			"plural": "pluies",
+			"translations": {
+				"es": "lluvia",
+				"en": "rain"
+			},
+			"definitions": {
+				"fr": "Eau qui tombe du ciel en gouttes.",
+				"es": "Agua que cae del cielo en gotas.",
+				"en": "Water that falls from the sky in drops."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Gotas de lluvia en una ventana",
+						"en": "Raindrops on a window"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La pluie tombe depuis ce matin.",
+					"es": "La lluvia cae desde esta mañana.",
+					"en": "The rain has been falling since this morning.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'aime marcher sous la pluie.",
+					"es": "Me gusta caminar bajo la lluvia.",
+					"en": "I like walking in the rain.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "soleil",
+			"type": "noun",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "soleil",
+			"gender": "m",
+			"article": "le",
+			"plural": "soleils",
+			"translations": {
+				"es": "sol",
+				"en": "sun"
+			},
+			"definitions": {
+				"fr": "Étoile qui donne la lumière et la chaleur à la Terre.",
+				"es": "Estrella que da luz y calor a la Tierra.",
+				"en": "The star that gives light and heat to the Earth."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "El sol en un cielo azul",
+						"en": "The sun in a blue sky"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le soleil brille aujourd'hui.",
+					"es": "El sol brilla hoy.",
+					"en": "The sun is shining today.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous mangeons au soleil.",
+					"es": "Comemos al sol.",
+					"en": "We eat in the sun.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "neige",
+			"type": "noun",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "neige",
+			"gender": "f",
+			"article": "la",
+			"plural": "neiges",
+			"translations": {
+				"es": "nieve",
+				"en": "snow"
+			},
+			"definitions": {
+				"fr": "Eau gelée qui tombe du ciel en petits flocons blancs.",
+				"es": "Agua helada que cae del cielo en pequeños copos blancos.",
+				"en": "Frozen water that falls from the sky in small white flakes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Un paisaje cubierto de nieve",
+						"en": "A snow-covered landscape"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La neige couvre les montagnes.",
+					"es": "La nieve cubre las montañas.",
+					"en": "The snow covers the mountains.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les enfants jouent dans la neige.",
+					"es": "Los niños juegan en la nieve.",
+					"en": "The children play in the snow.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "vent",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "vent",
+			"gender": "m",
+			"article": "le",
+			"plural": "vents",
+			"translations": {
+				"es": "viento",
+				"en": "wind"
+			},
+			"definitions": {
+				"fr": "Air qui se déplace et qu'on sent sur le visage.",
+				"es": "Aire que se mueve y se siente en la cara.",
+				"en": "Moving air that you feel on your face."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Árboles movidos por el viento",
+						"en": "Trees swaying in the wind"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a beaucoup de vent aujourd'hui.",
+					"es": "Hay mucho viento hoy.",
+					"en": "There is a lot of wind today.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le vent bouge les feuilles.",
+					"es": "El viento mueve las hojas.",
+					"en": "The wind moves the leaves.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nuage",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "nuage",
+			"gender": "m",
+			"article": "le",
+			"plural": "nuages",
+			"translations": {
+				"es": "nube",
+				"en": "cloud"
+			},
+			"definitions": {
+				"fr": "Masse blanche ou grise dans le ciel, faite de petites gouttes d'eau.",
+				"es": "Masa blanca o gris en el cielo, hecha de pequeñas gotas de agua.",
+				"en": "A white or grey mass in the sky made of tiny drops of water."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Nubes blancas en un cielo azul",
+						"en": "White clouds in a blue sky"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a un gros nuage dans le ciel.",
+					"es": "Hay una nube grande en el cielo.",
+					"en": "There is a big cloud in the sky.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les nuages sont gris ce matin.",
+					"es": "Las nubes están grises esta mañana.",
+					"en": "The clouds are grey this morning.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "il-pleut",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "il pleut",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "llueve",
+				"en": "it's raining"
+			},
+			"definitions": {
+				"fr": "On dit cela quand de l'eau tombe du ciel.",
+				"es": "Se dice cuando cae agua del cielo.",
+				"en": "You say this when water falls from the sky."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Una calle con lluvia y paraguas",
+						"en": "A rainy street with umbrellas"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il pleut, prends ton parapluie.",
+					"es": "Llueve, coge tu paraguas.",
+					"en": "It's raining, take your umbrella.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il pleut souvent en automne.",
+					"es": "Llueve a menudo en otoño.",
+					"en": "It often rains in autumn.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}
