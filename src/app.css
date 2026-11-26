@@ -1,42 +1,41 @@
-/* Estilos globales: variables, base y los colores de género.
-   Los colores son provisionales (la paleta final se decide al ver el diseño). */
+/* Global styles: variables, base and gender colors.
+   Each variable has its light and dark value via light-dark().
+   Gender colors are provisional (the final palette is decided once the design is seen). */
 
 :root {
-	--bg: #faf8f5;
-	--surface: #ffffff;
-	--surface-2: #f2efe9;
-	--text: #1f2430;
-	--muted: #646b7a;
-	--border: #e4e0d8;
-	--accent: #1f4fd8;
-	--accent-contrast: #ffffff;
-
-	/* Género: nunca se usa el color solo; siempre va acompañado del artículo. */
-	--m: #2b6bd9;
-	--f: #d6336c;
-	--mf: #7a4fd6;
-
-	--radius: 14px;
-	--shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 4px 14px rgb(0 0 0 / 0.05);
-	--font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-	--font-word: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
-	--content: 68rem;
-
+	/* Follows the system unless the user picks light or dark (see below). */
 	color-scheme: light dark;
 
-	@media (prefers-color-scheme: dark) {
-		--bg: #14161c;
-		--surface: #1d2028;
-		--surface-2: #262a35;
-		--text: #eceef3;
-		--muted: #9aa2b4;
-		--border: #333847;
-		--accent: #7fa2ff;
-		--accent-contrast: #0e1220;
-		--m: #7aa7ff;
-		--f: #ff7aa8;
-		--mf: #b79bff;
-		--shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 4px 14px rgb(0 0 0 / 0.3);
+	--bg: light-dark(#faf8f5, #14161c);
+	--surface: light-dark(#ffffff, #1d2028);
+	--surface-2: light-dark(#f2efe9, #262a35);
+	--text: light-dark(#1f2430, #eceef3);
+	--muted: light-dark(#646b7a, #9aa2b4);
+	--border: light-dark(#e4e0d8, #333847);
+	--accent: light-dark(#1f4fd8, #7fa2ff);
+	--accent-contrast: light-dark(#ffffff, #0e1220);
+
+	/* Gender: color is never used alone; it always comes with the article. */
+	--m: light-dark(#2b6bd9, #7aa7ff);
+	--f: light-dark(#d6336c, #ff7aa8);
+	--mf: light-dark(#7a4fd6, #b79bff);
+
+	--radius: 14px;
+	--shadow:
+		0 1px 2px light-dark(rgb(0 0 0 / 0.06), rgb(0 0 0 / 0.4)),
+		0 4px 14px light-dark(rgb(0 0 0 / 0.05), rgb(0 0 0 / 0.3));
+	--font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+	--font-word: ui-rounded, 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+	/* Only for the initial of the "Image à venir" placeholder (see Photo.svelte). */
+	--font-serif: 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+	--content: 68rem;
+
+	&[data-theme='light'] {
+		color-scheme: light;
+	}
+
+	&[data-theme='dark'] {
+		color-scheme: dark;
 	}
 }
 
@@ -81,7 +80,7 @@ button {
 	margin-inline: auto;
 }
 
-/* Palabra francesa: artículo (con color de género) + palabra. */
+/* French word: article (gender-colored) + word. */
 .word {
 	font-family: var(--font-word);
 }
@@ -109,6 +108,17 @@ button {
 	font-size: 0.8rem;
 	color: var(--muted);
 	white-space: nowrap;
+}
+
+/* Bar standing in for a hidden translation. */
+.masked {
+	display: inline-block;
+	vertical-align: middle;
+	width: var(--masked-w, min(10ch, 60%));
+	height: var(--masked-h, 0.8em);
+	border-radius: 999px;
+	background: var(--surface-2);
+	border: 1px solid var(--border);
 }
 
 .visually-hidden {

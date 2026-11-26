@@ -7,6 +7,7 @@
 	import Word from '$lib/components/Word.svelte';
 	import Photo from '$lib/components/Photo.svelte';
 	import AudioButton from '$lib/components/AudioButton.svelte';
+	import EyeIcon from '$lib/components/EyeIcon.svelte';
 
 	let { data } = $props();
 
@@ -14,10 +15,15 @@
 	const card = $derived(data.card);
 
 	let selected = $state(0);
-	// Al pasar a otra palabra, volver a la primera foto.
+	// The translations (of the word, the definition and the examples) start hidden and are
+	// shown or hidden all at once. Not saved: every word you open starts hidden.
+	let showTranslations = $state(false);
+
+	// When moving to another word: first photo and translations hidden.
 	$effect(() => {
 		void entry.id;
 		selected = 0;
+		showTranslations = false;
 	});
 
 	const translation = $derived(i18n.lang === 'es' ? entry.translations.es : entry.translations.en);
@@ -27,6 +33,10 @@
 <svelte:head>
 	<title>{entry.word} · imagier</title>
 </svelte:head>
+
+{#snippet hidable(text: string)}
+	{#if showTranslations}{text}{:else}<span class="masked" aria-hidden="true"></span>{/if}
+{/snippet}
 
 {#snippet conjugation(title: string, rows: Row[])}
 	<section class="tense">
@@ -52,10 +62,11 @@
 	<div class="gallery">
 		{#key `${entry.id}-${selected}`}
 			<Photo
-				src={imageUrl(entry.id, selected + 1)}
+				src={imageUrl(entry.theme, entry.id, selected + 1)}
 				alt={entry.images[selected].alt[i18n.lang]}
 				label={entry.word}
 				tone={card.gender}
+				ai={data.aiPhotos.includes(selected + 1)}
 			/>
 		{/key}
 		{#if entry.images.length > 1}
@@ -68,10 +79,11 @@
 						aria-label="{t('entry.images')} {i + 1}"
 					>
 						<Photo
-							src={imageUrl(entry.id, i + 1)}
+							src={imageUrl(entry.theme, entry.id, i + 1)}
 							alt={image.alt[i18n.lang]}
 							label={entry.word}
 							tone={card.gender}
+							ai={data.aiPhotos.includes(i + 1)}
 						/>
 					</button>
 				{/each}
@@ -84,7 +96,7 @@
 			<h1>
 				<Word word={entry.word} article={card.article} gender={card.gender} />
 			</h1>
-			<AudioButton src={audioUrl(entry.id)} />
+			<AudioButton src={audioUrl(entry.theme, entry.id)} />
 		</header>
 
 		<p class="chips">
@@ -94,15 +106,26 @@
 			{#if entry.status === 'draft'}<span class="chip draft">{t('status.draft')}</span>{/if}
 		</p>
 
-		<p class="translation">{translation}</p>
+		<div class="translation-row">
+			<p class="translation">{@render hidable(translation)}</p>
+			<button
+				type="button"
+				class="reveal"
+				aria-pressed={showTranslations}
+				onclick={() => (showTranslations = !showTranslations)}
+			>
+				<EyeIcon off={showTranslations} />
+				<span>{showTranslations ? t('translation.hideAll') : t('translation.showAll')}</span>
+			</button>
+		</div>
 
 		<section>
 			<h2>{t('entry.definition')}</h2>
 			<p class="definition-fr">{entry.definitions.fr}</p>
-			<p class="definition-ui">{definition}</p>
+			<p class="definition-ui">{@render hidable(definition)}</p>
 		</section>
 
-		<!-- Formas según el tipo de palabra -->
+		<!-- Forms depending on the word type -->
 		{#if entry.type === 'noun'}
 			<section>
 				<h2>{t('entry.forms')}</h2>
@@ -121,7 +144,7 @@
 								<span class="art f">les</span>
 								<span class="word">{entry.feminine.plural}</span>
 							</span>
-							<AudioButton src={audioUrl(slug(entry.feminine.word))} />
+							<AudioButton src={audioUrl(entry.theme, slug(entry.feminine.word))} />
 						</dd>
 					{/if}
 				</dl>
@@ -207,10 +230,10 @@
 	<ul>
 		{#each entry.examples as example, i (i)}
 			<li>
-				<AudioButton src={audioUrl(`${entry.id}.ex${i + 1}`)} />
+				<AudioButton src={audioUrl(entry.theme, `${entry.id}.ex${i + 1}`)} />
 				<div>
 					<p class="fr word">{example.fr}</p>
-					<p class="ui">{example[i18n.lang]}</p>
+					<p class="ui">{@render hidable(example[i18n.lang])}</p>
 				</div>
 			</li>
 		{/each}
@@ -300,10 +323,43 @@
 		}
 	}
 
+	.translation-row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5rem 1rem;
+	}
+
 	.translation {
 		margin: 0;
+		min-height: 2.25rem;
 		font-size: 1.5rem;
 		font-weight: 600;
+
+		/* Size of the bar standing in for the hidden translation (see .masked in app.css). */
+		--masked-w: 8ch;
+		--masked-h: 1rem;
+	}
+
+	.reveal {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		padding: 0.3rem 0.8rem;
+		border-radius: 999px;
+		border: 1px solid var(--border);
+		background: var(--surface);
+		font-size: 0.9rem;
+		cursor: pointer;
+
+		&:hover {
+			background: var(--surface-2);
+		}
+
+		&[aria-pressed='true'] {
+			border-color: var(--accent);
+			color: var(--accent);
+		}
 	}
 
 	.definition-fr,

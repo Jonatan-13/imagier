@@ -1,35 +1,60 @@
 import es from '../../content/ui/es.json';
 import en from '../../content/ui/en.json';
+import fr from '../../content/ui/fr.json';
 
+/** Language of the translations (words, phrases, definitions). */
 export type Lang = 'es' | 'en';
+/** Language of the UI text (menus, titles…): the same one, or French if enabled. */
+export type UiLang = Lang | 'fr';
 export type UiKey = keyof typeof es;
 
-const dictionaries: Record<Lang, Record<string, string>> = { es, en };
-const STORAGE_KEY = 'imagier.lang';
+const dictionaries: Record<UiLang, Record<string, string>> = { es, en, fr };
+const LANG_KEY = 'imagier.lang';
+const FR_KEY = 'imagier.fr';
 
 class I18n {
-	/** Idioma de la interfaz. Empieza en español y se ajusta tras la hidratación (ver init). */
+	/** Language of the translations. Starts as Spanish and is adjusted after hydration (see init). */
 	lang = $state<Lang>('es');
 
-	/** Se llama una vez en el navegador (onMount): lee la preferencia guardada o el idioma del navegador. */
+	/** If true, the UI text is in French (translations stay in `lang`). Enabled by default. */
+	fr = $state(true);
+
+	/** Language used for the UI texts. */
+	ui = $derived<UiLang>(this.fr ? 'fr' : this.lang);
+
+	/** Called once in the browser (onMount): reads the saved preferences. */
 	init() {
-		let stored: string | null = null;
+		let storedLang: string | null = null;
+		let storedFr: string | null = null;
 		try {
-			stored = localStorage.getItem(STORAGE_KEY);
+			storedLang = localStorage.getItem(LANG_KEY);
+			storedFr = localStorage.getItem(FR_KEY);
 		} catch {
-			/* el almacenamiento puede no estar disponible */
+			/* storage may be unavailable */
 		}
-		if (stored === 'es' || stored === 'en') {
-			this.lang = stored;
+		if (storedLang === 'es' || storedLang === 'en') {
+			this.lang = storedLang;
 		} else if (navigator.language?.toLowerCase().startsWith('en')) {
 			this.lang = 'en';
 		}
+		// With no saved preference it stays in French; it is only disabled if the user did so.
+		if (storedFr === '0') this.fr = false;
+		else if (storedFr === '1') this.fr = true;
 	}
 
-	set(lang: Lang) {
+	setLang(lang: Lang) {
 		this.lang = lang;
 		try {
-			localStorage.setItem(STORAGE_KEY, lang);
+			localStorage.setItem(LANG_KEY, lang);
+		} catch {
+			/* ignorar */
+		}
+	}
+
+	setFr(on: boolean) {
+		this.fr = on;
+		try {
+			localStorage.setItem(FR_KEY, on ? '1' : '0');
 		} catch {
 			/* ignorar */
 		}
@@ -38,9 +63,9 @@ class I18n {
 
 export const i18n = new I18n();
 
-/** Texto de la interfaz en el idioma actual. `{n}` y similares se reemplazan con `vars`. */
+/** UI text. `{n}` and similar placeholders are replaced with `vars`. */
 export function t(key: UiKey, vars?: Record<string, string | number>): string {
-	let text = dictionaries[i18n.lang][key] ?? dictionaries.es[key] ?? key;
+	let text = dictionaries[i18n.ui][key] ?? dictionaries.es[key] ?? key;
 	if (vars) {
 		for (const [name, value] of Object.entries(vars)) {
 			text = text.replaceAll(`{${name}}`, String(value));

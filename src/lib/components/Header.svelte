@@ -6,6 +6,7 @@
 	import { searchOptions, type SearchDoc } from '$lib/search';
 	import type { Gender } from '$lib/types';
 	import Word from './Word.svelte';
+	import ThemeToggle from './ThemeToggle.svelte';
 
 	interface Hit {
 		id: string;
@@ -22,7 +23,7 @@
 	let engine: MiniSearch<SearchDoc> | null = null;
 	let loading = false;
 
-	// El índice se descarga la primera vez que se enfoca el buscador.
+	// The index is downloaded the first time the search box is focused.
 	async function ensureIndex() {
 		if (engine || loading) return;
 		loading = true;
@@ -108,12 +109,25 @@
 			{/if}
 		</form>
 
-		<div class="lang" role="group" aria-label={t('lang.label')}>
-			{#each langs as l (l)}
-				<button type="button" aria-pressed={i18n.lang === l} onclick={() => i18n.set(l)}>
-					{l.toUpperCase()}
-				</button>
-			{/each}
+		<div class="controls">
+			<div class="lang" role="group" aria-label={t('lang.label')}>
+				{#each langs as l (l)}
+					<button type="button" aria-pressed={i18n.lang === l} onclick={() => i18n.setLang(l)}>
+						{l.toUpperCase()}
+					</button>
+				{/each}
+			</div>
+			<button
+				type="button"
+				class="fr-toggle"
+				aria-pressed={i18n.fr}
+				title={t('fr.label')}
+				aria-label={t('fr.label')}
+				onclick={() => i18n.setFr(!i18n.fr)}
+			>
+				FR
+			</button>
+			<ThemeToggle />
 		</div>
 	</div>
 </header>
@@ -130,9 +144,17 @@
 
 	.inner {
 		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
-		gap: 0.75rem;
+		gap: 0.6rem 0.75rem;
 		padding-block: 0.6rem;
+	}
+
+	.controls {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		margin-left: auto;
 	}
 
 	.brand {
@@ -145,8 +167,14 @@
 
 	.search {
 		position: relative;
-		flex: 1;
+		flex: 1 1 16rem;
 		min-width: 0;
+
+		/* On narrow screens the search box moves to its own row. */
+		@media (max-width: 42rem) {
+			order: 3;
+			flex-basis: 100%;
+		}
 
 		input {
 			width: 100%;
@@ -197,6 +225,22 @@
 
 		.empty {
 			padding: 0.5rem 0.7rem;
+		}
+	}
+
+	.fr-toggle {
+		padding: 0.35rem 0.7rem;
+		border-radius: 999px;
+		border: 1px solid var(--border);
+		background: var(--surface);
+		cursor: pointer;
+		font-size: 0.85rem;
+		font-weight: 600;
+
+		&[aria-pressed='true'] {
+			background: var(--accent);
+			border-color: var(--accent);
+			color: var(--accent-contrast);
 		}
 	}
 

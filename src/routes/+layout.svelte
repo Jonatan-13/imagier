@@ -1,16 +1,22 @@
 <script lang="ts">
 	import '../app.css';
 	import { onMount } from 'svelte';
+	import { base } from '$app/paths';
 	import { i18n, t } from '$lib/i18n.svelte';
+	import { theme } from '$lib/theme.svelte';
 	import Header from '$lib/components/Header.svelte';
 
 	let { children } = $props();
 
-	// La preferencia de idioma solo se puede leer en el navegador, después de hidratar.
-	onMount(() => i18n.init());
+	// Preferences (language, FR, appearance) can only be read in the browser, after hydration.
+	onMount(() => {
+		i18n.init();
+		theme.init();
+	});
 
+	// The lang attribute describes the language of the UI text.
 	$effect(() => {
-		document.documentElement.lang = i18n.lang;
+		document.documentElement.lang = i18n.ui;
 	});
 </script>
 
@@ -21,7 +27,7 @@
 </main>
 
 <footer class="container">
-	<p>{t('footer.note')}</p>
+	<p>{t('footer.note')} · <a href="{base}/credits">{t('footer.credits')}</a></p>
 </footer>
 
 <style>

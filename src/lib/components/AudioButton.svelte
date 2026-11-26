@@ -18,7 +18,7 @@
 			status = 'playing';
 			await audio.play();
 		} catch {
-			// Archivo inexistente o reproducción bloqueada.
+			// Missing file or playback blocked.
 			status = 'missing';
 		}
 	}
