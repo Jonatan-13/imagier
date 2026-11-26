@@ -15,7 +15,9 @@
 		"typecheck": "tsc -p tsconfig.scripts.json",
 		"audio": "tsx scripts/generate-audio.ts",
 		"images": "tsx scripts/optimize-images.ts",
-		"changes": "tsx scripts/changes.ts"
+		"changes": "tsx scripts/changes.ts",
+		"verify:wiktionary": "tsx scripts/verify-wiktionary.ts",
+		"test:wiktionary": "tsx scripts/test-wiktionary.ts"
 	},
 	"dependencies": {
 		"minisearch": "^7.0.0",
