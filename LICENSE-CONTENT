@@ -1,0 +1,24 @@
+imagier: original content license
+
+Copyright (c) 2026 Jonatan Palomares
+
+The original written content of this project (the vocabulary texts: words,
+translations, definitions, example sentences and the UI texts in content/vocab/
+and content/ui/) is licensed under the Creative Commons Attribution 4.0
+International license (CC BY 4.0):
+
+  https://creativecommons.org/licenses/by/4.0/
+  Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt it, including commercially, as long as you give
+appropriate credit, link to the license and indicate if changes were made.
+
+NOT covered by this license:
+
+- Photos (static/img/ and assets-src/). Each photo keeps the license of its
+  source (Unsplash, Pexels or Pixabay); see content/credits/ and the /credits
+  page. They must not be redistributed on their own or collected into a library.
+- Audio (static/audio/). It was generated with Google Cloud Text-to-Speech and
+  remains subject to the Google Cloud terms; in particular it must not be used
+  to train or build a competing speech product or model.
+- Source code, which is under the MIT license (see LICENSE).

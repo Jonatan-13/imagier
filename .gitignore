@@ -4,4 +4,8 @@ build/
 .env
 .env.*
 !.env.example
+# Original photos (heavy): only the optimized WebPs in static/img/ are committed
+assets-src/
 .DS_Store
+# Local cache of Wiktionnaire pages and the check report (see docs/wiktionary.md)
+.cache/
