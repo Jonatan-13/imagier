@@ -201,7 +201,7 @@ async function synthesize(text: string, apiKey: string): Promise<Buffer> {
 		});
 		if (res.ok) {
 			const json = (await res.json()) as { audioContent?: string };
-			if (!json.audioContent) throw new TtsError('respuesta sin audioContent', res.status);
+			if (!json.audioContent) throw new TtsError('response without audioContent', res.status);
 			return Buffer.from(json.audioContent, 'base64');
 		}
 		const retriable = res.status === 429 || res.status >= 500;
@@ -226,7 +226,7 @@ const items: Item[] = [];
 for (const file of readdirSync(VOCAB_DIR).filter((f) => f.endsWith('.json')).sort()) {
 	const parsed = vocabFileSchema.safeParse(JSON.parse(readFileSync(join(VOCAB_DIR, file), 'utf8')));
 	if (!parsed.success) {
-		console.error(`✗ ${file} no es válido. Corrige primero con: npm run validate`);
+		console.error(`✗ ${file} is not valid. Fix it first with: npm run validate`);
 		process.exit(1);
 	}
 	for (const e of parsed.data.entries) items.push(...itemsFor(e));
@@ -237,7 +237,7 @@ const byKey = new Map<string, string>();
 for (const it of items) {
 	const prev = byKey.get(keyOf(it));
 	if (prev !== undefined && prev !== it.text) {
-		console.error(`✗ El audio "${keyOf(it)}" sale dos veces con textos distintos ("${prev}" y "${it.text}").`);
+		console.error(`✗ Audio "${keyOf(it)}" appears twice with different texts ("${prev}" and "${it.text}").`);
 		process.exit(1);
 	}
 	byKey.set(keyOf(it), it.text);
@@ -245,7 +245,7 @@ for (const it of items) {
 const unique = [...new Map(items.map((i) => [keyOf(i), i])).values()];
 const selected = themeFilter ? unique.filter((i) => i.theme === themeFilter) : unique;
 if (themeFilter && selected.length === 0) {
-	console.error(`✗ No hay audios para el tema "${themeFilter}".`);
+	console.error(`✗ There is no audio for theme "${themeFilter}".`);
 	process.exit(1);
 }
 
@@ -259,7 +259,7 @@ const pending = selected.filter(
 const chars = pending.reduce((n, i) => n + i.text.length, 0);
 
 console.log(
-	`${selected.length} audios en total · ${selected.length - pending.length} al día · ${pending.length} pendientes (${chars} caracteres).`
+	`${selected.length} audio files in total · ${selected.length - pending.length} up to date · ${pending.length} pending (${chars} characters).`
 );
 
 // Files that no longer correspond to any entry (they are not deleted; only reported).
@@ -274,7 +274,7 @@ for (const d of readdirSync(OUT_DIR, { withFileTypes: true })) {
 		orphans.push(d.name); // loose MP3 in the root (old structure without per-theme folders)
 	}
 }
-if (orphans.length) console.log(`Sin entrada en el JSON (puedes borrarlos a mano): ${orphans.join(', ')}`);
+if (orphans.length) console.log(`Not in the JSON (you can delete them by hand): ${orphans.join(', ')}`);
 
 if (pending.length === 0) process.exit(0);
 if (dryRun) {
@@ -282,13 +282,13 @@ if (dryRun) {
 	process.exit(0);
 }
 if (chars > FREE_CHARS_PER_MONTH) {
-	console.log(`⚠ ${chars} caracteres superan la cuota gratuita mensual (${FREE_CHARS_PER_MONTH}).`);
+	console.log(`⚠ ${chars} characters exceed the monthly free quota (${FREE_CHARS_PER_MONTH}).`);
 }
 
 // 3. Ask for the key and generate.
-const apiKey = await readSecret('Clave de API de Google Cloud Text-to-Speech (no se mostrará): ');
+const apiKey = await readSecret('Google Cloud Text-to-Speech API key (will not be shown): ');
 if (!apiKey) {
-	console.error('✗ No se escribió ninguna clave.');
+	console.error('✗ No key was entered.');
 	process.exit(1);
 }
 
@@ -308,11 +308,11 @@ for (const item of pending) {
 		const status = err instanceof TtsError ? err.status : 0;
 		console.error(`✗ ${item.name}: ${(err as Error).message}`);
 		if (status === 400 || status === 401 || status === 403) {
-			console.error('La clave parece inválida o sin permiso para Cloud Text-to-Speech. Se detiene la ejecución.');
+			console.error('The key looks invalid or lacks permission for Cloud Text-to-Speech. Stopping.');
 			break;
 		}
 	}
 }
 
-console.log(`\nGenerados: ${done}. Con error: ${failed}.`);
+console.log(`\nGenerated: ${done}. Failed: ${failed}.`);
 process.exit(failed ? 1 : 0);

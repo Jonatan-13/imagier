@@ -44,7 +44,7 @@ const entries = new Map<string, { theme: string; images: number }>();
 for (const file of readdirSync(VOCAB_DIR).filter((f) => f.endsWith('.json'))) {
 	const parsed = vocabFileSchema.safeParse(JSON.parse(readFileSync(join(VOCAB_DIR, file), 'utf8')));
 	if (!parsed.success) {
-		console.error(`✗ ${file} no es válido. Corrige primero con: npm run validate`);
+		console.error(`✗ ${file} is not valid. Fix it first with: npm run validate`);
 		process.exit(1);
 	}
 	for (const e of parsed.data.entries) entries.set(e.id, { theme: e.theme, images: e.images.length });
@@ -54,7 +54,7 @@ for (const file of readdirSync(VOCAB_DIR).filter((f) => f.endsWith('.json'))) {
 for (const theme of THEMES) mkdirSync(join(SRC_DIR, theme), { recursive: true });
 
 if (themeFilter && !(THEMES as readonly string[]).includes(themeFilter)) {
-	console.error(`✗ Tema desconocido "${themeFilter}". Temas: ${THEMES.join(', ')}`);
+	console.error(`✗ Unknown theme "${themeFilter}". Themes: ${THEMES.join(', ')}`);
 	process.exit(1);
 }
 
@@ -75,12 +75,12 @@ const fail = (msg: string) => {
 
 for (const dirName of readdirSync(SRC_DIR, { withFileTypes: true })) {
 	if (!dirName.isDirectory()) {
-		warn(`${SRC_DIR}/${dirName.name}: las fotos van dentro de una carpeta de tema; se ignora.`);
+		warn(`${SRC_DIR}/${dirName.name}: photos must be inside a theme folder; ignored.`);
 		continue;
 	}
 	const theme = dirName.name;
 	if (!(THEMES as readonly string[]).includes(theme)) {
-		warn(`${SRC_DIR}/${theme}/: no es un tema válido (${THEMES.join(', ')}); se ignora.`);
+		warn(`${SRC_DIR}/${theme}/: is not a valid theme (${THEMES.join(', ')}); ignored.`);
 		continue;
 	}
 	if (themeFilter && theme !== themeFilter) continue;
@@ -88,39 +88,39 @@ for (const dirName of readdirSync(SRC_DIR, { withFileTypes: true })) {
 	for (const file of readdirSync(join(SRC_DIR, theme))) {
 		const ext = extname(file).toLowerCase();
 		if (!EXTENSIONS.has(ext)) {
-			if (!file.startsWith('.')) warn(`${SRC_DIR}/${theme}/${file}: extensión no admitida; se ignora.`);
+			if (!file.startsWith('.')) warn(`${SRC_DIR}/${theme}/${file}: unsupported extension; ignored.`);
 			continue;
 		}
 		const base = file.slice(0, -ext.length);
 		const m = /^(.+)-(\d+)$/.exec(base);
 		if (!m) {
-			fail(`${SRC_DIR}/${theme}/${file}: el nombre debe ser <id>-<n> (por ejemplo chat-1${ext}).`);
+			fail(`${SRC_DIR}/${theme}/${file}: the name must be <id>-<n> (for example chat-1${ext}).`);
 			continue;
 		}
 		const [, id, nStr] = m;
 		const n = Number(nStr);
 		const entry = entries.get(id);
 		if (!entry) {
-			fail(`${SRC_DIR}/${theme}/${file}: no existe ninguna entrada con id "${id}".`);
+			fail(`${SRC_DIR}/${theme}/${file}: there is no entry with id "${id}".`);
 			continue;
 		}
 		if (entry.theme !== theme) {
-			fail(`${SRC_DIR}/${theme}/${file}: "${id}" es del tema "${entry.theme}"; mueve la foto a ${SRC_DIR}/${entry.theme}/.`);
+			fail(`${SRC_DIR}/${theme}/${file}: "${id}" belongs to theme "${entry.theme}"; move the photo to ${SRC_DIR}/${entry.theme}/.`);
 			continue;
 		}
 		if (n < 1) {
-			fail(`${SRC_DIR}/${theme}/${file}: la numeración empieza en 1.`);
+			fail(`${SRC_DIR}/${theme}/${file}: numbering starts at 1.`);
 			continue;
 		}
 		if (n > entry.images) {
-			warn(`${file}: "${id}" declara ${entry.images} imagen(es) en el JSON; añade la(s) que falte(n) en "images" para que se use.`);
+			warn(`${file}: "${id}" declares ${entry.images} image(s) in the JSON; add the missing one(s) to "images" for it to be used.`);
 		}
 		const src = join(SRC_DIR, theme, file);
 		const key = `${theme}/${base}`;
 		const mtime = statSync(src).mtimeMs;
 		const prev = jobs.get(key);
 		if (prev) {
-			warn(`Hay dos originales para ${key} (${prev.src} y ${src}); se usa el más reciente.`);
+			warn(`There are two originals for ${key} (${prev.src} and ${src}); using the most recent.`);
 			if (prev.mtime >= mtime) continue;
 		}
 		jobs.set(key, { theme, base, src, mtime });
@@ -163,8 +163,8 @@ for (const job of [...jobs.values()].sort((a, b) => a.src.localeCompare(b.src)))
 }
 
 // 5. Resumen.
-console.log(`\nConvertidas: ${converted}. Sin cambios: ${skipped}.`);
-if (converted) console.log(`Tamaño total de la primera versión: ${kb(bytesIn)} → ${kb(bytesOut)}.`);
+console.log(`\nConverted: ${converted}. Unchanged: ${skipped}.`);
+if (converted) console.log(`Total size of the first version: ${kb(bytesIn)} → ${kb(bytesOut)}.`);
 
 // Credits: every optimized photo needs its entry in content/credits/images/<theme>.json.
 // New ones are created empty and as `draft`; fill them in afterwards and set them to `reviewed`.
@@ -184,7 +184,7 @@ for (const [theme, keys] of photosOnDisk()) {
 }
 if (createdCredits) {
 	console.log(
-		`Créditos: ${createdCredits} entrada(s) nueva(s) en draft (content/credits/images/). Completa autor y URL de cada una y pásala a "reviewed".`
+		`Credits: ${createdCredits} new draft entr(ies) in content/credits/images/. Fill in the author and URL of each one and set it to "reviewed".`
 	);
 }
 
@@ -200,9 +200,9 @@ for (const [id, e] of entries) {
 	}
 }
 for (const [theme, names] of missingByTheme) {
-	console.log(`Sin original en ${SRC_DIR}/${theme}/: ${names.length} foto(s)${showMissing ? ' → ' + names.join(', ') : ''}`);
+	console.log(`No original in ${SRC_DIR}/${theme}/: ${names.length} photo(s)${showMissing ? ' → ' + names.join(', ') : ''}`);
 }
-if (missingByTheme.size && !showMissing) console.log('(usa --missing para ver los nombres)');
+if (missingByTheme.size && !showMissing) console.log('(use --missing to see the names)');
 
 process.exit(problems ? 1 : 0);
 

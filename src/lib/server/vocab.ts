@@ -32,7 +32,7 @@ function load(): Entry[] {
 	}
 
 	if (problems.length) {
-		throw new Error(`Contenido inválido:\n  ${problems.join('\n  ')}`);
+		throw new Error(`Invalid content:\n  ${problems.join('\n  ')}`);
 	}
 	return entries;
 }

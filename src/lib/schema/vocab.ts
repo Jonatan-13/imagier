@@ -24,7 +24,7 @@ const text = z.string().trim().min(1);
 /** Stable identifier: lowercase, digits and hyphens (no accents). E.g.: `chat`, `lunettes-de-soleil`. */
 export const idSchema = z
 	.string()
-	.regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'id: solo minúsculas sin tildes, números y guiones');
+	.regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'id: lowercase letters without accents, digits and hyphens only');
 
 const esEn = z.strictObject({ es: text, en: text });
 const frEsEn = z.strictObject({ fr: text, es: text, en: text });
@@ -91,17 +91,17 @@ const nounSchema = z
 
 		if (n.gender === 'mf') {
 			if (!n.articles) add("gender 'mf' requiere `articles` (masculino y femenino)", 'articles');
-			if (n.article) add("gender 'mf' no usa `article`; usa `articles`", 'article');
-			if (n.feminine) add("gender 'mf' no usa `feminine`", 'feminine');
+			if (n.article) add("gender 'mf' does not use `article`; use `articles`", 'article');
+			if (n.feminine) add("gender 'mf' does not use `feminine`", 'feminine');
 		} else {
-			if (!n.article) add('falta `article`', 'article');
-			if (n.articles) add("`articles` solo se usa con gender 'mf'", 'articles');
+			if (!n.article) add('`article` is missing', 'article');
+			if (n.articles) add("`articles` is only used with gender 'mf'", 'articles');
 		}
 		if (n.feminine && n.gender !== 'm') {
-			add('`feminine` solo se usa cuando el sustantivo base es masculino', 'feminine');
+			add('`feminine` is only used when the base noun is masculine', 'feminine');
 		}
 		// `les` is only valid for plurals, not as a singular article.
-		if (n.article === 'les') add("`article` singular no puede ser 'les'", 'article');
+		if (n.article === 'les') add("a singular `article` cannot be 'les'", 'article');
 	});
 
 /* ---------- Verb ---------- */
@@ -151,13 +151,13 @@ const nounPhrase = z
 	})
 	.superRefine((g, ctx) => {
 		if (g.number === 'plural' && g.plural)
-			ctx.addIssue({ code: 'custom', message: 'una expresión plural no lleva `plural`', path: ['plural'] });
+			ctx.addIssue({ code: 'custom', message: 'a plural phrase has no `plural`', path: ['plural'] });
 		if (g.number === 'singular' && !g.plural)
-			ctx.addIssue({ code: 'custom', message: 'falta `plural`', path: ['plural'] });
+			ctx.addIssue({ code: 'custom', message: '`plural` is missing', path: ['plural'] });
 		if (g.number === 'plural' && g.article !== 'les')
-			ctx.addIssue({ code: 'custom', message: "un plural usa el artículo 'les'", path: ['article'] });
+			ctx.addIssue({ code: 'custom', message: "a plural uses the article 'les'", path: ['article'] });
 		if (g.number === 'singular' && g.article === 'les')
-			ctx.addIssue({ code: 'custom', message: "un singular no usa 'les'", path: ['article'] });
+			ctx.addIssue({ code: 'custom', message: "a singular does not use 'les'", path: ['article'] });
 	});
 
 const fixedPhrase = z.strictObject({ kind: z.literal('fixed') });

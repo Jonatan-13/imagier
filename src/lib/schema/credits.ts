@@ -38,7 +38,7 @@ function requireWhenReviewed(
 		if (entry[field] === undefined) {
 			ctx.addIssue({
 				code: 'custom',
-				message: `falta \`${field}\` (obligatorio en una entrada reviewed)`,
+				message: `\`${field}\` is missing (required in a reviewed entry)`,
 				path: [field]
 			});
 		}
@@ -95,7 +95,7 @@ export const creditSchema = z.discriminatedUnion('origin', [stockSchema, aiSchem
 export const imageCreditsFileSchema = z.strictObject({
 	$schema: z.string().optional(),
 	theme: z.enum(THEMES),
-	images: z.record(z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*-\d+$/, 'la clave debe ser <id>-<n>'), creditSchema)
+	images: z.record(z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*-\d+$/, 'the key must be <id>-<n>'), creditSchema)
 });
 
 /* ---------- Tools (tools.json) ---------- */

@@ -26,18 +26,18 @@ for (const file of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
 	const data = parsed.data;
 	if (data.theme !== basename(file, '.json')) {
 		errors++;
-		console.error(`✗ ${file}: theme "${data.theme}" no coincide con el nombre del archivo`);
+		console.error(`✗ ${file}: theme "${data.theme}" does not match the file name`);
 	}
 	for (const e of data.entries) {
 		total++;
 		if (e.theme !== data.theme) {
 			errors++;
-			console.error(`✗ ${file}: "${e.id}" tiene theme "${e.theme}" pero está en el archivo de "${data.theme}"`);
+			console.error(`✗ ${file}: "${e.id}" has theme "${e.theme}" but is in the file for "${data.theme}"`);
 		}
 		const prev = seen.get(e.id);
 		if (prev) {
 			errors++;
-			console.error(`✗ id repetido "${e.id}" (${prev} y ${file})`);
+			console.error(`✗ duplicate id "${e.id}" (${prev} y ${file})`);
 		}
 		seen.set(e.id, file);
 		entryTheme.set(e.id, e.theme);
@@ -45,12 +45,12 @@ for (const file of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
 			for (const a of expectedAssets(e)) {
 				if (!existsSync(join('static', a))) {
 					errors++;
-					console.error(`✗ ${file}: falta static/${a}`);
+					console.error(`✗ ${file}: missing static/${a}`);
 				}
 			}
 		}
 	}
-	console.log(`✓ ${file} (${data.entries.length} entradas)`);
+	console.log(`✓ ${file} (${data.entries.length} entries)`);
 }
 
 // UI texts: es.json and en.json must have exactly the same keys,
@@ -64,17 +64,17 @@ for (const lang of UI_LANGS) {
 	for (const key of allKeys) {
 		if (!ui[lang][key]) {
 			errors++;
-			console.error(`✗ content/ui/${lang}.json: falta la clave "${key}"`);
+			console.error(`✗ content/ui/${lang}.json: missing key "${key}"`);
 		}
 	}
 	for (const theme of THEMES) {
 		if (!ui[lang][`theme.${theme}`]) {
 			errors++;
-			console.error(`✗ content/ui/${lang}.json: falta "theme.${theme}"`);
+			console.error(`✗ content/ui/${lang}.json: missing "theme.${theme}"`);
 		}
 	}
 }
-console.log(`✓ content/ui (${allKeys.size} textos en ${UI_LANGS.join(', ')})`);
+console.log(`✓ content/ui (${allKeys.size} texts in ${UI_LANGS.join(', ')})`);
 
 /* ---------- Photo credits ---------- */
 // Local: a photo without complete credit only warns. When publishing (CI, or with --strict) it is an error.
@@ -88,7 +88,7 @@ const creditFail = (msg: string) => {
 const issuesOf = (error: { issues: { path: PropertyKey[]; message: string }[] }) =>
 	error.issues.map((i) => `    ${i.path.map(String).join('.')}: ${i.message}`).join('\n');
 const preview = (list: string[]) =>
-	list.slice(0, 5).join(', ') + (list.length > 5 ? `, … y ${list.length - 5} más` : '');
+	list.slice(0, 5).join(', ') + (list.length > 5 ? `, … and ${list.length - 5} more` : '');
 
 const toolIds = new Set<string>();
 if (existsSync(TOOLS_PATH)) {
@@ -103,13 +103,13 @@ if (existsSync(TOOLS_PATH)) {
 			const cutoff = new Date();
 			cutoff.setMonth(cutoff.getMonth() - 12);
 			if (new Date(tool.termsReviewedAt) < cutoff) {
-				creditWarn(`${TOOLS_PATH}: los términos de "${tool.id}" se revisaron el ${tool.termsReviewedAt} (hace más de 12 meses); vuelve a revisarlos`);
+				creditWarn(`${TOOLS_PATH}: the terms of "${tool.id}" were reviewed on ${tool.termsReviewedAt} (more than 12 months ago); review them again`);
 			}
 		}
-		console.log(`✓ ${TOOLS_PATH} (${toolIds.size} herramienta(s))`);
+		console.log(`✓ ${TOOLS_PATH} (${toolIds.size} tool(s))`);
 	}
 } else {
-	creditWarn(`falta ${TOOLS_PATH}`);
+	creditWarn(`${TOOLS_PATH} is missing`);
 }
 
 const credits = new Map<string, Map<string, Credit>>(); // theme → key (chat-1) → credit
@@ -122,17 +122,17 @@ if (existsSync(IMAGES_DIR)) {
 		}
 		const { theme, images } = parsed.data;
 		if (theme !== basename(file, '.json')) {
-			creditFail(`${file}: theme "${theme}" no coincide con el nombre del archivo`);
+			creditFail(`${file}: theme "${theme}" does not match the file name`);
 		}
 		for (const [key, credit] of Object.entries(images)) {
 			const entryOf = entryTheme.get(key.replace(/-\d+$/, ''));
 			if (!entryOf) {
-				creditFail(`${file}: "${key}" no corresponde a ninguna entrada del vocabulario`);
+				creditFail(`${file}: "${key}" does not match any vocabulary entry`);
 			} else if (entryOf !== theme) {
-				creditFail(`${file}: "${key}" es del tema "${entryOf}"; mueve su crédito a ${entryOf}.json`);
+				creditFail(`${file}: "${key}" belongs to theme "${entryOf}"; move its credit to ${entryOf}.json`);
 			}
 			if (credit.origin === 'ai' && credit.toolTermsRef && !toolIds.has(credit.toolTermsRef)) {
-				creditFail(`${file}: "${key}" usa la herramienta "${credit.toolTermsRef}", que no está en tools.json`);
+				creditFail(`${file}: "${key}" uses tool "${credit.toolTermsRef}", which is not in tools.json`);
 			}
 		}
 		credits.set(theme, new Map(Object.entries(images)));
@@ -151,7 +151,7 @@ for (const [theme, keys] of photosOnDisk()) {
 		photoKeys.add(`${theme}/${key}`);
 		const credit = credits.get(theme)?.get(key);
 		if (credit?.status !== 'reviewed') {
-			pendingPhotos.push(`${theme}/${key}${credit ? ' (draft)' : ' (sin entrada)'}`);
+			pendingPhotos.push(`${theme}/${key}${credit ? ' (draft)' : ' (no entry)'}`);
 			continue;
 		}
 		reviewedCount++;
@@ -163,23 +163,23 @@ if (pendingPhotos.length) {
 	if (strict) {
 		for (const p of pendingPhotos) {
 			const [name, ...note] = p.split(' ');
-			creditFail(`static/img/${name}.webp: falta su crédito con status "reviewed" ${note.join(' ')} → content/credits/images/`);
+			creditFail(`static/img/${name}.webp: needs a credit with status "reviewed" ${note.join(' ')} → content/credits/images/`);
 		}
 	} else {
-		creditWarn(`${pendingPhotos.length} foto(s) sin crédito completo (en publicación sería un error): ${preview(pendingPhotos)}`);
+		creditWarn(`${pendingPhotos.length} photo(s) without a complete credit (an error when publishing): ${preview(pendingPhotos)}`);
 	}
 }
 const orphanCredits = [...credits].flatMap(([theme, m]) =>
 	[...m.keys()].filter((k) => !photoKeys.has(`${theme}/${k}`)).map((k) => `${theme}/${k}`)
 );
 if (orphanCredits.length) {
-	creditWarn(`${orphanCredits.length} crédito(s) sin foto en static/img/: ${preview(orphanCredits)}`);
+	creditWarn(`${orphanCredits.length} credit(s) without a photo in static/img/: ${preview(orphanCredits)}`);
 }
-if (withPeople.length) console.log(`ℹ Fotos con personas visibles (revísalas con calma): ${preview(withPeople)}`);
-if (withBrands.length) console.log(`ℹ Fotos con marcas o logos visibles: ${preview(withBrands)}`);
+if (withPeople.length) console.log(`ℹ Photos with visible people (review them carefully): ${preview(withPeople)}`);
+if (withBrands.length) console.log(`ℹ Photos with visible brands or logos: ${preview(withBrands)}`);
 console.log(
-	`✓ content/credits (${photoCount} foto(s), ${reviewedCount} con crédito reviewed${strict ? '; modo estricto' : ''})`
+	`✓ content/credits (${photoCount} photo(s), ${reviewedCount} with a reviewed credit${strict ? '; strict mode' : ''})`
 );
 
-console.log(errors ? `\n${errors} error(es)` : `\nTodo correcto: ${total} entradas.`);
+console.log(errors ? `\n${errors} error(s)` : `\nAll good: ${total} entries.`);
 process.exit(errors ? 1 : 0);

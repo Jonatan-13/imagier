@@ -56,7 +56,7 @@ function fromRef(ref: string): Snapshot {
 		git(['rev-parse', '--verify', '--quiet', `${ref}^{commit}`]);
 	} catch {
 		throw new Error(
-			`No se encontró la referencia "${ref}" (¿estás en el repositorio y ya hay commits?). Mira los disponibles con: git log --oneline`
+			`Reference "${ref}" not found (are you inside the repository, and are there commits yet?). List the available ones with: git log --oneline`
 		);
 	}
 	const snapshot: Snapshot = new Map();
@@ -119,16 +119,16 @@ for (const [id, now] of after) {
 	if (fields.length) modified.push(`${label(id, now)}: ${fields.join(', ')}`);
 }
 
-console.log(`Comparando ${from} → ${to ?? 'carpeta de trabajo'}\n`);
+console.log(`Comparing ${from} → ${to ?? 'working folder'}\n`);
 const section = (title: string, symbol: string, lines: string[]) => {
 	if (!lines.length) return;
 	console.log(`${title} (${lines.length})`);
 	for (const line of lines.sort(byLabel)) console.log(`  ${symbol} ${line}`);
 	console.log();
 };
-section('Añadidas', '+', added);
-section('Modificadas', '~', modified);
-section('Eliminadas', '-', removed);
+section('Added', '+', added);
+section('Modified', '~', modified);
+section('Removed', '-', removed);
 
-if (!added.length && !modified.length && !removed.length) console.log('Sin cambios en content/vocab/.');
-else console.log(`Resumen: +${added.length} añadidas, ~${modified.length} modificadas, -${removed.length} eliminadas.`);
+if (!added.length && !modified.length && !removed.length) console.log('No changes in content/vocab/.');
+else console.log(`Summary: +${added.length} added, ~${modified.length} modified, -${removed.length} removed.`);

@@ -6,8 +6,6 @@ All commands are npm scripts. Run them from the project root. Extra options go a
 npm run audio -- --dry-run
 ```
 
-Console messages of the scripts are currently in Spanish (except `verify:wiktionary`, which is in English).
-
 ## Development
 
 | Command | What it does |

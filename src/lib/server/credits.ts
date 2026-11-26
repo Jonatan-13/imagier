@@ -32,7 +32,7 @@ function load(): { credits: Map<string, Credit>; tools: Tool[] } {
 		tools = parsed.data.tools;
 	}
 
-	if (problems.length) throw new Error(`Créditos inválidos:\n  ${problems.join('\n  ')}`);
+	if (problems.length) throw new Error(`Invalid credits:\n  ${problems.join('\n  ')}`);
 	return { credits, tools };
 }
 
