@@ -1,0 +1,15 @@
+{
+	"theme": "objects",
+	"images": {
+		"bouteille-1": {
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Steve A Johnson",
+			"url": "https://unsplash.com/photos/N-MqWXXZvNY",
+			"authorUrl": "https://unsplash.com/@steve_j",
+			"hasPeople": false,
+			"hasBrands": false
+		}
+	}
+}

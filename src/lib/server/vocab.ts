@@ -2,6 +2,7 @@ import MiniSearch from 'minisearch';
 import { vocabFileSchema, THEMES, type Entry } from '$lib/schema/vocab';
 import { searchOptions, type SearchDoc } from '$lib/search';
 import type { Card, Gender } from '$lib/types';
+import { isAiPhoto } from './credits';
 
 /**
  * Loads and validates all the vocabulary. Runs only on the server (at build time):
@@ -71,7 +72,8 @@ export function toCard(e: Entry): Card {
 		theme: e.theme,
 		translations: e.translations,
 		article,
-		gender
+		gender,
+		ai: isAiPhoto(e.theme, e.id, 1)
 	};
 }
 

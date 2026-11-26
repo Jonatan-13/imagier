@@ -11,4 +11,6 @@ export interface Card {
 	/** Article text as shown: "le", "l'", "le/la"… `null` if not applicable. */
 	article: string | null;
 	gender: Gender | null;
+	/** Is the first photo AI-generated? (shows the "AI" badge) */
+	ai?: boolean;
 }
