@@ -13,7 +13,7 @@ const config = {
 			// While not all photos exist, do not fail the build because of /img/*.webp.
 			// Missing ones are detected with `npm run validate:assets`; the page shows a placeholder.
 			handleHttpError: ({ path, message }) => {
-				if (/\/img\/[^/]+\.webp$/.test(path)) return;
+				if (/\/img\/.+\.webp$/.test(path)) return;
 				throw new Error(message);
 			}
 		}

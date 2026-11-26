@@ -1,0 +1,80 @@
+{
+	"voice": "fr-FR-Neural2-F",
+	"speakingRate": 0.75,
+	"files": {
+		"weather": {
+			"il-pleut": {
+				"text": "il pleut",
+				"hash": "3100169b5bdfaa50"
+			},
+			"il-pleut.ex1": {
+				"text": "Il pleut, prends ton parapluie.",
+				"hash": "498e301fd9a35b35"
+			},
+			"il-pleut.ex2": {
+				"text": "Il pleut souvent en automne.",
+				"hash": "cbee9f3eb08f29e1"
+			},
+			"neige": {
+				"text": "la neige",
+				"hash": "2bb86580fbdd60d3"
+			},
+			"neige.ex1": {
+				"text": "La neige couvre les montagnes.",
+				"hash": "9b924b0586e03254"
+			},
+			"neige.ex2": {
+				"text": "Les enfants jouent dans la neige.",
+				"hash": "51be8d923f424467"
+			},
+			"nuage": {
+				"text": "le nuage",
+				"hash": "1fba942505311c9f"
+			},
+			"nuage.ex1": {
+				"text": "Il y a un gros nuage dans le ciel.",
+				"hash": "6f1f923f72b3a4ea"
+			},
+			"nuage.ex2": {
+				"text": "Les nuages sont gris ce matin.",
+				"hash": "596f30dacfd18754"
+			},
+			"pluie": {
+				"text": "la pluie",
+				"hash": "5ab8443ccb5e1212"
+			},
+			"pluie.ex1": {
+				"text": "La pluie tombe depuis ce matin.",
+				"hash": "9cfc6010a3954386"
+			},
+			"pluie.ex2": {
+				"text": "J'aime marcher sous la pluie.",
+				"hash": "406017c562f3ac07"
+			},
+			"soleil": {
+				"text": "le soleil",
+				"hash": "91a78cc0c1f16b8a"
+			},
+			"soleil.ex1": {
+				"text": "Le soleil brille aujourd'hui.",
+				"hash": "eb5be722d6f2e9df"
+			},
+			"soleil.ex2": {
+				"text": "Nous mangeons au soleil.",
+				"hash": "d86e13719761ba45"
+			},
+			"vent": {
+				"text": "le vent",
+				"hash": "aea5d93d7f460dbc"
+			},
+			"vent.ex1": {
+				"text": "Il y a beaucoup de vent aujourd'hui.",
+				"hash": "c9443b0dfe2cd4f1"
+			},
+			"vent.ex2": {
+				"text": "Le vent bouge les feuilles.",
+				"hash": "376d222615d1ffc9"
+			}
+		}
+	}
+}
