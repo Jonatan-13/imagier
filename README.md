@@ -1,36 +1,77 @@
 # imagier
 
-Vocabulario francés (A1-A2) con imágenes, audio y búsqueda. Sitio estático (SvelteKit + `adapter-static`) para GitHub Pages.
+A free, personal French (A1–A2) vocabulary app: words with photos, audio, examples and search. Static site (SvelteKit + `adapter-static`) published on GitHub Pages. The interface is available in Spanish, English and French. For now it is for consultation only.
 
-## Primeros pasos
+## Quick start
 
 ```bash
-npm install          # instala SvelteKit, Svelte, Vite, MiniSearch, Zod…
-npm run validate     # valida los JSON de content/ con el esquema Zod
-npm run dev          # servidor de desarrollo (http://localhost:5173)
+npm install
+npm run validate     # validate content/ against the schemas
+npm run dev          # http://localhost:5173
 ```
 
-Otros comandos:
+All commands and their options are documented in [docs/commands.md](docs/commands.md). The most used:
 
-| Comando | Qué hace |
+| Command | What it does |
 |---|---|
-| `npm run build` | Genera el sitio estático en `build/` (falla si el contenido es inválido) |
-| `npm run preview` | Sirve `build/` localmente |
-| `npm run check` | Revisa tipos de Svelte/TypeScript |
-| `npm run validate:assets` | Además comprueba que existan las fotos y los audios |
-| `npm run test:schema` | Casos de prueba del esquema |
-| `npm run schema:export` | Regenera `content/vocab.schema.json` (autocompletado en VS Code) |
+| `npm run dev` / `build` / `preview` | Development server, static build into `build/`, local preview of the build. |
+| `npm run check` | Type-checks Svelte and TypeScript. |
+| `npm run validate` | Validates vocabulary, UI texts and the credits registry (`-- --strict` for publishing rules). |
+| `npm run test:schema` | Schema test cases. |
+| `npm run audio` | Generates the audio with Google Cloud TTS (idempotent, asks for the API key). |
+| `npm run images` | Optimizes original photos into WebP and creates draft credit entries. |
+| `npm run changes` | Lists words added, modified or removed since a git ref. |
+| `npm run verify:wiktionary` | Compares the entries with Wiktionnaire and lists the differences (by hand; see [docs/wiktionary.md](docs/wiktionary.md)). |
 
-## Estructura
+## Project layout
 
-- `content/vocab/<tema>.json`: vocabulario (una fuente de verdad por tema).
-- `content/ui/{es,en}.json`: textos de la interfaz.
-- `src/lib/schema/`: esquema Zod y rutas de archivos por convención.
-- `src/lib/server/vocab.ts`: carga y valida el contenido al compilar; construye el índice de búsqueda.
-- `src/routes/`: inicio (`/`), tema (`/t/<tema>`), palabra (`/w/<id>`) e índice (`/search-index.json`).
-- `static/img/<id>-<n>.webp` y `static/audio/<id>.slow.mp3`: fotos y audio (aún no existen; la interfaz muestra marcadores).
+```
+content/
+  vocab/<theme>.json            vocabulary, one file per theme (source of truth)
+  ui/{es,en,fr}.json            interface texts
+  credits/images/<theme>.json   photo credits
+  credits/tools.json            AI / speech tools and the terms reviewed
+  audio-manifest.json           what audio was generated (idempotence)
+  wiktionary-exceptions.json    differences with Wiktionnaire that were checked and accepted
+  vocab.schema.json             JSON Schema for editor autocompletion (generated)
+src/lib/schema/                 Zod schemas and the file path conventions
+src/lib/server/vocab.ts         loads and validates content at build time, builds the search index
+src/routes/                     home (/), theme (/t/<theme>), word (/w/<id>), search index
+static/img/<theme>/             optimized photos (committed)
+static/audio/<theme>/           generated audio (committed)
+assets-src/<theme>/             original photos (git-ignored)
+scripts/                        validate, audio, images, changes, tests
+docs/                           documentation
+```
 
-## Publicación
+## Documentation
 
-`.github/workflows/deploy.yml` valida, compila y publica en GitHub Pages al hacer push a `main`.
-En el repositorio: *Settings → Pages → Source: GitHub Actions*.
+- [docs/commands.md](docs/commands.md): every npm command and its options.
+- [docs/content-format.md](docs/content-format.md): fields of the vocabulary JSON and the file naming conventions.
+- [docs/credits.md](docs/credits.md): photo credits and tools registry, what is required locally and what is required to publish.
+- [docs/wiktionary.md](docs/wiktionary.md): the check against Wiktionnaire: what it compares, how to read the report, the exceptions file.
+
+## Content workflow
+
+1. Add or edit entries in `content/vocab/<theme>.json`; run `npm run validate`.
+2. Put original photos in `assets-src/<theme>/<id>-<n>.jpg` and run `npm run images`.
+3. Complete the new draft entries in `content/credits/images/<theme>.json` and mark them `reviewed`.
+4. Run `npm run audio` (requires a Google Cloud Text-to-Speech API key, asked on the console and never stored).
+5. Run `npm run changes` to review what changed, then commit.
+
+## Deployment
+
+`.github/workflows/deploy.yml` validates, builds and publishes to GitHub Pages on every push to `main`. In the repository: *Settings → Pages → Source: GitHub Actions*. The workflow runs with `CI=true`, so credits are validated in strict mode: every photo in `static/img/` needs a complete, `reviewed` credit or the deployment fails.
+
+## Planned work
+
+- Verification of words against Wiktionnaire (gender, plural, feminine, participle, auxiliary, present) using its public API. The contact address required in the `User-Agent` will be read from the `WIKTIONARY_CONTACT` environment variable and never stored in the repository. The report will go to the console and to a git-ignored file; accepted discrepancies will be kept in a hand-edited exceptions file.
+- Optionally a second, smaller image size (`SIZES` in `scripts/optimize-images.ts`).
+- Tatoeba sentences are supported by the schema (`source: "tatoeba"`) but not used yet.
+
+## License
+
+- **Code:** MIT, see [LICENSE](LICENSE).
+- **Original written content** (words, translations, definitions, example sentences, UI texts): CC BY 4.0, see [LICENSE-CONTENT](LICENSE-CONTENT).
+- **Photos:** not covered by the project's licenses. Each one keeps the license of its source (Unsplash, Pexels or Pixabay); see [docs/credits.md](docs/credits.md) and the `/credits` page.
+- **Audio:** not covered by CC BY. It is generated with Google Cloud Text-to-Speech and stays subject to its terms (it must not be used to train a competing speech model).
