@@ -1,6 +1,6 @@
 export type Gender = 'm' | 'f' | 'mf';
 
-/** Lo mínimo que necesita una tarjeta (lista de un tema, resultados de búsqueda). */
+/** The minimum a card needs (theme list, search results). */
 export interface Card {
 	id: string;
 	word: string;
@@ -8,7 +8,7 @@ export interface Card {
 	level: 'a1' | 'a2';
 	theme: string;
 	translations: { es: string; en: string };
-	/** Texto del artículo tal como se muestra: "le", "l'", "le/la"… `null` si no aplica. */
+	/** Article text as shown: "le", "l'", "le/la"… `null` if not applicable. */
 	article: string | null;
 	gender: Gender | null;
 }

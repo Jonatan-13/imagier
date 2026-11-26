@@ -3,7 +3,7 @@ import type { Options } from 'minisearch';
 export interface SearchDoc {
 	id: string;
 	word: string;
-	/** Plural, forma femenina y otras formas, para que "chevaux" encuentre "cheval". */
+	/** Plural, feminine and other forms, so that "chevaux" finds "cheval". */
 	forms: string;
 	es: string;
 	en: string;
@@ -11,7 +11,7 @@ export interface SearchDoc {
 	gender: string;
 }
 
-/** Minúsculas y sin tildes: "élève", "eleve" y "ÉLÈVE" son lo mismo. */
+/** Lowercase and without accents: "élève", "eleve" and "ÉLÈVE" are the same. */
 export const normalize = (s: string) =>
 	s
 		.toLowerCase()
@@ -19,8 +19,8 @@ export const normalize = (s: string) =>
 		.replace(/[̀-ͯ]/g, '');
 
 /**
- * Opciones compartidas por el servidor (que construye el índice al compilar)
- * y el navegador (que lo carga). Deben ser idénticas en ambos lados.
+ * Options shared by the server (which builds the index at build time)
+ * and the browser (which loads it). They must be identical on both sides.
  */
 export const searchOptions: Options<SearchDoc> = {
 	fields: ['word', 'forms', 'es', 'en'],

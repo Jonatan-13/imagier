@@ -1,9 +1,9 @@
 import type { Verb } from '$lib/schema/vocab';
 
 export interface Row {
-	/** "je", "tu", "il / elle"… (con elisión aplicada si hace falta) */
+	/** "je", "tu", "il / elle"… (with elision applied if needed) */
 	pronoun: string;
-	/** Forma conjugada, sin el pronombre. */
+	/** Conjugated form, without the pronoun. */
 	form: string;
 }
 
@@ -14,7 +14,7 @@ const AVOIR = ['ai', 'as', 'a', 'avons', 'avez', 'ont'];
 const ETRE = ['suis', 'es', 'est', 'sommes', 'êtes', 'sont'];
 const ALLER = ['vais', 'vas', 'va', 'allons', 'allez', 'vont'];
 
-/** "je" + palabra que empieza por vocal o h → "j'" (la h aspirada es rara en los verbos de A1-A2). */
+/** "je" + word starting with a vowel or h → "j'" (aspirated h is rare in A1-A2 verbs). */
 const startsWithVowelSound = (s: string) => /^[aeiouyàâäéèêëîïôöùûüœh]/i.test(s);
 
 function row(i: number, form: string): Row {
@@ -22,12 +22,12 @@ function row(i: number, form: string): Row {
 	return { pronoun: elide ? "j'" : PRONOUNS[i], form };
 }
 
-/** Presente: se guarda en el JSON. */
+/** Present tense: stored in the JSON. */
 export function present(v: Verb): Row[] {
 	return KEYS.map((k, i) => row(i, v.present[k]));
 }
 
-/** Passé composé: se arma con el auxiliar y el participio. Con "être" se indica la concordancia. */
+/** Passé composé: built from the auxiliary and the participle. With "être" the agreement is indicated. */
 export function passeCompose(v: Verb): Row[] {
 	const aux = v.auxiliary === 'avoir' ? AVOIR : ETRE;
 	return aux.map((a, i) => {
@@ -39,7 +39,7 @@ export function passeCompose(v: Verb): Row[] {
 	});
 }
 
-/** Futur proche: se arma con "aller" en presente + infinitivo. */
+/** Futur proche: built from "aller" in the present + infinitive. */
 export function futurProche(v: Verb): Row[] {
 	return ALLER.map((a, i) => row(i, `${a} ${v.word}`));
 }

@@ -1,2 +1,2 @@
-// Sitio 100 % estático: todas las páginas se generan al compilar.
+// 100% static site: all pages are generated at build time.
 export const prerender = true;

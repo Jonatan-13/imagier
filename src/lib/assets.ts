@@ -1,7 +1,7 @@
 import { base } from '$app/paths';
 
-/** Foto `n` (empezando en 1) de una entrada: static/img/<id>-<n>.webp */
+/** Photo `n` (starting at 1) of an entry: static/img/<id>-<n>.webp */
 export const imageUrl = (id: string, n: number) => `${base}/img/${id}-${n}.webp`;
 
-/** Audio lento: static/audio/<nombre>.slow.mp3 (nombre = id, id.ex1, id.ex2…) */
+/** Slow audio: static/audio/<name>.slow.mp3 (name = id, id.ex1, id.ex2…) */
 export const audioUrl = (name: string) => `${base}/audio/${name}.slow.mp3`;

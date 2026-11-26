@@ -1,6 +1,6 @@
 import { z } from 'zod/v4';
 
-/* ---------- Valores cerrados ---------- */
+/* ---------- Closed values ---------- */
 
 export const LEVELS = ['a1', 'a2'] as const;
 export const THEMES = [
@@ -17,11 +17,11 @@ export const EXAMPLE_SOURCES = ['ai', 'tatoeba', 'manual'] as const;
 
 const ARTICLES = ['le', 'la', "l'", 'les'] as const;
 
-/* ---------- Piezas pequeñas ---------- */
+/* ---------- Small pieces ---------- */
 
 const text = z.string().trim().min(1);
 
-/** Identificador estable: minúsculas, números y guiones (sin tildes). Ej.: `chat`, `lunettes-de-soleil`. */
+/** Stable identifier: lowercase, digits and hyphens (no accents). E.g.: `chat`, `lunettes-de-soleil`. */
 export const idSchema = z
 	.string()
 	.regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'id: solo minúsculas sin tildes, números y guiones');
@@ -31,23 +31,23 @@ const frEsEn = z.strictObject({ fr: text, es: text, en: text });
 
 const status = z.enum(REVIEW_STATUS);
 
-/** Una foto. El archivo se deriva del id y la posición (`chat-1.webp`, `chat-2.webp`…). */
+/** A photo. The file is derived from the id and position (`chat-1.webp`, `chat-2.webp`…). */
 const imageSchema = z.strictObject({
 	alt: esEn
 });
 
-/** Una frase de ejemplo. El audio se deriva del id y la posición (`chat.ex1.slow.mp3`…). */
+/** An example sentence. The audio is derived from the id and position (`chat.ex1.slow.mp3`…). */
 const exampleSchema = z.strictObject({
 	fr: text,
 	es: text,
 	en: text,
 	source: z.enum(EXAMPLE_SOURCES),
-	/** Solo si source = 'tatoeba': número de la frase, para atribuir. */
+	/** Only if source = 'tatoeba': sentence number, for attribution. */
 	tatoebaId: z.number().int().positive().optional(),
 	status
 });
 
-/* ---------- Campos comunes a todos los tipos ---------- */
+/* ---------- Fields common to all types ---------- */
 
 const common = {
 	id: idSchema,
@@ -58,13 +58,13 @@ const common = {
 	definitions: frEsEn,
 	synonyms: z.array(text).default([]),
 	antonyms: z.array(text).default([]),
-	/** Mínimo 1 en el MVP; el objetivo es 3 o más. */
+	/** Minimum 1 in the MVP; the goal is 3 or more. */
 	images: z.array(imageSchema).min(1),
-	/** Mínimo 1 (el MVP usa 2); el objetivo es 3 o más. */
+	/** Minimum 1 (the MVP uses 2); the goal is 3 or more. */
 	examples: z.array(exampleSchema).min(1)
 };
 
-/* ---------- Sustantivo ---------- */
+/* ---------- Noun ---------- */
 
 const feminineForm = z.strictObject({
 	word: text,
@@ -77,12 +77,12 @@ const nounSchema = z
 		...common,
 		type: z.literal('noun'),
 		word: text,
-		/** `mf` = nombre epiceno (un élève / une élève): misma palabra, dos artículos. */
+		/** `mf` = common-gender noun (un élève / une élève): same word, two articles. */
 		gender: z.enum(['m', 'f', 'mf']),
 		article: z.enum(ARTICLES).optional(),
 		articles: z.tuple([z.enum(['le', "l'"]), z.enum(['la', "l'"])]).optional(),
 		plural: text,
-		/** Solo cuando existe forma femenina propia (chat / chatte). */
+		/** Only when there is a feminine form of its own (chat / chatte). */
 		feminine: feminineForm.optional()
 	})
 	.superRefine((n, ctx) => {
@@ -100,11 +100,11 @@ const nounSchema = z
 		if (n.feminine && n.gender !== 'm') {
 			add('`feminine` solo se usa cuando el sustantivo base es masculino', 'feminine');
 		}
-		// `les` solo vale para plurales, no como artículo singular.
+		// `les` is only valid for plurals, not as a singular article.
 		if (n.article === 'les') add("`article` singular no puede ser 'les'", 'article');
 	});
 
-/* ---------- Verbo ---------- */
+/* ---------- Verb ---------- */
 
 const persons = z.strictObject({
 	je: text,
@@ -118,27 +118,27 @@ const persons = z.strictObject({
 const verbSchema = z.strictObject({
 	...common,
 	type: z.literal('verb'),
-	/** Infinitivo. */
+	/** Infinitive. */
 	word: text,
 	group: z.union([z.literal(1), z.literal(2), z.literal(3)]),
 	auxiliary: z.enum(['avoir', 'être']),
 	participle: text,
 	reflexive: z.boolean().optional(),
-	/** Formas sin pronombre (la app añade je / j'). El futur proche y el passé composé se arman en la app. */
+	/** Forms without pronoun (the app adds je / j'). Futur proche and passé composé are built in the app. */
 	present: persons
 });
 
-/* ---------- Adjetivo ---------- */
+/* ---------- Adjective ---------- */
 
 const adjectiveSchema = z.strictObject({
 	...common,
 	type: z.literal('adjective'),
-	/** Forma de diccionario (masculino singular). */
+	/** Dictionary form (masculine singular). */
 	word: text,
 	forms: z.strictObject({ m: text, f: text, mp: text, fp: text })
 });
 
-/* ---------- Expresión ---------- */
+/* ---------- Phrase ---------- */
 
 const nounPhrase = z
 	.strictObject({
@@ -146,7 +146,7 @@ const nounPhrase = z
 		gender: z.enum(['m', 'f']),
 		number: z.enum(['singular', 'plural']),
 		article: z.enum(ARTICLES),
-		/** Solo si es singular. */
+		/** Only if singular. */
 		plural: text.optional()
 	})
 	.superRefine((g, ctx) => {
@@ -166,11 +166,11 @@ const phraseSchema = z.strictObject({
 	...common,
 	type: z.literal('phrase'),
 	word: text,
-	/** `nounPhrase` (lunettes de soleil) lleva género y artículo; `fixed` (à bientôt) no. */
+	/** `nounPhrase` (lunettes de soleil) has gender and article; `fixed` (à bientôt) does not. */
 	grammar: z.discriminatedUnion('kind', [nounPhrase, fixedPhrase])
 });
 
-/* ---------- Entrada y archivo de tema ---------- */
+/* ---------- Entry and theme file ---------- */
 
 export const entrySchema = z.discriminatedUnion('type', [
 	nounSchema,
@@ -179,9 +179,9 @@ export const entrySchema = z.discriminatedUnion('type', [
 	phraseSchema
 ]);
 
-/** Un archivo `content/vocab/<theme>.json`. */
+/** A `content/vocab/<theme>.json` file. */
 export const vocabFileSchema = z.strictObject({
-	/** Permite el autocompletado en VS Code. */
+	/** Enables autocompletion in VS Code. */
 	$schema: z.string().optional(),
 	theme: z.enum(THEMES),
 	entries: z.array(entrySchema)

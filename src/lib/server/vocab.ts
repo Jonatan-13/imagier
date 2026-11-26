@@ -4,8 +4,8 @@ import { searchOptions, type SearchDoc } from '$lib/search';
 import type { Card, Gender } from '$lib/types';
 
 /**
- * Carga y valida todo el vocabulario. Se ejecuta solo en el servidor (al compilar):
- * si algún JSON no cumple el esquema, la compilación falla.
+ * Loads and validates all the vocabulary. Runs only on the server (at build time):
+ * if any JSON violates the schema, the build fails.
  */
 const files = import.meta.glob('/content/vocab/*.json', { eager: true, import: 'default' });
 
@@ -46,7 +46,7 @@ export function entriesOfTheme(theme: string): Entry[] {
 	return allEntries.filter((e) => e.theme === theme);
 }
 
-/** Texto del artículo y género tal como se muestran en pantalla. */
+/** Article text and gender as shown on screen. */
 function articleInfo(e: Entry): { article: string | null; gender: Gender | null } {
 	if (e.type === 'noun') {
 		if (e.gender === 'mf') {
@@ -75,7 +75,7 @@ export function toCard(e: Entry): Card {
 	};
 }
 
-/** Índice de búsqueda serializado (se publica como /search-index.json). */
+/** Serialized search index (published as /search-index.json). */
 export function buildSearchIndex(): string {
 	const docs: SearchDoc[] = allEntries.map((e) => {
 		const { article, gender } = articleInfo(e);

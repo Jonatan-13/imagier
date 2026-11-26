@@ -2,7 +2,7 @@ import { error } from '@sveltejs/kit';
 import { THEMES, entriesOfTheme, toCard } from '$lib/server/vocab';
 import type { EntryGenerator, PageServerLoad } from './$types';
 
-// Le dice a SvelteKit qué páginas generar al compilar.
+// Tells SvelteKit which pages to generate at build time.
 export const entries: EntryGenerator = () => THEMES.map((theme) => ({ theme }));
 
 export const load: PageServerLoad = ({ params }) => {

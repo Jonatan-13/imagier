@@ -5,13 +5,13 @@ import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 const config = {
 	preprocess: vitePreprocess(),
 	kit: {
-		// Sitio 100 % estático para GitHub Pages.
+		// 100% static site for GitHub Pages.
 		adapter: adapter({ pages: 'build', assets: 'build', fallback: undefined, strict: true }),
-		// En GitHub Pages el sitio vive en /imagier; el workflow define BASE_PATH.
+		// On GitHub Pages the site lives at /imagier; the workflow sets BASE_PATH.
 		paths: { base: process.env.BASE_PATH ?? '' },
 		prerender: {
-			// Mientras no existan todas las fotos, no fallar la compilación por /img/*.webp.
-			// Las que falten se detectan con `npm run validate:assets`; la página muestra un marcador.
+			// While not all photos exist, do not fail the build because of /img/*.webp.
+			// Missing ones are detected with `npm run validate:assets`; the page shows a placeholder.
 			handleHttpError: ({ path, message }) => {
 				if (/\/img\/[^/]+\.webp$/.test(path)) return;
 				throw new Error(message);

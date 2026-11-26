@@ -1,6 +1,6 @@
 import { buildSearchIndex } from '$lib/server/vocab';
 
-// Se genera una sola vez al compilar y se publica como archivo estático.
+// Generated once at build time and published as a static file.
 export const prerender = true;
 
 export function GET() {
