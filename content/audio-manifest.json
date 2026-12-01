@@ -2,6 +2,1502 @@
 	"voice": "fr-FR-Neural2-F",
 	"speakingRate": 0.75,
 	"files": {
+		"actions": {
+			"aller": {
+				"text": "aller",
+				"hash": "2b53d4a27017b443"
+			},
+			"aller.ex1": {
+				"text": "Je vais à l'école.",
+				"hash": "da27fbc3cc80d844"
+			},
+			"aller.ex2": {
+				"text": "Nous allons au marché.",
+				"hash": "f3a5f64cfb327bf4"
+			},
+			"boire": {
+				"text": "boire",
+				"hash": "329045018587dbe3"
+			},
+			"boire.ex1": {
+				"text": "Je bois de l'eau.",
+				"hash": "e1633d0f92444ff9"
+			},
+			"boire.ex2": {
+				"text": "Les enfants boivent du lait.",
+				"hash": "6bfbe05cf03940d3"
+			},
+			"courir": {
+				"text": "courir",
+				"hash": "b4b0cdbd5efd14cb"
+			},
+			"courir.ex1": {
+				"text": "Les enfants courent dans le parc.",
+				"hash": "2773d932306cad8c"
+			},
+			"courir.ex2": {
+				"text": "Je cours tous les matins.",
+				"hash": "9e45332d5217e298"
+			},
+			"dormir": {
+				"text": "dormir",
+				"hash": "4ec2a12331a0fc8c"
+			},
+			"dormir.ex1": {
+				"text": "Le bébé dort dans son lit.",
+				"hash": "1e91a2cad5c64658"
+			},
+			"dormir.ex2": {
+				"text": "Je dors huit heures par nuit.",
+				"hash": "76fa6b8b2f0c5406"
+			},
+			"ecrire": {
+				"text": "écrire",
+				"hash": "2fc980aa444d4fb8"
+			},
+			"ecrire.ex1": {
+				"text": "J'écris une lettre à mon ami.",
+				"hash": "ab2b470a30161c07"
+			},
+			"ecrire.ex2": {
+				"text": "Il écrit son nom sur la feuille.",
+				"hash": "d2e87f81860a9ca3"
+			},
+			"finir": {
+				"text": "finir",
+				"hash": "5ccff9ce8e0ebc50"
+			},
+			"finir.ex1": {
+				"text": "Le film finit à dix heures.",
+				"hash": "0474828845d30771"
+			},
+			"finir.ex2": {
+				"text": "Je finis mon travail à six heures.",
+				"hash": "cbd3151b4c037aba"
+			},
+			"lire": {
+				"text": "lire",
+				"hash": "23eea348be883772"
+			},
+			"lire.ex1": {
+				"text": "Je lis un livre le soir.",
+				"hash": "2f180b7354f9aa13"
+			},
+			"lire.ex2": {
+				"text": "Elle lit le journal.",
+				"hash": "d62d938ad76b092e"
+			},
+			"manger": {
+				"text": "manger",
+				"hash": "663c60012ed9b5e2"
+			},
+			"manger.ex1": {
+				"text": "Nous mangeons à midi.",
+				"hash": "16fe1b13bfd9753d"
+			},
+			"manger.ex2": {
+				"text": "Je mange une pomme.",
+				"hash": "9a06443f37d74357"
+			},
+			"parler": {
+				"text": "parler",
+				"hash": "2568f200f093e126"
+			},
+			"parler.ex1": {
+				"text": "Il parle français et espagnol.",
+				"hash": "5bba4743c39ff0f7"
+			},
+			"parler.ex2": {
+				"text": "Je parle avec ma voisine.",
+				"hash": "dcf80262c9d9005f"
+			}
+		},
+		"adjectives": {
+			"chaud": {
+				"text": "chaud",
+				"hash": "fd096a29b9ec15a0"
+			},
+			"chaud.ex1": {
+				"text": "Le thé est très chaud.",
+				"hash": "7a6f8c2dbabd2c39"
+			},
+			"chaud.ex2": {
+				"text": "J'aime la soupe chaude.",
+				"hash": "b7c03d46f6a11fc1"
+			},
+			"content": {
+				"text": "content",
+				"hash": "30a21f9a8af713dc"
+			},
+			"content.ex1": {
+				"text": "Je suis content de te voir.",
+				"hash": "121fbacf3dd3556a"
+			},
+			"content.ex2": {
+				"text": "Elle est contente de son cadeau.",
+				"hash": "f9239b759d317449"
+			},
+			"froid": {
+				"text": "froid",
+				"hash": "4be4a0f3c5d7ce55"
+			},
+			"froid.ex1": {
+				"text": "L'eau est froide.",
+				"hash": "1dffaf9b016d2f4a"
+			},
+			"froid.ex2": {
+				"text": "Mon café est froid.",
+				"hash": "e014c80f26cbf868"
+			},
+			"grand": {
+				"text": "grand",
+				"hash": "571406e09351a1bd"
+			},
+			"grand.ex1": {
+				"text": "Cette maison est très grande.",
+				"hash": "6b71cb396f3fe4f8"
+			},
+			"grand.ex2": {
+				"text": "Mon frère est grand.",
+				"hash": "f140c7cea8ca6dc2"
+			},
+			"heureux": {
+				"text": "heureux",
+				"hash": "0a0ad4334db67122"
+			},
+			"heureux.ex1": {
+				"text": "Ils sont heureux ensemble.",
+				"hash": "c0293c2b944d1f4b"
+			},
+			"heureux.ex2": {
+				"text": "Elle est heureuse à Paris.",
+				"hash": "630baddc06ac3692"
+			},
+			"petit": {
+				"text": "petit",
+				"hash": "52687b71f1e30a70"
+			},
+			"petit.ex1": {
+				"text": "J'ai un petit chat.",
+				"hash": "5b0d3ca5e4a2e86f"
+			},
+			"petit.ex2": {
+				"text": "La petite fille joue au parc.",
+				"hash": "3c02b9c8668ea0bc"
+			}
+		},
+		"animals": {
+			"canard": {
+				"text": "le canard",
+				"hash": "911c0a710cb071ce"
+			},
+			"canard.ex1": {
+				"text": "Les canards nagent sur le lac.",
+				"hash": "1d922cd98808fd9d"
+			},
+			"canard.ex2": {
+				"text": "Le canard traverse la route.",
+				"hash": "24aadec51239f6e2"
+			},
+			"chat": {
+				"text": "le chat",
+				"hash": "c3b9ba91df5ab3d2"
+			},
+			"chat.ex1": {
+				"text": "Le chat dort sur le canapé.",
+				"hash": "b4c8690751631995"
+			},
+			"chat.ex2": {
+				"text": "J'ai un chat noir.",
+				"hash": "55ff9d5dc0024d73"
+			},
+			"chatte": {
+				"text": "la chatte",
+				"hash": "98acba3502517685"
+			},
+			"cheval": {
+				"text": "le cheval",
+				"hash": "3a90fa919c39c05b"
+			},
+			"cheval.ex1": {
+				"text": "Le cheval court dans le champ.",
+				"hash": "0934f924dedc37df"
+			},
+			"cheval.ex2": {
+				"text": "Les chevaux mangent de l'herbe.",
+				"hash": "6d7612ca06b3e246"
+			},
+			"chien": {
+				"text": "le chien",
+				"hash": "8746829327626634"
+			},
+			"chien.ex1": {
+				"text": "Le chien joue dans le jardin.",
+				"hash": "ee247359df4dcfc3"
+			},
+			"chien.ex2": {
+				"text": "Mon chien aime courir.",
+				"hash": "1c5f2b79a9e15495"
+			},
+			"chienne": {
+				"text": "la chienne",
+				"hash": "0ec697e6d8231293"
+			},
+			"elephant": {
+				"text": "l'éléphant",
+				"hash": "ca9b32e2ea39f879"
+			},
+			"elephant.ex1": {
+				"text": "L'éléphant boit de l'eau avec sa trompe.",
+				"hash": "7e9eabeaf2d72888"
+			},
+			"elephant.ex2": {
+				"text": "Au zoo, nous voyons un éléphant.",
+				"hash": "758de47bde608c79"
+			},
+			"elephante": {
+				"text": "l'éléphante",
+				"hash": "08a7e17c694f0707"
+			},
+			"lapin": {
+				"text": "le lapin",
+				"hash": "0b10e611cb85e6c5"
+			},
+			"lapin.ex1": {
+				"text": "Le lapin mange une carotte.",
+				"hash": "60fa87d9073fe830"
+			},
+			"lapin.ex2": {
+				"text": "Le lapin saute dans le jardin.",
+				"hash": "4fc3711e6bb740e8"
+			},
+			"lapine": {
+				"text": "la lapine",
+				"hash": "b59dcbb37fb82a1c"
+			},
+			"oiseau": {
+				"text": "l'oiseau",
+				"hash": "2d27b2cf9d10c23f"
+			},
+			"oiseau.ex1": {
+				"text": "L'oiseau chante dans l'arbre.",
+				"hash": "d599c6ae92eaba57"
+			},
+			"oiseau.ex2": {
+				"text": "Il y a deux oiseaux sur le toit.",
+				"hash": "4e141b5bb919c372"
+			},
+			"poisson": {
+				"text": "le poisson",
+				"hash": "8d485dea73a5b5ca"
+			},
+			"poisson.ex1": {
+				"text": "Le poisson nage dans l'aquarium.",
+				"hash": "1541b6b97ba36f72"
+			},
+			"poisson.ex2": {
+				"text": "Nous mangeons du poisson le vendredi.",
+				"hash": "0d29d800baa69a2e"
+			},
+			"souris": {
+				"text": "la souris",
+				"hash": "b1141a2ee1497ab5"
+			},
+			"souris.ex1": {
+				"text": "La souris mange du fromage.",
+				"hash": "7e24637167206732"
+			},
+			"souris.ex2": {
+				"text": "Il y a une souris dans la cuisine.",
+				"hash": "ec3bde2052f08093"
+			},
+			"vache": {
+				"text": "la vache",
+				"hash": "0256bb6abbf17d6b"
+			},
+			"vache.ex1": {
+				"text": "La vache mange de l'herbe.",
+				"hash": "72eebd41d84e9562"
+			},
+			"vache.ex2": {
+				"text": "Le fermier a dix vaches.",
+				"hash": "616314b2f6caecd4"
+			}
+		},
+		"clothing": {
+			"bonnet": {
+				"text": "le bonnet",
+				"hash": "0d9b6eb69f415ac3"
+			},
+			"bonnet.ex1": {
+				"text": "Il porte un bonnet en hiver.",
+				"hash": "badaa5d2fd67242d"
+			},
+			"bonnet.ex2": {
+				"text": "Mon bonnet est gris.",
+				"hash": "160662b17102f667"
+			},
+			"bottes": {
+				"text": "les bottes",
+				"hash": "e7135f64cf88eecd"
+			},
+			"bottes.ex1": {
+				"text": "Il met des bottes quand il pleut.",
+				"hash": "8f6e60caee842759"
+			},
+			"bottes.ex2": {
+				"text": "Mes bottes sont dans l'entrée.",
+				"hash": "4ee22795069fa3f6"
+			},
+			"calecon": {
+				"text": "le caleçon",
+				"hash": "36843b755967a39f"
+			},
+			"calecon.ex1": {
+				"text": "Il met un caleçon propre.",
+				"hash": "f4e0286e55ae6aae"
+			},
+			"calecon.ex2": {
+				"text": "Ce caleçon est trop petit.",
+				"hash": "af7102ce1dea6e67"
+			},
+			"casquette": {
+				"text": "la casquette",
+				"hash": "09d7a04d8bfe8006"
+			},
+			"casquette.ex1": {
+				"text": "Il porte une casquette rouge.",
+				"hash": "344559e92c17ba98"
+			},
+			"casquette.ex2": {
+				"text": "Ma casquette est sur la chaise.",
+				"hash": "72529280cce5a0e8"
+			},
+			"ceinture": {
+				"text": "la ceinture",
+				"hash": "ab59a6929b95a3c0"
+			},
+			"ceinture.ex1": {
+				"text": "Il met une ceinture noire.",
+				"hash": "68eba1fe9b32ac74"
+			},
+			"ceinture.ex2": {
+				"text": "Cette ceinture est trop petite.",
+				"hash": "85c669ebab7eeee9"
+			},
+			"chapeau": {
+				"text": "le chapeau",
+				"hash": "0441a8d3a9e6a8f7"
+			},
+			"chapeau.ex1": {
+				"text": "Il porte un chapeau noir.",
+				"hash": "e7a05f2f6e04b0dc"
+			},
+			"chapeau.ex2": {
+				"text": "Le chapeau est sur la table.",
+				"hash": "bd30398251e6e964"
+			},
+			"chaussettes": {
+				"text": "les chaussettes",
+				"hash": "2fde2cc07bdd4341"
+			},
+			"chaussettes.ex1": {
+				"text": "Je mets mes chaussettes.",
+				"hash": "8cc77779b168845b"
+			},
+			"chaussettes.ex2": {
+				"text": "Où sont mes chaussettes ?",
+				"hash": "2b84b39e6be1a198"
+			},
+			"chaussures": {
+				"text": "les chaussures",
+				"hash": "6732223bc16c4d7f"
+			},
+			"chaussures.ex1": {
+				"text": "J'ai besoin de nouvelles chaussures.",
+				"hash": "d37ff468de22bc73"
+			},
+			"chaussures.ex2": {
+				"text": "Enlève tes chaussures, s'il te plaît.",
+				"hash": "cb76c1e0ae63273c"
+			},
+			"chemise": {
+				"text": "la chemise",
+				"hash": "a138bfb234ba0926"
+			},
+			"chemise.ex1": {
+				"text": "Il met une chemise bleue.",
+				"hash": "7d1a5b9769d22631"
+			},
+			"chemise.ex2": {
+				"text": "Cette chemise est trop petite.",
+				"hash": "b64730a24e9ddc70"
+			},
+			"costume": {
+				"text": "le costume",
+				"hash": "78785ac4ed85e968"
+			},
+			"costume.ex1": {
+				"text": "Mon père porte un costume au travail.",
+				"hash": "4497c20ffcd61a0b"
+			},
+			"costume.ex2": {
+				"text": "Ce costume est élégant.",
+				"hash": "9a93b1d953d1fcb8"
+			},
+			"cravate": {
+				"text": "la cravate",
+				"hash": "455f6c092dfd3ae3"
+			},
+			"cravate.ex1": {
+				"text": "Mon père porte une cravate.",
+				"hash": "692c0f53ab265d0d"
+			},
+			"cravate.ex2": {
+				"text": "Cette cravate est bleue.",
+				"hash": "01c4e85c68692ad0"
+			},
+			"echarpe": {
+				"text": "l'écharpe",
+				"hash": "5050014c536b7a5d"
+			},
+			"echarpe.ex1": {
+				"text": "Mets ton écharpe, il fait froid.",
+				"hash": "a623c9d962c90f72"
+			},
+			"echarpe.ex2": {
+				"text": "Cette écharpe est très douce.",
+				"hash": "dbb61e5925e51b5c"
+			},
+			"gants": {
+				"text": "les gants",
+				"hash": "cfab5075300d315f"
+			},
+			"gants.ex1": {
+				"text": "Mets tes gants, il fait froid.",
+				"hash": "942d48e651eafa41"
+			},
+			"gants.ex2": {
+				"text": "J'ai perdu mes gants.",
+				"hash": "e72ff2d1dfec4093"
+			},
+			"jupe": {
+				"text": "la jupe",
+				"hash": "f7027fa39b7f1cc1"
+			},
+			"jupe.ex1": {
+				"text": "Elle porte une jupe courte.",
+				"hash": "59f087825d13ab78"
+			},
+			"jupe.ex2": {
+				"text": "Cette jupe est bleue.",
+				"hash": "61e7a4c20cefb9a6"
+			},
+			"lunettes": {
+				"text": "les lunettes",
+				"hash": "e15116cf7c8720e8"
+			},
+			"lunettes.ex1": {
+				"text": "Je ne trouve pas mes lunettes.",
+				"hash": "f3471e9e83e4dbe6"
+			},
+			"lunettes.ex2": {
+				"text": "Il porte des lunettes rondes.",
+				"hash": "6e0d27d85400dde2"
+			},
+			"pantalon": {
+				"text": "le pantalon",
+				"hash": "d6a29ecf50410758"
+			},
+			"pantalon.ex1": {
+				"text": "Je porte un pantalon noir.",
+				"hash": "a2200335d4362a3f"
+			},
+			"pantalon.ex2": {
+				"text": "Ce pantalon est trop long.",
+				"hash": "f2d97655b5f35186"
+			},
+			"pyjama": {
+				"text": "le pyjama",
+				"hash": "540e4cb556f7822e"
+			},
+			"pyjama.ex1": {
+				"text": "Je mets mon pyjama le soir.",
+				"hash": "d776f1366096c403"
+			},
+			"pyjama.ex2": {
+				"text": "Le pyjama est très doux.",
+				"hash": "3752db4a7c1ca2eb"
+			},
+			"robe": {
+				"text": "la robe",
+				"hash": "1dab6bb9931a3c21"
+			},
+			"robe.ex1": {
+				"text": "Elle porte une robe longue.",
+				"hash": "6cffab21d621df96"
+			},
+			"robe.ex2": {
+				"text": "Cette robe est très jolie.",
+				"hash": "0a822cfaf66f6f9e"
+			},
+			"sous-vetements": {
+				"text": "les sous-vêtements",
+				"hash": "df11f79099228e68"
+			},
+			"sous-vetements.ex1": {
+				"text": "Je range mes sous-vêtements dans le tiroir.",
+				"hash": "89f4d7d39eaa5bc0"
+			},
+			"sous-vetements.ex2": {
+				"text": "Elle achète des sous-vêtements en coton.",
+				"hash": "15b509a7815a12ae"
+			},
+			"soutien-gorge": {
+				"text": "le soutien-gorge",
+				"hash": "8bcc1496cb7fa3f9"
+			},
+			"soutien-gorge.ex1": {
+				"text": "Elle achète un soutien-gorge.",
+				"hash": "7ec46ceeff0a3c3b"
+			},
+			"soutien-gorge.ex2": {
+				"text": "Ce soutien-gorge est noir.",
+				"hash": "20f042a6a52d6289"
+			},
+			"t-shirt": {
+				"text": "le t-shirt",
+				"hash": "c7d4ac9eec77e563"
+			},
+			"t-shirt.ex1": {
+				"text": "Il porte un t-shirt blanc.",
+				"hash": "6383517d03f154b9"
+			},
+			"t-shirt.ex2": {
+				"text": "J'aime ce t-shirt.",
+				"hash": "cf90b2fd769a06b7"
+			},
+			"talons": {
+				"text": "les talons",
+				"hash": "7ebd9649f4f42ed3"
+			},
+			"talons.ex1": {
+				"text": "Elle porte des talons hauts.",
+				"hash": "f29b89ab637adaae"
+			},
+			"talons.ex2": {
+				"text": "Ces talons sont trop hauts.",
+				"hash": "e3ed441dfa38f83e"
+			},
+			"veste": {
+				"text": "la veste",
+				"hash": "f542116891c107eb"
+			},
+			"veste.ex1": {
+				"text": "Mets ta veste, il fait froid.",
+				"hash": "b7dd6bf06caed432"
+			},
+			"veste.ex2": {
+				"text": "J'ai oublié ma veste.",
+				"hash": "ebf862eadf893cb6"
+			},
+			"vetements": {
+				"text": "les vêtements",
+				"hash": "811c077a4bd4ae3b"
+			},
+			"vetements.ex1": {
+				"text": "Je range mes vêtements dans l'armoire.",
+				"hash": "411bb1b9056b49ec"
+			},
+			"vetements.ex2": {
+				"text": "Ces vêtements sont propres.",
+				"hash": "0c94f05cd110ab7d"
+			}
+		},
+		"colors": {
+			"couleur-blanc": {
+				"text": "blanc",
+				"hash": "419a6d3380b71d1d"
+			},
+			"couleur-blanc.ex1": {
+				"text": "Le chat est blanc.",
+				"hash": "80d9ca4dec04df25"
+			},
+			"couleur-blanc.ex2": {
+				"text": "La neige est blanche.",
+				"hash": "4c8487ffd453bf70"
+			},
+			"couleur-bleu": {
+				"text": "bleu",
+				"hash": "18452736a428cca6"
+			},
+			"couleur-bleu.ex1": {
+				"text": "Le ciel est bleu.",
+				"hash": "ad1ed76f1a6ba702"
+			},
+			"couleur-bleu.ex2": {
+				"text": "Il a les yeux bleus.",
+				"hash": "b37db3de7335f922"
+			},
+			"couleur-gris": {
+				"text": "gris",
+				"hash": "019191e8e05e3f59"
+			},
+			"couleur-gris.ex1": {
+				"text": "Le ciel est gris aujourd'hui.",
+				"hash": "b779c664b10574e2"
+			},
+			"couleur-gris.ex2": {
+				"text": "Il porte un costume gris.",
+				"hash": "30def171a6554691"
+			},
+			"couleur-jaune": {
+				"text": "jaune",
+				"hash": "1de3b97ca5b5a5bf"
+			},
+			"couleur-jaune.ex1": {
+				"text": "Le soleil est jaune.",
+				"hash": "89af326e9ee7bd1e"
+			},
+			"couleur-jaune.ex2": {
+				"text": "Elle porte un imperméable jaune.",
+				"hash": "34d5944ab65f3886"
+			},
+			"couleur-marron": {
+				"text": "marron",
+				"hash": "3870061cefaf48f7"
+			},
+			"couleur-marron.ex1": {
+				"text": "Mes chaussures sont marron.",
+				"hash": "54c894c631ed184f"
+			},
+			"couleur-marron.ex2": {
+				"text": "Il a les yeux marron.",
+				"hash": "533a1eb4b853bfc9"
+			},
+			"couleur-noir": {
+				"text": "noir",
+				"hash": "40db9adf2ad44a2f"
+			},
+			"couleur-noir.ex1": {
+				"text": "Mon café est noir.",
+				"hash": "fea0ab0beb2c033a"
+			},
+			"couleur-noir.ex2": {
+				"text": "J'ai une petite robe noire.",
+				"hash": "65ba1d6e5903f523"
+			},
+			"couleur-orange": {
+				"text": "orange",
+				"hash": "6765df4a932553c7"
+			},
+			"couleur-orange.ex1": {
+				"text": "Ma voiture est orange.",
+				"hash": "a14531d169b2e574"
+			},
+			"couleur-orange.ex2": {
+				"text": "Elle porte une écharpe orange.",
+				"hash": "203659b2b12562cc"
+			},
+			"couleur-rose": {
+				"text": "rose",
+				"hash": "42216d619ed243fe"
+			},
+			"couleur-rose.ex1": {
+				"text": "La fleur est rose.",
+				"hash": "922cabc99aa8310d"
+			},
+			"couleur-rose.ex2": {
+				"text": "Elle a une robe rose.",
+				"hash": "7b64de6e0eecee93"
+			},
+			"couleur-rouge": {
+				"text": "rouge",
+				"hash": "5c218aa969385c11"
+			},
+			"couleur-rouge.ex1": {
+				"text": "La pomme est rouge.",
+				"hash": "f8395ed3a130947f"
+			},
+			"couleur-rouge.ex2": {
+				"text": "J'aime la voiture rouge.",
+				"hash": "e1eabcb2aa6404aa"
+			},
+			"couleur-vert": {
+				"text": "vert",
+				"hash": "3a30b7d52b0d3478"
+			},
+			"couleur-vert.ex1": {
+				"text": "L'herbe est verte.",
+				"hash": "1ee332bf74800a17"
+			},
+			"couleur-vert.ex2": {
+				"text": "Je mange une pomme verte.",
+				"hash": "e1272441d858bc44"
+			},
+			"couleur-violet": {
+				"text": "violet",
+				"hash": "4c54b5d10ee641cb"
+			},
+			"couleur-violet.ex1": {
+				"text": "Il porte une chemise violette.",
+				"hash": "2e7362bdb1239359"
+			},
+			"couleur-violet.ex2": {
+				"text": "Les raisins sont violets.",
+				"hash": "17968e62454788a2"
+			}
+		},
+		"courtesy": {
+			"avec-plaisir": {
+				"text": "avec plaisir",
+				"hash": "e43f226f13c2c499"
+			},
+			"avec-plaisir.ex1": {
+				"text": "Tu peux m'aider ? — Avec plaisir !",
+				"hash": "1659404cadee58ea"
+			},
+			"avec-plaisir.ex2": {
+				"text": "Je viendrai avec plaisir à ta fête.",
+				"hash": "698344fcf89d7285"
+			},
+			"bonjour": {
+				"text": "bonjour",
+				"hash": "6db2953c01f4e8f9"
+			},
+			"bonjour.ex1": {
+				"text": "Bonjour, comment allez-vous ?",
+				"hash": "bcf2c688c0e280eb"
+			},
+			"bonjour.ex2": {
+				"text": "Bonjour madame, je voudrais du pain.",
+				"hash": "201ce1f40145c8d2"
+			},
+			"de-rien": {
+				"text": "de rien",
+				"hash": "257820887f6b55a8"
+			},
+			"de-rien.ex1": {
+				"text": "Merci pour le livre ! — De rien.",
+				"hash": "c96a4e01fce9d290"
+			},
+			"de-rien.ex2": {
+				"text": "De rien, c'est un plaisir.",
+				"hash": "8d4a8fbb100fb0d8"
+			},
+			"merci": {
+				"text": "merci",
+				"hash": "f48221e4612531cb"
+			},
+			"merci.ex1": {
+				"text": "Merci beaucoup pour ton aide.",
+				"hash": "aedd32c25c63af28"
+			},
+			"merci.ex2": {
+				"text": "Merci, c'est très gentil.",
+				"hash": "c4d7c4acfdd17640"
+			},
+			"sil-vous-plait": {
+				"text": "s'il vous plaît",
+				"hash": "4d34c7eecd6f1fff"
+			},
+			"sil-vous-plait.ex1": {
+				"text": "Un café, s'il vous plaît.",
+				"hash": "37742837b550073c"
+			},
+			"sil-vous-plait.ex2": {
+				"text": "Pouvez-vous m'aider, s'il vous plaît ?",
+				"hash": "f0dbb19036ae8adf"
+			}
+		},
+		"food": {
+			"eau": {
+				"text": "l'eau",
+				"hash": "ebc5e3ff53a82453"
+			},
+			"eau.ex1": {
+				"text": "Je bois un verre d'eau.",
+				"hash": "2e695782d76bd721"
+			},
+			"eau.ex2": {
+				"text": "L'eau est froide.",
+				"hash": "1dffaf9b016d2f4a"
+			},
+			"orange": {
+				"text": "l'orange",
+				"hash": "7b88d181f70cd168"
+			},
+			"orange.ex1": {
+				"text": "Je bois un jus d'orange.",
+				"hash": "e392c5b1b5bd74fe"
+			},
+			"orange.ex2": {
+				"text": "Cette orange est très sucrée.",
+				"hash": "fc24770598033a8c"
+			}
+		},
+		"nature": {
+			"fleur": {
+				"text": "la fleur",
+				"hash": "1272544fb8cbf055"
+			},
+			"fleur.ex1": {
+				"text": "Elle offre une fleur à sa mère.",
+				"hash": "131a3e02e97f1a12"
+			},
+			"fleur.ex2": {
+				"text": "Cette fleur est rose.",
+				"hash": "d899c408e239da21"
+			},
+			"lune": {
+				"text": "la lune",
+				"hash": "b11a950d6ba0d174"
+			},
+			"lune.ex1": {
+				"text": "La lune est pleine ce soir.",
+				"hash": "8bf801629b538b4b"
+			},
+			"lune.ex2": {
+				"text": "On voit la lune dans le ciel.",
+				"hash": "ff608e034ad914c7"
+			}
+		},
+		"numbers": {
+			"nombre-1": {
+				"text": "un",
+				"hash": "56963e22400478b3"
+			},
+			"nombre-1.ex1": {
+				"text": "J'ai un frère.",
+				"hash": "facb52e60dc2f5ff"
+			},
+			"nombre-1.ex2": {
+				"text": "Il y a un chat dans le jardin.",
+				"hash": "a9db96ce61679b29"
+			},
+			"nombre-10": {
+				"text": "dix",
+				"hash": "28116deaca8c134d"
+			},
+			"nombre-10.ex1": {
+				"text": "J'ai dix doigts.",
+				"hash": "a568d033e66dae9f"
+			},
+			"nombre-10.ex2": {
+				"text": "Il y a dix personnes à la fête.",
+				"hash": "6bd9735ec24ca316"
+			},
+			"nombre-2": {
+				"text": "deux",
+				"hash": "e2f2b51ff1b6dd72"
+			},
+			"nombre-2.ex1": {
+				"text": "J'ai deux sœurs.",
+				"hash": "8181af3a173250ba"
+			},
+			"nombre-2.ex2": {
+				"text": "Il est deux heures.",
+				"hash": "a736b2a53cf14b0e"
+			},
+			"nombre-3": {
+				"text": "trois",
+				"hash": "d9f0f39161537800"
+			},
+			"nombre-3.ex1": {
+				"text": "Nous sommes trois.",
+				"hash": "e859f3503f81f202"
+			},
+			"nombre-3.ex2": {
+				"text": "Il y a trois pommes sur la table.",
+				"hash": "fdb2410a830deb4f"
+			},
+			"nombre-4": {
+				"text": "quatre",
+				"hash": "c896f07928780315"
+			},
+			"nombre-4.ex1": {
+				"text": "La voiture a quatre roues.",
+				"hash": "98444d2e1773c247"
+			},
+			"nombre-4.ex2": {
+				"text": "Je viens à quatre heures.",
+				"hash": "cd3beddfa7df67da"
+			},
+			"nombre-5": {
+				"text": "cinq",
+				"hash": "ab2483da2928569d"
+			},
+			"nombre-5.ex1": {
+				"text": "Il y a cinq élèves dans la classe.",
+				"hash": "ea526527a38f2a6d"
+			},
+			"nombre-5.ex2": {
+				"text": "J'ai cinq euros.",
+				"hash": "bbca46979622fdcd"
+			},
+			"nombre-6": {
+				"text": "six",
+				"hash": "ef69df662c1cd871"
+			},
+			"nombre-6.ex1": {
+				"text": "Il est six heures du matin.",
+				"hash": "8a7f2667c05a0023"
+			},
+			"nombre-6.ex2": {
+				"text": "Elle a six ans.",
+				"hash": "43bf25464b24ce49"
+			},
+			"nombre-7": {
+				"text": "sept",
+				"hash": "84f56549cdd24824"
+			},
+			"nombre-7.ex1": {
+				"text": "La semaine a sept jours.",
+				"hash": "62f15d6d3c412f2b"
+			},
+			"nombre-7.ex2": {
+				"text": "Je me lève à sept heures.",
+				"hash": "665336abb9f24d0a"
+			},
+			"nombre-8": {
+				"text": "huit",
+				"hash": "6f790b2a49be18f8"
+			},
+			"nombre-8.ex1": {
+				"text": "Nous partons à huit heures.",
+				"hash": "1244eedcf5475995"
+			},
+			"nombre-8.ex2": {
+				"text": "Mon fils a huit ans.",
+				"hash": "f0ff5344d2258bc3"
+			},
+			"nombre-9": {
+				"text": "neuf",
+				"hash": "370716f18c5c64ea"
+			},
+			"nombre-9.ex1": {
+				"text": "Il a neuf ans.",
+				"hash": "8b38401b34ebba4d"
+			},
+			"nombre-9.ex2": {
+				"text": "Le magasin ouvre à neuf heures.",
+				"hash": "b6ac61a09591b6c2"
+			}
+		},
+		"objects": {
+			"argent": {
+				"text": "l'argent",
+				"hash": "812c9252662e385b"
+			},
+			"argent.ex1": {
+				"text": "Je n'ai pas d'argent.",
+				"hash": "55d757db1c48321b"
+			},
+			"argent.ex2": {
+				"text": "J'économise de l'argent pour le voyage.",
+				"hash": "ec8a19db8dd80069"
+			},
+			"assiette": {
+				"text": "l'assiette",
+				"hash": "e42fd4a6fc888136"
+			},
+			"assiette.ex1": {
+				"text": "Il y a une pomme dans l'assiette.",
+				"hash": "acd747661891ec56"
+			},
+			"assiette.ex2": {
+				"text": "L'assiette est sur la table.",
+				"hash": "f2b9ce6e8fc816b0"
+			},
+			"bouteille": {
+				"text": "la bouteille",
+				"hash": "54e651200814c0f0"
+			},
+			"bouteille.ex1": {
+				"text": "J'achète une bouteille d'eau.",
+				"hash": "722988f7367ed4c3"
+			},
+			"bouteille.ex2": {
+				"text": "La bouteille est vide.",
+				"hash": "8f7fefb096314c48"
+			},
+			"canape": {
+				"text": "le canapé",
+				"hash": "b23e71bd69dcc774"
+			},
+			"canape.ex1": {
+				"text": "Nous regardons la télé sur le canapé.",
+				"hash": "fe72211052fabbb3"
+			},
+			"canape.ex2": {
+				"text": "Le canapé est très confortable.",
+				"hash": "46fcefe3a882c044"
+			},
+			"chaise": {
+				"text": "la chaise",
+				"hash": "bccb881ebc976f0b"
+			},
+			"chaise.ex1": {
+				"text": "Assieds-toi sur cette chaise.",
+				"hash": "e510dd04690ea676"
+			},
+			"chaise.ex2": {
+				"text": "Il y a quatre chaises autour de la table.",
+				"hash": "4177a24a0d8e58d3"
+			},
+			"cle": {
+				"text": "la clé",
+				"hash": "490c3ea48c7697ee"
+			},
+			"cle.ex1": {
+				"text": "Où est ma clé ?",
+				"hash": "df0d6a1da9a666ff"
+			},
+			"cle.ex2": {
+				"text": "Elle ferme la porte avec la clé.",
+				"hash": "a87f092e67a54b83"
+			},
+			"crayon": {
+				"text": "le crayon",
+				"hash": "6dff2eaf8ce4846e"
+			},
+			"crayon.ex1": {
+				"text": "Écris avec un crayon.",
+				"hash": "5782902288025aa9"
+			},
+			"crayon.ex2": {
+				"text": "J'ai besoin d'un crayon et d'une gomme.",
+				"hash": "2e7dfbe5e8d0bc8b"
+			},
+			"fenetre": {
+				"text": "la fenêtre",
+				"hash": "e5d4271a197ef01e"
+			},
+			"fenetre.ex1": {
+				"text": "Ouvre la fenêtre, s'il te plaît.",
+				"hash": "50f74c2a619d8871"
+			},
+			"fenetre.ex2": {
+				"text": "Je regarde par la fenêtre.",
+				"hash": "82c02e3eafb6988b"
+			},
+			"gomme": {
+				"text": "la gomme",
+				"hash": "4eaf11bdf272e6ac"
+			},
+			"gomme.ex1": {
+				"text": "Peux-tu me prêter ta gomme ?",
+				"hash": "dfe8c6f73ec14f28"
+			},
+			"gomme.ex2": {
+				"text": "J'efface avec une gomme.",
+				"hash": "44403434caa4118f"
+			},
+			"lit": {
+				"text": "le lit",
+				"hash": "c1be3580ceedc370"
+			},
+			"lit.ex1": {
+				"text": "Je suis dans mon lit.",
+				"hash": "3d8e36e2030ba142"
+			},
+			"lit.ex2": {
+				"text": "Le lit est très confortable.",
+				"hash": "d03b9b4a354678b6"
+			},
+			"livre": {
+				"text": "le livre",
+				"hash": "5074371a06a44a87"
+			},
+			"livre.ex1": {
+				"text": "Je lis un livre intéressant.",
+				"hash": "656ce67366053a76"
+			},
+			"livre.ex2": {
+				"text": "Ce livre est sur la table.",
+				"hash": "8e14177bc16fd460"
+			},
+			"lumiere": {
+				"text": "la lumière",
+				"hash": "1dfc2dc33aa7bb0b"
+			},
+			"lumiere.ex1": {
+				"text": "Allume la lumière, s'il te plaît.",
+				"hash": "f187c7430a110e27"
+			},
+			"lumiere.ex2": {
+				"text": "Il n'y a pas de lumière dans la chambre.",
+				"hash": "58896ec9d44238ff"
+			},
+			"lunettes-de-soleil": {
+				"text": "les lunettes de soleil",
+				"hash": "779ad9f7509c70a8"
+			},
+			"lunettes-de-soleil.ex1": {
+				"text": "Je mets mes lunettes de soleil.",
+				"hash": "e6e502e68a579bf7"
+			},
+			"lunettes-de-soleil.ex2": {
+				"text": "Elle a perdu ses lunettes de soleil.",
+				"hash": "f2649010496c2952"
+			},
+			"mur": {
+				"text": "le mur",
+				"hash": "dcf6bd066fef355f"
+			},
+			"mur.ex1": {
+				"text": "Il y a un tableau sur le mur.",
+				"hash": "2522e32adf48cb77"
+			},
+			"mur.ex2": {
+				"text": "Le mur est blanc.",
+				"hash": "bf665518bec7c650"
+			},
+			"ordinateur": {
+				"text": "l'ordinateur",
+				"hash": "3992d667e5ce9c74"
+			},
+			"ordinateur.ex1": {
+				"text": "Mon ordinateur est neuf.",
+				"hash": "391bb72f6eccaced"
+			},
+			"ordinateur.ex2": {
+				"text": "Elle travaille sur son ordinateur.",
+				"hash": "d81f690d381873e6"
+			},
+			"parapluie": {
+				"text": "le parapluie",
+				"hash": "d7672355cb87b4b7"
+			},
+			"parapluie.ex1": {
+				"text": "Prends un parapluie, il pleut !",
+				"hash": "15a9d205c438b1c1"
+			},
+			"parapluie.ex2": {
+				"text": "Mon parapluie est rouge.",
+				"hash": "285b3ecdcd32d669"
+			},
+			"plafond": {
+				"text": "le plafond",
+				"hash": "81949008202d2c6e"
+			},
+			"plafond.ex1": {
+				"text": "Il y a une lampe au plafond.",
+				"hash": "ddff4fb282cc4976"
+			},
+			"plafond.ex2": {
+				"text": "Le plafond est blanc.",
+				"hash": "3028f71e0c1d2e9b"
+			},
+			"sac": {
+				"text": "le sac",
+				"hash": "6277f2c8e993fb26"
+			},
+			"sac.ex1": {
+				"text": "Mon sac est très lourd.",
+				"hash": "8a5bea3151b21c6d"
+			},
+			"sac.ex2": {
+				"text": "Elle met son livre dans son sac.",
+				"hash": "715c98206d128eb5"
+			},
+			"sol": {
+				"text": "le sol",
+				"hash": "7bc1094fd1f96482"
+			},
+			"sol.ex1": {
+				"text": "Le sol est propre.",
+				"hash": "5521f7a6a95855aa"
+			},
+			"sol.ex2": {
+				"text": "Il y a un tapis sur le sol.",
+				"hash": "7140060b510a7fd4"
+			},
+			"stylo": {
+				"text": "le stylo",
+				"hash": "f9ef5bac3b1e2038"
+			},
+			"stylo.ex1": {
+				"text": "As-tu un stylo, s'il te plaît ?",
+				"hash": "8a259861c00c1130"
+			},
+			"stylo.ex2": {
+				"text": "Mon stylo est bleu.",
+				"hash": "b63f09796c15fa00"
+			},
+			"table": {
+				"text": "la table",
+				"hash": "eb68e8aeb93fc22c"
+			},
+			"table.ex1": {
+				"text": "Le repas est sur la table.",
+				"hash": "9d4c3f617f78fd3a"
+			},
+			"table.ex2": {
+				"text": "Nous mettons la table pour le dîner.",
+				"hash": "8d68b9148a105cfb"
+			},
+			"telephone": {
+				"text": "le téléphone",
+				"hash": "5d22cbc94c4952bf"
+			},
+			"telephone-portable": {
+				"text": "le téléphone portable",
+				"hash": "ccab28daa5eb764b"
+			},
+			"telephone-portable.ex1": {
+				"text": "Mon téléphone portable est sur la table.",
+				"hash": "f609f39bac79e356"
+			},
+			"telephone-portable.ex2": {
+				"text": "Elle utilise son téléphone portable.",
+				"hash": "b7109e26a4328891"
+			},
+			"telephone.ex1": {
+				"text": "Mon téléphone est sur la table.",
+				"hash": "7a3efbd93fdc06f0"
+			},
+			"telephone.ex2": {
+				"text": "Je parle avec ma mère au téléphone.",
+				"hash": "44a7d61e2b792a4b"
+			},
+			"televiseur": {
+				"text": "le téléviseur",
+				"hash": "c2a844d797ccf80b"
+			},
+			"televiseur.ex1": {
+				"text": "Le téléviseur est dans le salon.",
+				"hash": "0c92a9aae51a8448"
+			},
+			"televiseur.ex2": {
+				"text": "Éteins le téléviseur, s'il te plaît.",
+				"hash": "216d4564bff1331d"
+			},
+			"verre": {
+				"text": "le verre",
+				"hash": "1d1201a216385f5b"
+			},
+			"verre.ex1": {
+				"text": "Je voudrais un verre de jus.",
+				"hash": "e31a7449b76936f0"
+			},
+			"verre.ex2": {
+				"text": "Le verre est plein.",
+				"hash": "64f283246c497b14"
+			}
+		},
+		"people": {
+			"ami": {
+				"text": "l'ami",
+				"hash": "f61d5e4173da1275"
+			},
+			"ami.ex1": {
+				"text": "Mon ami habite à Paris.",
+				"hash": "f6832cc006b3a4ed"
+			},
+			"ami.ex2": {
+				"text": "Mon amie vient à la maison ce soir.",
+				"hash": "feaedef12235f8a4"
+			},
+			"amie": {
+				"text": "l'amie",
+				"hash": "2ca0890829b50b12"
+			},
+			"boulanger": {
+				"text": "le boulanger",
+				"hash": "ee5d76c7f142c8db"
+			},
+			"boulanger.ex1": {
+				"text": "Le boulanger fait du pain tôt le matin.",
+				"hash": "f23307397b1b5fee"
+			},
+			"boulanger.ex2": {
+				"text": "La boulangère me donne une baguette.",
+				"hash": "adc944ec7cb9a634"
+			},
+			"boulangere": {
+				"text": "la boulangère",
+				"hash": "f335b5de37fcde6c"
+			},
+			"eleve": {
+				"text": "l'élève",
+				"hash": "a32ffadf1603e4ca"
+			},
+			"eleve.ex1": {
+				"text": "L'élève écoute le professeur.",
+				"hash": "ea5198392942fb1b"
+			},
+			"eleve.ex2": {
+				"text": "Cette élève est très gentille.",
+				"hash": "333200224274831a"
+			},
+			"enfant": {
+				"text": "l'enfant",
+				"hash": "43048f4c97a3d836"
+			},
+			"enfant.ex1": {
+				"text": "L'enfant joue dans le jardin.",
+				"hash": "3e02351cf8860363"
+			},
+			"enfant.ex2": {
+				"text": "Cette enfant a six ans.",
+				"hash": "49ef2a8db7eac9fa"
+			},
+			"medecin": {
+				"text": "médecin",
+				"hash": "640ef1aeabe1867c"
+			},
+			"medecin.ex1": {
+				"text": "Le médecin examine le malade.",
+				"hash": "3c6aa9e551ca5393"
+			},
+			"medecin.ex2": {
+				"text": "Ma mère est médecin.",
+				"hash": "7f82a10c5e09ebfd"
+			},
+			"professeur": {
+				"text": "le professeur",
+				"hash": "36c22cb8a44d377f"
+			},
+			"professeur.ex1": {
+				"text": "Le professeur explique la leçon.",
+				"hash": "b2f3e63e8c6d7964"
+			},
+			"professeur.ex2": {
+				"text": "Notre professeure est très gentille.",
+				"hash": "daf661c6e047df3c"
+			},
+			"professeure": {
+				"text": "la professeure",
+				"hash": "42b3427880bfa4f2"
+			},
+			"voisin": {
+				"text": "le voisin",
+				"hash": "2e994782a015d7d6"
+			},
+			"voisin.ex1": {
+				"text": "Mon voisin a un grand chien.",
+				"hash": "c960655da779ef98"
+			},
+			"voisin.ex2": {
+				"text": "La voisine arrose ses fleurs.",
+				"hash": "a88274a5c1cf6c69"
+			},
+			"voisine": {
+				"text": "la voisine",
+				"hash": "da048b2c26624c95"
+			}
+		},
+		"places": {
+			"boulangerie": {
+				"text": "la boulangerie",
+				"hash": "c6e43acf39d87dc6"
+			},
+			"boulangerie.ex1": {
+				"text": "J'achète une baguette à la boulangerie.",
+				"hash": "79eeee1c5109cb34"
+			},
+			"boulangerie.ex2": {
+				"text": "La boulangerie ouvre à sept heures.",
+				"hash": "3b0d2af4839c241c"
+			},
+			"chambre": {
+				"text": "la chambre",
+				"hash": "c2f86979f61e8347"
+			},
+			"chambre.ex1": {
+				"text": "Ma chambre est au premier étage.",
+				"hash": "e797c1df9449b160"
+			},
+			"chambre.ex2": {
+				"text": "Il range sa chambre.",
+				"hash": "eca9c133fa199245"
+			},
+			"ecole": {
+				"text": "l'école",
+				"hash": "5e79bc47527f6aa9"
+			},
+			"ecole.ex1": {
+				"text": "Les enfants vont à l'école à pied.",
+				"hash": "42d72e7d30649577"
+			},
+			"ecole.ex2": {
+				"text": "L'école commence à huit heures.",
+				"hash": "172db7dfaf2bce4d"
+			},
+			"gare": {
+				"text": "la gare",
+				"hash": "94b6a54f699463bd"
+			},
+			"gare.ex1": {
+				"text": "Le train arrive à la gare à midi.",
+				"hash": "c72cd885ca7a4688"
+			},
+			"gare.ex2": {
+				"text": "Je t'attends devant la gare.",
+				"hash": "4d6669bf818c4a92"
+			},
+			"hopital": {
+				"text": "l'hôpital",
+				"hash": "e6cd598d81e08600"
+			},
+			"hopital.ex1": {
+				"text": "Ma sœur travaille à l'hôpital.",
+				"hash": "7274b20c78f19540"
+			},
+			"hopital.ex2": {
+				"text": "L'hôpital est à côté de la gare.",
+				"hash": "bf21e06e67b832c8"
+			},
+			"maison": {
+				"text": "la maison",
+				"hash": "167c5c422831967b"
+			},
+			"maison.ex1": {
+				"text": "Ma maison est près de l'école.",
+				"hash": "d8a92fd5eee27fe3"
+			},
+			"maison.ex2": {
+				"text": "Nous rentrons à la maison.",
+				"hash": "3074119d8c34fd56"
+			},
+			"marche": {
+				"text": "le marché",
+				"hash": "301143ccf94d9df1"
+			},
+			"marche.ex1": {
+				"text": "Je vais au marché le samedi.",
+				"hash": "5ef8f02d1f731152"
+			},
+			"marche.ex2": {
+				"text": "Les légumes du marché sont frais.",
+				"hash": "3613e19606d789cc"
+			},
+			"parc": {
+				"text": "le parc",
+				"hash": "151f8acd113c1b7f"
+			},
+			"parc.ex1": {
+				"text": "Nous jouons au ballon dans le parc.",
+				"hash": "1abb0ad844f5973a"
+			},
+			"parc.ex2": {
+				"text": "Il y a un lac dans le parc.",
+				"hash": "1442328bdf55e5a6"
+			},
+			"plage": {
+				"text": "la plage",
+				"hash": "16060a29eaf98827"
+			},
+			"plage.ex1": {
+				"text": "Nous allons à la plage en été.",
+				"hash": "6c2cadf5abc7f2ed"
+			},
+			"plage.ex2": {
+				"text": "Il y a beaucoup de monde sur la plage.",
+				"hash": "3a2f5274ece74a97"
+			}
+		},
 		"weather": {
 			"il-pleut": {
 				"text": "il pleut",
@@ -38,6 +1534,18 @@
 			"nuage.ex2": {
 				"text": "Les nuages sont gris ce matin.",
 				"hash": "596f30dacfd18754"
+			},
+			"nuit": {
+				"text": "la nuit",
+				"hash": "f5840d43eb1a74a4"
+			},
+			"nuit.ex1": {
+				"text": "Bonne nuit !",
+				"hash": "6ca54c88f3fd9143"
+			},
+			"nuit.ex2": {
+				"text": "La nuit, il fait froid.",
+				"hash": "930bb2474315aaba"
 			},
 			"pluie": {
 				"text": "la pluie",
