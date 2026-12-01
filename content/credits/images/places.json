@@ -1,0 +1,13 @@
+{
+	"theme": "places",
+	"images": {
+		"chambre-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"maison-1": {
+			"status": "draft",
+			"origin": "stock"
+		}
+	}
+}

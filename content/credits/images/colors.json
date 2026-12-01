@@ -1,0 +1,49 @@
+{
+	"theme": "colors",
+	"images": {
+		"couleur-blanc-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"couleur-bleu-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"couleur-gris-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"couleur-jaune-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"couleur-marron-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"couleur-noir-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"couleur-orange-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"couleur-rose-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"couleur-rouge-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"couleur-vert-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"couleur-violet-1": {
+			"status": "draft",
+			"origin": "stock"
+		}
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"theme": "animals",
+	"images": {
+		"chat-1": {
+			"status": "draft",
+			"origin": "stock"
+		}
+	}
+}

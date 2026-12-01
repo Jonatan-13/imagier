@@ -1,0 +1,236 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "courtesy",
+	"entries": [
+		{
+			"id": "merci",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "merci",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "gracias",
+				"en": "thank you"
+			},
+			"definitions": {
+				"fr": "Mot qu'on dit pour remercier quelqu'un.",
+				"es": "Palabra para agradecerle algo a alguien.",
+				"en": "A word used to thank someone."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gracias",
+						"en": "thank you"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Merci beaucoup pour ton aide.",
+					"es": "Muchas gracias por tu ayuda.",
+					"en": "Thank you very much for your help.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Merci, c'est très gentil.",
+					"es": "Gracias, es muy amable.",
+					"en": "Thank you, that's very kind.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sil-vous-plait",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "s'il vous plaît",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "por favor",
+				"en": "please"
+			},
+			"definitions": {
+				"fr": "Expression polie pour demander quelque chose à quelqu'un qu'on vouvoie.",
+				"es": "Fórmula cortés para pedir algo a alguien a quien se trata de usted.",
+				"en": "A polite way to ask for something when addressing someone as vous."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "por favor",
+						"en": "please"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un café, s'il vous plaît.",
+					"es": "Un café, por favor.",
+					"en": "A coffee, please.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Pouvez-vous m'aider, s'il vous plaît ?",
+					"es": "¿Puede ayudarme, por favor?",
+					"en": "Could you help me, please?",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "de-rien",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "de rien",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "de nada",
+				"en": "you're welcome"
+			},
+			"definitions": {
+				"fr": "Réponse polie à un remerciement.",
+				"es": "Respuesta cortés a un agradecimiento.",
+				"en": "A polite response when someone thanks you."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "de nada",
+						"en": "you're welcome"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Merci pour le livre ! — De rien.",
+					"es": "¡Gracias por el libro! — De nada.",
+					"en": "Thanks for the book! — You're welcome.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "De rien, c'est un plaisir.",
+					"es": "De nada, es un placer.",
+					"en": "You're welcome. It's a pleasure.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bonjour",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bonjour",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hola / buenos días",
+				"en": "hello / good morning"
+			},
+			"definitions": {
+				"fr": "Mot qu'on dit pour saluer quelqu'un pendant la journée.",
+				"es": "Palabra para saludar a alguien durante el día.",
+				"en": "A greeting used during the day."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hola / buenos días",
+						"en": "hello / good morning"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bonjour, comment allez-vous ?",
+					"es": "Buenos días, ¿cómo está usted?",
+					"en": "Hello, how are you?",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Bonjour madame, je voudrais du pain.",
+					"es": "Buenas, señora, quisiera pan.",
+					"en": "Good morning, ma'am. I'd like some bread.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "avec-plaisir",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "avec plaisir",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "con gusto",
+				"en": "gladly / with pleasure"
+			},
+			"definitions": {
+				"fr": "Expression qui montre qu'on accepte volontiers.",
+				"es": "Expresión que indica que se acepta algo con gusto.",
+				"en": "An expression that shows you are happy to agree."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "con gusto",
+						"en": "gladly / with pleasure"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tu peux m'aider ? — Avec plaisir !",
+					"es": "¿Puedes ayudarme? — ¡Con gusto!",
+					"en": "Can you help me? — Gladly!",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Je viendrai avec plaisir à ta fête.",
+					"es": "Iré con gusto a tu fiesta.",
+					"en": "I'll be happy to come to your party.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

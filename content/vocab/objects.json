@@ -417,6 +417,742 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "stylo",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "stylo",
+			"gender": "m",
+			"article": "le",
+			"plural": "stylos",
+			"translations": {
+				"es": "bolígrafo",
+				"en": "pen"
+			},
+			"definitions": {
+				"fr": "Objet qui sert à écrire avec de l'encre.",
+				"es": "Objeto que sirve para escribir con tinta.",
+				"en": "A tool used to write with ink."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bolígrafo",
+						"en": "pen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "As-tu un stylo, s'il te plaît ?",
+					"es": "¿Tienes un bolígrafo, por favor?",
+					"en": "Do you have a pen, please?",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon stylo est bleu.",
+					"es": "Mi bolígrafo es azul.",
+					"en": "My pen is blue.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lumiere",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "lumière",
+			"gender": "f",
+			"article": "la",
+			"plural": "lumières",
+			"translations": {
+				"es": "luz",
+				"en": "light"
+			},
+			"definitions": {
+				"fr": "Ce qui permet de voir les objets autour de soi.",
+				"es": "Lo que permite ver los objetos alrededor.",
+				"en": "What lets us see the objects around us."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "luz",
+						"en": "light"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Allume la lumière, s'il te plaît.",
+					"es": "Enciende la luz, por favor.",
+					"en": "Turn on the light, please.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Il n'y a pas de lumière dans la chambre.",
+					"es": "No hay luz en la habitación.",
+					"en": "There's no light in the room.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "assiette",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "assiette",
+			"gender": "f",
+			"article": "l'",
+			"plural": "assiettes",
+			"translations": {
+				"es": "plato",
+				"en": "plate"
+			},
+			"definitions": {
+				"fr": "Plat individuel dans lequel on sert la nourriture.",
+				"es": "Recipiente individual en el que se sirve la comida.",
+				"en": "A dish used to serve food to one person."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "plato",
+						"en": "plate"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a une pomme dans l'assiette.",
+					"es": "Hay una manzana en el plato.",
+					"en": "There's an apple on the plate.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "L'assiette est sur la table.",
+					"es": "El plato está sobre la mesa.",
+					"en": "The plate is on the table.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "verre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "verre",
+			"gender": "m",
+			"article": "le",
+			"plural": "verres",
+			"translations": {
+				"es": "vaso",
+				"en": "drinking glass"
+			},
+			"definitions": {
+				"fr": "Récipient dans lequel on boit.",
+				"es": "Recipiente del que se bebe.",
+				"en": "A container you drink from."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "vaso",
+						"en": "drinking glass"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je voudrais un verre de jus.",
+					"es": "Quisiera un vaso de jugo.",
+					"en": "I'd like a glass of juice.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Le verre est plein.",
+					"es": "El vaso está lleno.",
+					"en": "The glass is full.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "canape",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "canapé",
+			"gender": "m",
+			"article": "le",
+			"plural": "canapés",
+			"translations": {
+				"es": "sofá",
+				"en": "sofa"
+			},
+			"definitions": {
+				"fr": "Siège confortable où plusieurs personnes peuvent s'asseoir.",
+				"es": "Asiento cómodo para varias personas.",
+				"en": "A comfortable seat for several people."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sofá",
+						"en": "sofa"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous regardons la télé sur le canapé.",
+					"es": "Vemos la tele en el sofá.",
+					"en": "We watch TV on the sofa.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Le canapé est très confortable.",
+					"es": "El sofá es muy cómodo.",
+					"en": "The sofa is very comfortable.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "televiseur",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "téléviseur",
+			"gender": "m",
+			"article": "le",
+			"plural": "téléviseurs",
+			"translations": {
+				"es": "televisor",
+				"en": "TV set"
+			},
+			"definitions": {
+				"fr": "Appareil avec un écran qui permet de regarder la télévision.",
+				"es": "Aparato con pantalla para ver televisión.",
+				"en": "A device with a screen for watching television."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "televisor",
+						"en": "TV set"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le téléviseur est dans le salon.",
+					"es": "El televisor está en la sala.",
+					"en": "The TV is in the living room.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Éteins le téléviseur, s'il te plaît.",
+					"es": "Apaga el televisor, por favor.",
+					"en": "Turn off the TV, please.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sol",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "sol",
+			"gender": "m",
+			"article": "le",
+			"plural": "sols",
+			"translations": {
+				"es": "piso",
+				"en": "floor"
+			},
+			"definitions": {
+				"fr": "Surface sur laquelle on marche à l'intérieur d'un bâtiment.",
+				"es": "Superficie sobre la que se camina dentro de un edificio.",
+				"en": "The surface you walk on inside a building."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "piso",
+						"en": "floor"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le sol est propre.",
+					"es": "El piso está limpio.",
+					"en": "The floor is clean.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a un tapis sur le sol.",
+					"es": "Hay una alfombra en el piso.",
+					"en": "There's a rug on the floor.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "plafond",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "plafond",
+			"gender": "m",
+			"article": "le",
+			"plural": "plafonds",
+			"translations": {
+				"es": "techo",
+				"en": "ceiling"
+			},
+			"definitions": {
+				"fr": "Surface qui ferme une pièce en haut.",
+				"es": "Superficie que cierra una habitación por arriba.",
+				"en": "The upper surface of a room."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "techo",
+						"en": "ceiling"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a une lampe au plafond.",
+					"es": "Hay una lámpara en el techo.",
+					"en": "There's a light on the ceiling.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Le plafond est blanc.",
+					"es": "El techo es blanco.",
+					"en": "The ceiling is white.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "mur",
+			"gender": "m",
+			"article": "le",
+			"plural": "murs",
+			"translations": {
+				"es": "pared",
+				"en": "wall"
+			},
+			"definitions": {
+				"fr": "Partie verticale d'un bâtiment qui délimite ou sépare des espaces.",
+				"es": "Parte vertical de un edificio que delimita o separa espacios.",
+				"en": "A vertical part of a building that encloses or divides spaces."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pared",
+						"en": "wall"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a un tableau sur le mur.",
+					"es": "Hay un cuadro en la pared.",
+					"en": "There's a picture on the wall.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Le mur est blanc.",
+					"es": "La pared es blanca.",
+					"en": "The wall is white.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fenetre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "fenêtre",
+			"gender": "f",
+			"article": "la",
+			"plural": "fenêtres",
+			"translations": {
+				"es": "ventana",
+				"en": "window"
+			},
+			"definitions": {
+				"fr": "Ouverture vitrée qui laisse entrer la lumière.",
+				"es": "Abertura con vidrio que deja entrar la luz.",
+				"en": "A glazed opening that lets in light."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ventana",
+						"en": "window"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ouvre la fenêtre, s'il te plaît.",
+					"es": "Abre la ventana, por favor.",
+					"en": "Open the window, please.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Je regarde par la fenêtre.",
+					"es": "Miro por la ventana.",
+					"en": "I look out the window.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lit",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "lit",
+			"gender": "m",
+			"article": "le",
+			"plural": "lits",
+			"translations": {
+				"es": "cama",
+				"en": "bed"
+			},
+			"definitions": {
+				"fr": "Meuble sur lequel on s'allonge pour dormir.",
+				"es": "Mueble en el que uno se acuesta para dormir.",
+				"en": "A piece of furniture you lie on to sleep."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cama",
+						"en": "bed"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis dans mon lit.",
+					"es": "Estoy en mi cama.",
+					"en": "I'm in my bed.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Le lit est très confortable.",
+					"es": "La cama es muy cómoda.",
+					"en": "The bed is very comfortable.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "crayon",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "crayon",
+			"gender": "m",
+			"article": "le",
+			"plural": "crayons",
+			"translations": {
+				"es": "lápiz",
+				"en": "pencil"
+			},
+			"definitions": {
+				"fr": "Objet avec une mine qui sert à écrire ou à dessiner.",
+				"es": "Objeto con una mina que sirve para escribir o dibujar.",
+				"en": "A tool with a core used to write or draw."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lápiz",
+						"en": "pencil"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Écris avec un crayon.",
+					"es": "Escribe con un lápiz.",
+					"en": "Write with a pencil.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai besoin d'un crayon et d'une gomme.",
+					"es": "Necesito un lápiz y un borrador.",
+					"en": "I need a pencil and an eraser.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "gomme",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "gomme",
+			"gender": "f",
+			"article": "la",
+			"plural": "gommes",
+			"translations": {
+				"es": "borrador",
+				"en": "eraser"
+			},
+			"definitions": {
+				"fr": "Petit objet qui efface les traces de crayon.",
+				"es": "Objeto pequeño que borra las marcas de lápiz.",
+				"en": "A small object that removes pencil marks."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "borrador",
+						"en": "eraser"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Peux-tu me prêter ta gomme ?",
+					"es": "¿Me prestas tu borrador?",
+					"en": "Can you lend me your eraser?",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "J'efface avec une gomme.",
+					"es": "Borro con un borrador.",
+					"en": "I erase it with an eraser.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ordinateur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "ordinateur",
+			"gender": "m",
+			"article": "l'",
+			"plural": "ordinateurs",
+			"translations": {
+				"es": "computador",
+				"en": "computer"
+			},
+			"definitions": {
+				"fr": "Appareil électronique qu'on utilise pour travailler, lire ou jouer.",
+				"es": "Aparato electrónico que se usa para trabajar, leer o jugar.",
+				"en": "An electronic device used to work, read, or play."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "computador",
+						"en": "computer"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon ordinateur est neuf.",
+					"es": "Mi computador es nuevo.",
+					"en": "My computer is new.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle travaille sur son ordinateur.",
+					"es": "Ella trabaja en su computador.",
+					"en": "She works on her computer.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "argent",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "argent",
+			"gender": "m",
+			"article": "l'",
+			"plural": "argents",
+			"translations": {
+				"es": "dinero / plata",
+				"en": "money"
+			},
+			"definitions": {
+				"fr": "Ce qu'on utilise pour payer ou acheter quelque chose.",
+				"es": "Lo que se usa para pagar o comprar algo.",
+				"en": "What people use to pay for things."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dinero / plata",
+						"en": "money"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je n'ai pas d'argent.",
+					"es": "No tengo plata.",
+					"en": "I don't have any money.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "J'économise de l'argent pour le voyage.",
+					"es": "Ahorro dinero para el viaje.",
+					"en": "I save money for the trip.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "telephone-portable",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "téléphone portable",
+			"gender": "m",
+			"article": "le",
+			"plural": "téléphones portables",
+			"translations": {
+				"es": "celular",
+				"en": "mobile phone"
+			},
+			"definitions": {
+				"fr": "Téléphone qu'on peut emporter avec soi.",
+				"es": "Teléfono que se puede llevar consigo.",
+				"en": "A phone you can carry with you."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "celular",
+						"en": "mobile phone"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon téléphone portable est sur la table.",
+					"es": "Mi celular está sobre la mesa.",
+					"en": "My mobile phone is on the table.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle utilise son téléphone portable.",
+					"es": "Ella usa su celular.",
+					"en": "She uses her mobile phone.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }

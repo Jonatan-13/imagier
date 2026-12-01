@@ -1,0 +1,98 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "food",
+	"entries": [
+		{
+			"id": "orange",
+			"type": "noun",
+			"level": "a1",
+			"theme": "food",
+			"status": "draft",
+			"word": "orange",
+			"gender": "f",
+			"article": "l'",
+			"plural": "oranges",
+			"translations": {
+				"es": "naranja",
+				"en": "orange"
+			},
+			"definitions": {
+				"fr": "Fruit rond et juteux à peau orange.",
+				"es": "Fruta redonda y jugosa de cáscara naranja.",
+				"en": "A round, juicy fruit with an orange peel."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "naranja",
+						"en": "orange"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je bois un jus d'orange.",
+					"es": "Bebo un jugo de naranja.",
+					"en": "I drink orange juice.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette orange est très sucrée.",
+					"es": "Esta naranja es muy dulce.",
+					"en": "This orange is very sweet.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "eau",
+			"type": "noun",
+			"level": "a1",
+			"theme": "food",
+			"status": "draft",
+			"word": "eau",
+			"gender": "f",
+			"article": "l'",
+			"plural": "eaux",
+			"translations": {
+				"es": "agua",
+				"en": "water"
+			},
+			"definitions": {
+				"fr": "Liquide transparent qu'on boit et qu'on trouve dans les rivières.",
+				"es": "Líquido transparente que bebemos y que hay en los ríos.",
+				"en": "A clear liquid we drink and find in rivers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "agua",
+						"en": "water"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je bois un verre d'eau.",
+					"es": "Bebo un vaso de agua.",
+					"en": "I drink a glass of water.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "L'eau est froide.",
+					"es": "El agua está fría.",
+					"en": "The water is cold.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

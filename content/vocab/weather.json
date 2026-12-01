@@ -277,6 +277,52 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "nuit",
+			"type": "noun",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "nuit",
+			"gender": "f",
+			"article": "la",
+			"plural": "nuits",
+			"translations": {
+				"es": "noche",
+				"en": "night"
+			},
+			"definitions": {
+				"fr": "Partie de la journée entre le coucher et le lever du soleil.",
+				"es": "Parte del día entre la puesta y la salida del sol.",
+				"en": "The time between sunset and sunrise."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "noche",
+						"en": "night"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bonne nuit !",
+					"es": "¡Buenas noches!",
+					"en": "Good night!",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "La nuit, il fait froid.",
+					"es": "De noche hace frío.",
+					"en": "It's cold at night.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }

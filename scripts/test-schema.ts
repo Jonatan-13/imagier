@@ -37,7 +37,7 @@ const cases: [string, unknown, boolean][] = [
 	['fixed phrase (à bientôt)', fixed, true],
 	['nounPhrase plural (lunettes)', phraseBase, true],
 	['id with accent', { ...base, id: 'élève' }, false],
-	['theme not in the list', { ...base, theme: 'food' }, false],
+	['theme not in the list', { ...base, theme: 'unknown-theme' }, false],
 	['invalid status', { ...base, status: 'done' }, false],
 	['no images', { ...base, images: [] }, false],
 	['no examples', { ...base, examples: [] }, false],

@@ -1,0 +1,101 @@
+{
+	"theme": "clothing",
+	"images": {
+		"bonnet-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"bottes-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"calecon-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"casquette-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"ceinture-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"chapeau-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"chaussettes-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"chaussures-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"chemise-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"costume-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"cravate-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"echarpe-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"gants-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"jupe-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"lunettes-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"pantalon-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"pyjama-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"robe-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"sous-vetements-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"soutien-gorge-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"t-shirt-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"talons-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"veste-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"vetements-1": {
+			"status": "draft",
+			"origin": "stock"
+		}
+	}
+}

@@ -369,6 +369,52 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "chambre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "chambre",
+			"gender": "f",
+			"article": "la",
+			"plural": "chambres",
+			"translations": {
+				"es": "habitación",
+				"en": "bedroom"
+			},
+			"definitions": {
+				"fr": "Pièce de la maison où l'on dort.",
+				"es": "Habitación de la casa donde se duerme.",
+				"en": "A room in a home where people sleep."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "habitación",
+						"en": "bedroom"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma chambre est au premier étage.",
+					"es": "Mi habitación está en el primer piso.",
+					"en": "My bedroom is one floor up.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Il range sa chambre.",
+					"es": "Él ordena su habitación.",
+					"en": "He tidies his bedroom.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }

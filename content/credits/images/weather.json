@@ -1,0 +1,17 @@
+{
+	"theme": "weather",
+	"images": {
+		"nuit-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"pluie-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"soleil-1": {
+			"status": "draft",
+			"origin": "stock"
+		}
+	}
+}

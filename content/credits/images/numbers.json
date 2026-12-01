@@ -1,0 +1,45 @@
+{
+	"theme": "numbers",
+	"images": {
+		"nombre-1-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"nombre-2-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"nombre-3-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"nombre-4-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"nombre-5-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"nombre-6-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"nombre-7-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"nombre-8-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"nombre-9-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"nombre-10-1": {
+			"status": "draft",
+			"origin": "stock"
+		}
+	}
+}

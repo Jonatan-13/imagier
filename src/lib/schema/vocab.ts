@@ -10,7 +10,13 @@ export const THEMES = [
 	'people',
 	'actions',
 	'adjectives',
-	'weather'
+	'weather',
+	'numbers',
+	'courtesy',
+	'colors',
+	'food',
+	'nature',
+	'clothing'
 ] as const;
 export const REVIEW_STATUS = ['draft', 'reviewed'] as const;
 export const EXAMPLE_SOURCES = ['ai', 'tatoeba', 'manual'] as const;
@@ -138,6 +144,13 @@ const adjectiveSchema = z.strictObject({
 	forms: z.strictObject({ m: text, f: text, mp: text, fp: text })
 });
 
+const numeralSchema = z.strictObject({
+	...common,
+	type: z.literal('numeral'),
+	word: text,
+	value: z.number().int().nonnegative()
+});
+
 /* ---------- Phrase ---------- */
 
 const nounPhrase = z
@@ -176,6 +189,7 @@ export const entrySchema = z.discriminatedUnion('type', [
 	nounSchema,
 	verbSchema,
 	adjectiveSchema,
+	numeralSchema,
 	phraseSchema
 ]);
 

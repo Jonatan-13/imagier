@@ -1,10 +1,12 @@
+import type { Entry } from './schema/vocab';
+
 export type Gender = 'm' | 'f' | 'mf';
 
 /** The minimum a card needs (theme list, search results). */
 export interface Card {
 	id: string;
 	word: string;
-	type: 'noun' | 'verb' | 'adjective' | 'phrase';
+	type: Entry['type'];
 	level: 'a1' | 'a2';
 	theme: string;
 	translations: { es: string; en: string };

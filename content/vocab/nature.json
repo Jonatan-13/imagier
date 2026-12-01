@@ -1,0 +1,98 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "nature",
+	"entries": [
+		{
+			"id": "fleur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "fleur",
+			"gender": "f",
+			"article": "la",
+			"plural": "fleurs",
+			"translations": {
+				"es": "flor",
+				"en": "flower"
+			},
+			"definitions": {
+				"fr": "Partie d'une plante souvent colorée et parfois parfumée.",
+				"es": "Parte de una planta, a menudo de color y a veces perfumada.",
+				"en": "A part of a plant that is often colorful and sometimes fragrant."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "flor",
+						"en": "flower"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle offre une fleur à sa mère.",
+					"es": "Ella le regala una flor a su mamá.",
+					"en": "She gives her mother a flower.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette fleur est rose.",
+					"es": "Esta flor es rosa.",
+					"en": "This flower is pink.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lune",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "lune",
+			"gender": "f",
+			"article": "la",
+			"plural": "lunes",
+			"translations": {
+				"es": "luna",
+				"en": "moon"
+			},
+			"definitions": {
+				"fr": "Astre naturel qui tourne autour de la Terre et qu'on voit souvent la nuit.",
+				"es": "Astro natural que gira alrededor de la Tierra y a menudo se ve de noche.",
+				"en": "The natural body that orbits Earth and is often visible at night."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "luna",
+						"en": "moon"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La lune est pleine ce soir.",
+					"es": "La luna está llena esta noche.",
+					"en": "The moon is full tonight.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "On voit la lune dans le ciel.",
+					"es": "Se ve la luna en el cielo.",
+					"en": "You can see the moon in the sky.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

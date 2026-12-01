@@ -303,6 +303,8 @@ export function checkEntry(entry: Entry, ctx: Context): FieldResult[] {
 			return checkAdjective(ctx, entry, mk);
 		case 'verb':
 			return checkVerb(ctx, entry, mk);
+		case 'numeral':
+			return [];
 	}
 }
 

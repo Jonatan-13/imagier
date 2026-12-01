@@ -2,7 +2,7 @@
 
 Vocabulary lives in `content/vocab/<theme>.json`, one file per theme. The schema is strict (Zod, `src/lib/schema/vocab.ts`): unknown fields are errors. `npm run validate` and `npm run build` check it. For autocompletion in VS Code, each file starts with `"$schema": "../vocab.schema.json"` (regenerate that schema with `npm run schema:export`).
 
-Themes: `animals`, `places`, `objects`, `people`, `actions`, `adjectives`, `weather`. Levels: `a1`, `a2`.
+Themes: `animals`, `places`, `objects`, `people`, `actions`, `adjectives`, `weather`, `numbers`, `courtesy`, `colors`, `food`, `nature`, `clothing`. Levels: `a1`, `a2`.
 
 ```json
 {
@@ -17,7 +17,7 @@ Themes: `animals`, `places`, `objects`, `people`, `actions`, `adjectives`, `weat
 | Field | Required | Notes |
 |---|---|---|
 | `id` | yes | Lowercase letters, digits and hyphens, no accents (`chat`, `lunettes-de-soleil`). Unique. Used in URLs and file names. |
-| `type` | yes | `noun`, `verb`, `adjective` or `phrase`. |
+| `type` | yes | `noun`, `verb`, `adjective`, `numeral` or `phrase`. |
 | `level` | yes | `a1` or `a2`. |
 | `theme` | yes | Must match the file it is in. |
 | `status` | yes | `draft` or `reviewed`. |
@@ -58,9 +58,16 @@ Themes: `animals`, `places`, `objects`, `people`, `actions`, `adjectives`, `weat
 
 ### `phrase`
 
+
 | Field | Required | Notes |
 |---|---|---|
 | `grammar` | yes | `{ "kind": "fixed" }` for invariable expressions (*à bientôt*), or a noun phrase: `{ "kind": "nounPhrase", "gender", "number", "article", "plural"? }`. Singular noun phrases need `plural`; plural ones must not have it and use the article `les`. |
+
+### `numeral`
+
+| Field | Required | Notes |
+|---|---|---|
+| `value` | yes | Nonnegative integer represented by a cardinal numeral. |
 
 ## Files derived by convention
 

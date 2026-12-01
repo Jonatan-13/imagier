@@ -1,0 +1,446 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "numbers",
+	"entries": [
+		{
+			"id": "nombre-1",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "un",
+			"value": 1,
+			"translations": {
+				"es": "uno (1)",
+				"en": "one"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 1.",
+				"es": "Número que indica la cantidad 1.",
+				"en": "The number for a quantity of 1."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Número 1",
+						"en": "Number 1"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai un frère.",
+					"es": "Tengo un hermano.",
+					"en": "I have one brother.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a un chat dans le jardin.",
+					"es": "Hay un gato en el jardín.",
+					"en": "There is one cat in the garden.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-2",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "deux",
+			"value": 2,
+			"translations": {
+				"es": "dos (2)",
+				"en": "two"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 2.",
+				"es": "Número que indica la cantidad 2.",
+				"en": "The number for a quantity of 2."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Número 2",
+						"en": "Number 2"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai deux sœurs.",
+					"es": "Tengo dos hermanas.",
+					"en": "I have two sisters.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Il est deux heures.",
+					"es": "Son las dos.",
+					"en": "It's two o'clock.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-3",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "trois",
+			"value": 3,
+			"translations": {
+				"es": "tres (3)",
+				"en": "three"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 3.",
+				"es": "Número que indica la cantidad 3.",
+				"en": "The number for a quantity of 3."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Número 3",
+						"en": "Number 3"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous sommes trois.",
+					"es": "Somos tres.",
+					"en": "There are three of us.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a trois pommes sur la table.",
+					"es": "Hay tres manzanas sobre la mesa.",
+					"en": "There are three apples on the table.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-4",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "quatre",
+			"value": 4,
+			"translations": {
+				"es": "cuatro (4)",
+				"en": "four"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 4.",
+				"es": "Número que indica la cantidad 4.",
+				"en": "The number for a quantity of 4."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Número 4",
+						"en": "Number 4"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La voiture a quatre roues.",
+					"es": "El coche tiene cuatro ruedas.",
+					"en": "The car has four wheels.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Je viens à quatre heures.",
+					"es": "Vengo a las cuatro.",
+					"en": "I'm coming at four o'clock.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-5",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "cinq",
+			"value": 5,
+			"translations": {
+				"es": "cinco (5)",
+				"en": "five"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 5.",
+				"es": "Número que indica la cantidad 5.",
+				"en": "The number for a quantity of 5."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Número 5",
+						"en": "Number 5"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a cinq élèves dans la classe.",
+					"es": "Hay cinco alumnos en la clase.",
+					"en": "There are five pupils in the class.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai cinq euros.",
+					"es": "Tengo cinco euros.",
+					"en": "I have five euros.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-6",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "six",
+			"value": 6,
+			"translations": {
+				"es": "seis (6)",
+				"en": "six"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 6.",
+				"es": "Número que indica la cantidad 6.",
+				"en": "The number for a quantity of 6."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Número 6",
+						"en": "Number 6"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il est six heures du matin.",
+					"es": "Son las seis de la mañana.",
+					"en": "It's six in the morning.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a six ans.",
+					"es": "Ella tiene seis años.",
+					"en": "She is six years old.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-7",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "sept",
+			"value": 7,
+			"translations": {
+				"es": "siete (7)",
+				"en": "seven"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 7.",
+				"es": "Número que indica la cantidad 7.",
+				"en": "The number for a quantity of 7."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Número 7",
+						"en": "Number 7"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La semaine a sept jours.",
+					"es": "La semana tiene siete días.",
+					"en": "There are seven days in a week.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Je me lève à sept heures.",
+					"es": "Me levanto a las siete.",
+					"en": "I get up at seven o'clock.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-8",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "huit",
+			"value": 8,
+			"translations": {
+				"es": "ocho (8)",
+				"en": "eight"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 8.",
+				"es": "Número que indica la cantidad 8.",
+				"en": "The number for a quantity of 8."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Número 8",
+						"en": "Number 8"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous partons à huit heures.",
+					"es": "Salimos a las ocho.",
+					"en": "We're leaving at eight o'clock.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon fils a huit ans.",
+					"es": "Mi hijo tiene ocho años.",
+					"en": "My son is eight years old.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-9",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "neuf",
+			"value": 9,
+			"translations": {
+				"es": "nueve (9)",
+				"en": "nine"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 9.",
+				"es": "Número que indica la cantidad 9.",
+				"en": "The number for a quantity of 9."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Número 9",
+						"en": "Number 9"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il a neuf ans.",
+					"es": "Él tiene nueve años.",
+					"en": "He is nine years old.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Le magasin ouvre à neuf heures.",
+					"es": "La tienda abre a las nueve.",
+					"en": "The shop opens at nine o'clock.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-10",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "dix",
+			"value": 10,
+			"translations": {
+				"es": "diez (10)",
+				"en": "ten"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 10.",
+				"es": "Número que indica la cantidad 10.",
+				"en": "The number for a quantity of 10."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "Número 10",
+						"en": "Number 10"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai dix doigts.",
+					"es": "Tengo diez dedos.",
+					"en": "I have ten fingers.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a dix personnes à la fête.",
+					"es": "Hay diez personas en la fiesta.",
+					"en": "There are ten people at the party.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

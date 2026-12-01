@@ -11,7 +11,13 @@
 		people: '🧑',
 		actions: '🏃',
 		adjectives: '✨',
-		weather: '⛅'
+		weather: '⛅',
+		numbers: '🔢',
+		courtesy: '💬',
+		colors: '🎨',
+		food: '🍊',
+		nature: '🌿',
+		clothing: '👕'
 	};
 </script>
 

@@ -1,0 +1,13 @@
+{
+	"theme": "nature",
+	"images": {
+		"fleur-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"lune-1": {
+			"status": "draft",
+			"origin": "stock"
+		}
+	}
+}

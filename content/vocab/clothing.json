@@ -1,0 +1,1134 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "clothing",
+	"entries": [
+		{
+			"id": "lunettes",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "lunettes",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "gafas",
+				"en": "glasses"
+			},
+			"definitions": {
+				"fr": "Deux verres dans une monture qu'on porte devant les yeux pour mieux voir.",
+				"es": "Dos lentes en una montura que se lleva delante de los ojos para ver mejor.",
+				"en": "Two lenses in a frame worn in front of the eyes to see better."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gafas",
+						"en": "glasses"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je ne trouve pas mes lunettes.",
+					"es": "No encuentro mis gafas.",
+					"en": "I can't find my glasses.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Il porte des lunettes rondes.",
+					"es": "Lleva gafas redondas.",
+					"en": "He wears round glasses.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "vetements",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "vêtements",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "ropa",
+				"en": "clothes"
+			},
+			"definitions": {
+				"fr": "Ce qu'on porte pour couvrir le corps.",
+				"es": "Lo que se lleva puesto para cubrir el cuerpo.",
+				"en": "Things worn to cover the body."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ropa",
+						"en": "clothes"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je range mes vêtements dans l'armoire.",
+					"es": "Guardo mi ropa en el armario.",
+					"en": "I put my clothes away in the wardrobe.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces vêtements sont propres.",
+					"es": "Esta ropa está limpia.",
+					"en": "These clothes are clean.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "t-shirt",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "t-shirt",
+			"gender": "m",
+			"article": "le",
+			"plural": "t-shirts",
+			"translations": {
+				"es": "camiseta",
+				"en": "T-shirt"
+			},
+			"definitions": {
+				"fr": "Vêtement léger, sans col, généralement à manches courtes.",
+				"es": "Prenda ligera sin cuello, generalmente de manga corta.",
+				"en": "A light top with no collar, usually with short sleeves."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "camiseta",
+						"en": "T-shirt"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il porte un t-shirt blanc.",
+					"es": "Lleva una camiseta blanca.",
+					"en": "He's wearing a white T-shirt.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "J'aime ce t-shirt.",
+					"es": "Me gusta esta camiseta.",
+					"en": "I like this T-shirt.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chemise",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "chemise",
+			"gender": "f",
+			"article": "la",
+			"plural": "chemises",
+			"translations": {
+				"es": "camisa",
+				"en": "shirt"
+			},
+			"definitions": {
+				"fr": "Vêtement du haut du corps, généralement avec un col et des boutons devant.",
+				"es": "Prenda para la parte superior del cuerpo, generalmente con cuello y botones adelante.",
+				"en": "A top usually made with a collar and buttons down the front."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "camisa",
+						"en": "shirt"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il met une chemise bleue.",
+					"es": "Se pone una camisa azul.",
+					"en": "He puts on a blue shirt.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette chemise est trop petite.",
+					"es": "Esta camisa es muy pequeña.",
+					"en": "This shirt is too small.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "veste",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "veste",
+			"gender": "f",
+			"article": "la",
+			"plural": "vestes",
+			"translations": {
+				"es": "chaqueta",
+				"en": "jacket"
+			},
+			"definitions": {
+				"fr": "Vêtement qu'on porte sur le haut du corps, par-dessus d'autres vêtements.",
+				"es": "Prenda que se lleva en la parte superior del cuerpo, sobre otras prendas.",
+				"en": "A garment worn on the upper body over other clothes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "chaqueta",
+						"en": "jacket"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mets ta veste, il fait froid.",
+					"es": "Ponte la chaqueta, hace frío.",
+					"en": "Put on your jacket; it's cold.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai oublié ma veste.",
+					"es": "Olvidé mi chaqueta.",
+					"en": "I forgot my jacket.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "robe",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "robe",
+			"gender": "f",
+			"article": "la",
+			"plural": "robes",
+			"translations": {
+				"es": "vestido",
+				"en": "dress"
+			},
+			"definitions": {
+				"fr": "Vêtement d'une seule pièce qui couvre le haut du corps et descend comme une jupe.",
+				"es": "Prenda de una sola pieza que cubre la parte superior del cuerpo y cae como una falda.",
+				"en": "A one-piece garment with a top and a skirt."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "vestido",
+						"en": "dress"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle porte une robe longue.",
+					"es": "Ella lleva un vestido largo.",
+					"en": "She's wearing a long dress.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette robe est très jolie.",
+					"es": "Este vestido es muy bonito.",
+					"en": "This dress is very pretty.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "jupe",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "jupe",
+			"gender": "f",
+			"article": "la",
+			"plural": "jupes",
+			"translations": {
+				"es": "falda",
+				"en": "skirt"
+			},
+			"definitions": {
+				"fr": "Vêtement qui part de la taille et descend autour des jambes.",
+				"es": "Prenda que empieza en la cintura y baja alrededor de las piernas.",
+				"en": "A garment that hangs from the waist around the legs."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "falda",
+						"en": "skirt"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle porte une jupe courte.",
+					"es": "Ella lleva una falda corta.",
+					"en": "She's wearing a short skirt.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette jupe est bleue.",
+					"es": "Esta falda es azul.",
+					"en": "This skirt is blue.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "costume",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "costume",
+			"gender": "m",
+			"article": "le",
+			"plural": "costumes",
+			"translations": {
+				"es": "traje",
+				"en": "suit"
+			},
+			"definitions": {
+				"fr": "Ensemble habillé qui comprend généralement une veste et un pantalon assortis.",
+				"es": "Conjunto formal que suele incluir una chaqueta y un pantalón a juego.",
+				"en": "A formal outfit usually consisting of a matching jacket and trousers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "traje",
+						"en": "suit"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon père porte un costume au travail.",
+					"es": "Mi papá usa traje en el trabajo.",
+					"en": "My father wears a suit to work.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce costume est élégant.",
+					"es": "Este traje es elegante.",
+					"en": "This suit is elegant.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pyjama",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "pyjama",
+			"gender": "m",
+			"article": "le",
+			"plural": "pyjamas",
+			"translations": {
+				"es": "pijama",
+				"en": "pajamas"
+			},
+			"definitions": {
+				"fr": "Vêtement qu'on met pour dormir.",
+				"es": "Prenda que se usa para dormir.",
+				"en": "Clothes worn for sleeping."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pijama",
+						"en": "pajamas"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets mon pyjama le soir.",
+					"es": "Me pongo el pijama por la noche.",
+					"en": "I put on my pajamas in the evening.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Le pyjama est très doux.",
+					"es": "El pijama es muy suave.",
+					"en": "The pajamas are very soft.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pantalon",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "pantalon",
+			"gender": "m",
+			"article": "le",
+			"plural": "pantalons",
+			"translations": {
+				"es": "pantalón",
+				"en": "trousers / pants"
+			},
+			"definitions": {
+				"fr": "Vêtement qui couvre le bas du corps et chaque jambe séparément.",
+				"es": "Prenda que cubre la parte inferior del cuerpo y cada pierna por separado.",
+				"en": "A garment that covers the lower body and each leg separately."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pantalón",
+						"en": "trousers / pants"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je porte un pantalon noir.",
+					"es": "Llevo un pantalón negro.",
+					"en": "I'm wearing black trousers.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce pantalon est trop long.",
+					"es": "Este pantalón es muy largo.",
+					"en": "These trousers are too long.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chaussettes",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "chaussettes",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "calcetines",
+				"en": "socks"
+			},
+			"definitions": {
+				"fr": "Vêtements qu'on enfile sur les pieds, souvent sous les chaussures.",
+				"es": "Prendas que se ponen en los pies, normalmente debajo de los zapatos.",
+				"en": "Garments worn on the feet, often inside shoes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "calcetines",
+						"en": "socks"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets mes chaussettes.",
+					"es": "Me pongo los calcetines.",
+					"en": "I put on my socks.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Où sont mes chaussettes ?",
+					"es": "¿Dónde están mis calcetines?",
+					"en": "Where are my socks?",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bottes",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "bottes",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "botas",
+				"en": "boots"
+			},
+			"definitions": {
+				"fr": "Chaussures qui couvrent le pied et montent au-dessus de la cheville.",
+				"es": "Calzado que cubre el pie y sube por encima del tobillo.",
+				"en": "Footwear that covers the foot and extends above the ankle."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "botas",
+						"en": "boots"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il met des bottes quand il pleut.",
+					"es": "Se pone botas cuando llueve.",
+					"en": "He puts on boots when it rains.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes bottes sont dans l'entrée.",
+					"es": "Mis botas están en la entrada.",
+					"en": "My boots are in the entryway.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chaussures",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "chaussures",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "zapatos",
+				"en": "shoes"
+			},
+			"definitions": {
+				"fr": "Objets qu'on porte pour protéger ses pieds en marchant.",
+				"es": "Objetos que se llevan para proteger los pies al caminar.",
+				"en": "Things worn to protect your feet when you walk."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "zapatos",
+						"en": "shoes"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai besoin de nouvelles chaussures.",
+					"es": "Necesito zapatos nuevos.",
+					"en": "I need new shoes.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Enlève tes chaussures, s'il te plaît.",
+					"es": "Quítate los zapatos, por favor.",
+					"en": "Take off your shoes, please.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "calecon",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "caleçon",
+			"gender": "m",
+			"article": "le",
+			"plural": "caleçons",
+			"translations": {
+				"es": "calzoncillos tipo bóxer",
+				"en": "boxer shorts"
+			},
+			"definitions": {
+				"fr": "Sous-vêtement en forme de short.",
+				"es": "Ropa interior con forma de pantalón corto.",
+				"en": "Underwear shaped like shorts."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "calzoncillos tipo bóxer",
+						"en": "boxer shorts"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il met un caleçon propre.",
+					"es": "Se pone un calzoncillo limpio.",
+					"en": "He puts on a clean pair of boxers.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce caleçon est trop petit.",
+					"es": "Este calzoncillo es muy pequeño.",
+					"en": "These boxers are too small.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sous-vetements",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "sous-vêtements",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "ropa interior",
+				"en": "underwear"
+			},
+			"definitions": {
+				"fr": "Vêtements portés directement sur la peau, sous les autres vêtements.",
+				"es": "Prendas que se llevan directamente sobre la piel, debajo de la demás ropa.",
+				"en": "Clothes worn next to the skin under other clothes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ropa interior",
+						"en": "underwear"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je range mes sous-vêtements dans le tiroir.",
+					"es": "Guardo mi ropa interior en el cajón.",
+					"en": "I put my underwear away in the drawer.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle achète des sous-vêtements en coton.",
+					"es": "Ella compra ropa interior de algodón.",
+					"en": "She buys cotton underwear.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "talons",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "talons",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "tacones",
+				"en": "high heels"
+			},
+			"definitions": {
+				"fr": "Chaussures dont l'arrière du pied est surélevé.",
+				"es": "Zapatos que elevan la parte trasera del pie.",
+				"en": "Shoes that raise the back of the foot."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tacones",
+						"en": "high heels"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle porte des talons hauts.",
+					"es": "Ella lleva tacones altos.",
+					"en": "She wears high heels.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces talons sont trop hauts.",
+					"es": "Estos tacones son muy altos.",
+					"en": "These heels are too high.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bonnet",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "bonnet",
+			"gender": "m",
+			"article": "le",
+			"plural": "bonnets",
+			"translations": {
+				"es": "gorro",
+				"en": "beanie"
+			},
+			"definitions": {
+				"fr": "Chapeau souple sans bord, souvent en laine.",
+				"es": "Gorro flexible sin ala, a menudo de lana.",
+				"en": "A soft hat without a brim, often made of wool."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gorro",
+						"en": "beanie"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il porte un bonnet en hiver.",
+					"es": "Usa gorro en invierno.",
+					"en": "He wears a beanie in winter.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon bonnet est gris.",
+					"es": "Mi gorro es gris.",
+					"en": "My beanie is gray.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chapeau",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "chapeau",
+			"gender": "m",
+			"article": "le",
+			"plural": "chapeaux",
+			"translations": {
+				"es": "sombrero",
+				"en": "hat"
+			},
+			"definitions": {
+				"fr": "Accessoire pour la tête qui a souvent un bord tout autour.",
+				"es": "Accesorio para la cabeza que suele tener ala alrededor.",
+				"en": "A head covering that often has a brim all the way around."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sombrero",
+						"en": "hat"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il porte un chapeau noir.",
+					"es": "Lleva un sombrero negro.",
+					"en": "He's wearing a black hat.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Le chapeau est sur la table.",
+					"es": "El sombrero está sobre la mesa.",
+					"en": "The hat is on the table.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "echarpe",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "écharpe",
+			"gender": "f",
+			"article": "l'",
+			"plural": "écharpes",
+			"translations": {
+				"es": "bufanda",
+				"en": "scarf"
+			},
+			"definitions": {
+				"fr": "Bande de tissu qu'on met autour du cou.",
+				"es": "Tira de tela que se pone alrededor del cuello.",
+				"en": "A strip of fabric worn around the neck."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bufanda",
+						"en": "scarf"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mets ton écharpe, il fait froid.",
+					"es": "Ponte la bufanda, hace frío.",
+					"en": "Put on your scarf; it's cold.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette écharpe est très douce.",
+					"es": "Esta bufanda es muy suave.",
+					"en": "This scarf is very soft.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cravate",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "cravate",
+			"gender": "f",
+			"article": "la",
+			"plural": "cravates",
+			"translations": {
+				"es": "corbata",
+				"en": "tie"
+			},
+			"definitions": {
+				"fr": "Bande de tissu qu'on noue autour du cou, sous le col d'une chemise.",
+				"es": "Tira de tela que se anuda alrededor del cuello, debajo del cuello de la camisa.",
+				"en": "A strip of fabric tied around the neck under a shirt collar."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "corbata",
+						"en": "tie"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon père porte une cravate.",
+					"es": "Mi papá lleva corbata.",
+					"en": "My father wears a tie.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette cravate est bleue.",
+					"es": "Esta corbata es azul.",
+					"en": "This tie is blue.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "soutien-gorge",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "soutien-gorge",
+			"gender": "m",
+			"article": "le",
+			"plural": "soutiens-gorge",
+			"translations": {
+				"es": "brasier",
+				"en": "bra"
+			},
+			"definitions": {
+				"fr": "Sous-vêtement qui soutient la poitrine.",
+				"es": "Prenda interior que sostiene el pecho.",
+				"en": "An undergarment that supports the breasts."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "brasier",
+						"en": "bra"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle achète un soutien-gorge.",
+					"es": "Ella compra un brasier.",
+					"en": "She's buying a bra.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce soutien-gorge est noir.",
+					"es": "Este brasier es negro.",
+					"en": "This bra is black.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "gants",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "gants",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "guantes",
+				"en": "gloves"
+			},
+			"definitions": {
+				"fr": "Vêtements qui couvrent les mains et les doigts.",
+				"es": "Prendas que cubren las manos y los dedos.",
+				"en": "Garments that cover the hands and fingers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "guantes",
+						"en": "gloves"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mets tes gants, il fait froid.",
+					"es": "Ponte los guantes, hace frío.",
+					"en": "Put on your gloves; it's cold.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai perdu mes gants.",
+					"es": "Perdí mis guantes.",
+					"en": "I lost my gloves.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ceinture",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "ceinture",
+			"gender": "f",
+			"article": "la",
+			"plural": "ceintures",
+			"translations": {
+				"es": "cinturón",
+				"en": "belt"
+			},
+			"definitions": {
+				"fr": "Bande qu'on porte autour de la taille, par exemple pour tenir un pantalon.",
+				"es": "Tira que se lleva alrededor de la cintura, por ejemplo para sujetar un pantalón.",
+				"en": "A band worn around the waist, for example to hold up trousers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cinturón",
+						"en": "belt"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il met une ceinture noire.",
+					"es": "Se pone un cinturón negro.",
+					"en": "He puts on a black belt.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette ceinture est trop petite.",
+					"es": "Este cinturón es muy pequeño.",
+					"en": "This belt is too small.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "casquette",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "casquette",
+			"gender": "f",
+			"article": "la",
+			"plural": "casquettes",
+			"translations": {
+				"es": "gorra",
+				"en": "cap"
+			},
+			"definitions": {
+				"fr": "Coiffure souple avec une visière devant.",
+				"es": "Prenda flexible para la cabeza con visera delantera.",
+				"en": "A soft hat with a visor at the front."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gorra",
+						"en": "cap"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il porte une casquette rouge.",
+					"es": "Lleva una gorra roja.",
+					"en": "He's wearing a red cap.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma casquette est sur la chaise.",
+					"es": "Mi gorra está sobre la silla.",
+					"en": "My cap is on the chair.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

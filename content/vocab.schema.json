@@ -14,13 +14,19 @@
 				"people",
 				"actions",
 				"adjectives",
-				"weather"
+				"weather",
+				"numbers",
+				"courtesy",
+				"colors",
+				"food",
+				"nature",
+				"clothing"
 			]
 		},
 		"entries": {
 			"type": "array",
 			"items": {
-				"anyOf": [
+				"oneOf": [
 					{
 						"type": "object",
 						"properties": {
@@ -44,7 +50,13 @@
 									"people",
 									"actions",
 									"adjectives",
-									"weather"
+									"weather",
+									"numbers",
+									"courtesy",
+									"colors",
+									"food",
+									"nature",
+									"clothing"
 								]
 							},
 							"status": {
@@ -233,7 +245,10 @@
 											"l'"
 										]
 									}
-								]
+								],
+								"items": false,
+								"minItems": 2,
+								"maxItems": 2
 							},
 							"plural": {
 								"type": "string",
@@ -307,7 +322,13 @@
 									"people",
 									"actions",
 									"adjectives",
-									"weather"
+									"weather",
+									"numbers",
+									"courtesy",
+									"colors",
+									"food",
+									"nature",
+									"clothing"
 								]
 							},
 							"status": {
@@ -574,7 +595,13 @@
 									"people",
 									"actions",
 									"adjectives",
-									"weather"
+									"weather",
+									"numbers",
+									"courtesy",
+									"colors",
+									"food",
+									"nature",
+									"clothing"
 								]
 							},
 							"status": {
@@ -798,7 +825,220 @@
 									"people",
 									"actions",
 									"adjectives",
-									"weather"
+									"weather",
+									"numbers",
+									"courtesy",
+									"colors",
+									"food",
+									"nature",
+									"clothing"
+								]
+							},
+							"status": {
+								"type": "string",
+								"enum": [
+									"draft",
+									"reviewed"
+								]
+							},
+							"translations": {
+								"type": "object",
+								"properties": {
+									"es": {
+										"type": "string",
+										"minLength": 1
+									},
+									"en": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"es",
+									"en"
+								],
+								"additionalProperties": false
+							},
+							"definitions": {
+								"type": "object",
+								"properties": {
+									"fr": {
+										"type": "string",
+										"minLength": 1
+									},
+									"es": {
+										"type": "string",
+										"minLength": 1
+									},
+									"en": {
+										"type": "string",
+										"minLength": 1
+									}
+								},
+								"required": [
+									"fr",
+									"es",
+									"en"
+								],
+								"additionalProperties": false
+							},
+							"synonyms": {
+								"default": [],
+								"type": "array",
+								"items": {
+									"type": "string",
+									"minLength": 1
+								}
+							},
+							"antonyms": {
+								"default": [],
+								"type": "array",
+								"items": {
+									"type": "string",
+									"minLength": 1
+								}
+							},
+							"images": {
+								"minItems": 1,
+								"type": "array",
+								"items": {
+									"type": "object",
+									"properties": {
+										"alt": {
+											"type": "object",
+											"properties": {
+												"es": {
+													"type": "string",
+													"minLength": 1
+												},
+												"en": {
+													"type": "string",
+													"minLength": 1
+												}
+											},
+											"required": [
+												"es",
+												"en"
+											],
+											"additionalProperties": false
+										}
+									},
+									"required": [
+										"alt"
+									],
+									"additionalProperties": false
+								}
+							},
+							"examples": {
+								"minItems": 1,
+								"type": "array",
+								"items": {
+									"type": "object",
+									"properties": {
+										"fr": {
+											"type": "string",
+											"minLength": 1
+										},
+										"es": {
+											"type": "string",
+											"minLength": 1
+										},
+										"en": {
+											"type": "string",
+											"minLength": 1
+										},
+										"source": {
+											"type": "string",
+											"enum": [
+												"ai",
+												"tatoeba",
+												"manual"
+											]
+										},
+										"tatoebaId": {
+											"type": "integer",
+											"exclusiveMinimum": 0,
+											"maximum": 9007199254740991
+										},
+										"status": {
+											"type": "string",
+											"enum": [
+												"draft",
+												"reviewed"
+											]
+										}
+									},
+									"required": [
+										"fr",
+										"es",
+										"en",
+										"source",
+										"status"
+									],
+									"additionalProperties": false
+								}
+							},
+							"type": {
+								"type": "string",
+								"const": "numeral"
+							},
+							"word": {
+								"type": "string",
+								"minLength": 1
+							},
+							"value": {
+								"type": "integer",
+								"minimum": 0,
+								"maximum": 9007199254740991
+							}
+						},
+						"required": [
+							"id",
+							"level",
+							"theme",
+							"status",
+							"translations",
+							"definitions",
+							"synonyms",
+							"antonyms",
+							"images",
+							"examples",
+							"type",
+							"word",
+							"value"
+						],
+						"additionalProperties": false
+					},
+					{
+						"type": "object",
+						"properties": {
+							"id": {
+								"type": "string",
+								"pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+							},
+							"level": {
+								"type": "string",
+								"enum": [
+									"a1",
+									"a2"
+								]
+							},
+							"theme": {
+								"type": "string",
+								"enum": [
+									"animals",
+									"places",
+									"objects",
+									"people",
+									"actions",
+									"adjectives",
+									"weather",
+									"numbers",
+									"courtesy",
+									"colors",
+									"food",
+									"nature",
+									"clothing"
 								]
 							},
 							"status": {
@@ -954,7 +1194,7 @@
 								"minLength": 1
 							},
 							"grammar": {
-								"anyOf": [
+								"oneOf": [
 									{
 										"type": "object",
 										"properties": {

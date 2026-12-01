@@ -10,7 +10,15 @@ export const load: PageServerLoad = ({ params }) => {
 		error(404, 'Tema no encontrado');
 	}
 	const cards = entriesOfTheme(params.theme)
-		.map(toCard)
-		.sort((a, b) => a.word.localeCompare(b.word, 'fr'));
+		.slice()
+		.sort((a, b) => {
+			if (params.theme === 'numbers') {
+				const aValue = a.type === 'numeral' ? a.value : Infinity;
+				const bValue = b.type === 'numeral' ? b.value : Infinity;
+				if (aValue !== bValue) return aValue - bValue;
+			}
+			return a.word.localeCompare(b.word, 'fr');
+		})
+		.map(toCard);
 	return { theme: params.theme, cards };
 };

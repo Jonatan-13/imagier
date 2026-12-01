@@ -1,6 +1,14 @@
 {
 	"theme": "objects",
 	"images": {
+		"argent-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"assiette-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
 		"bouteille-1": {
 			"status": "reviewed",
 			"origin": "stock",
@@ -10,6 +18,86 @@
 			"authorUrl": "https://unsplash.com/@steve_j",
 			"hasPeople": false,
 			"hasBrands": false
+		},
+		"canape-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"chaise-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"cle-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"crayon-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"fenetre-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"gomme-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"lit-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"livre-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"lumiere-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"mur-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"ordinateur-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"parapluie-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"plafond-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"sac-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"sol-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"stylo-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"table-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"telephone-portable-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"televiseur-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"verre-1": {
+			"status": "draft",
+			"origin": "stock"
 		}
 	}
 }

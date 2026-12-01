@@ -1,0 +1,13 @@
+{
+	"theme": "food",
+	"images": {
+		"eau-1": {
+			"status": "draft",
+			"origin": "stock"
+		},
+		"orange-1": {
+			"status": "draft",
+			"origin": "stock"
+		}
+	}
+}

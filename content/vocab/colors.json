@@ -1,0 +1,545 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "colors",
+	"entries": [
+		{
+			"id": "couleur-rouge",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "rouge",
+			"forms": {
+				"m": "rouge",
+				"f": "rouge",
+				"mp": "rouges",
+				"fp": "rouges"
+			},
+			"translations": {
+				"es": "rojo",
+				"en": "red"
+			},
+			"definitions": {
+				"fr": "De la couleur de une fraise mûre.",
+				"es": "Del color de una fresa madura.",
+				"en": "The color of a ripe strawberry."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "rojo",
+						"en": "red"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La pomme est rouge.",
+					"es": "La manzana es roja.",
+					"en": "The apple is red.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "J'aime la voiture rouge.",
+					"es": "Me gusta el coche rojo.",
+					"en": "I like the red car.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-blanc",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "blanc",
+			"forms": {
+				"m": "blanc",
+				"f": "blanche",
+				"mp": "blancs",
+				"fp": "blanches"
+			},
+			"translations": {
+				"es": "blanco",
+				"en": "white"
+			},
+			"definitions": {
+				"fr": "De la couleur de la neige.",
+				"es": "Del color de la nieve.",
+				"en": "The color of snow."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "blanco",
+						"en": "white"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le chat est blanc.",
+					"es": "El gato es blanco.",
+					"en": "The cat is white.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "La neige est blanche.",
+					"es": "La nieve es blanca.",
+					"en": "The snow is white.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-noir",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "noir",
+			"forms": {
+				"m": "noir",
+				"f": "noire",
+				"mp": "noirs",
+				"fp": "noires"
+			},
+			"translations": {
+				"es": "negro",
+				"en": "black"
+			},
+			"definitions": {
+				"fr": "De la couleur du charbon.",
+				"es": "Del color de el carbón.",
+				"en": "The color of coal."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "negro",
+						"en": "black"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon café est noir.",
+					"es": "Mi café es negro.",
+					"en": "My coffee is black.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai une petite robe noire.",
+					"es": "Tengo un vestidito negro.",
+					"en": "I have a little black dress.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-bleu",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "bleu",
+			"forms": {
+				"m": "bleu",
+				"f": "bleue",
+				"mp": "bleus",
+				"fp": "bleues"
+			},
+			"translations": {
+				"es": "azul",
+				"en": "blue"
+			},
+			"definitions": {
+				"fr": "De la couleur du ciel par beau temps.",
+				"es": "Del color de el cielo despejado.",
+				"en": "The color of a clear sky."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "azul",
+						"en": "blue"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le ciel est bleu.",
+					"es": "El cielo es azul.",
+					"en": "The sky is blue.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Il a les yeux bleus.",
+					"es": "Tiene los ojos azules.",
+					"en": "He has blue eyes.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-vert",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "vert",
+			"forms": {
+				"m": "vert",
+				"f": "verte",
+				"mp": "verts",
+				"fp": "vertes"
+			},
+			"translations": {
+				"es": "verde",
+				"en": "green"
+			},
+			"definitions": {
+				"fr": "De la couleur de l'herbe fraîche.",
+				"es": "Del color de la hierba fresca.",
+				"en": "The color of fresh grass."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "verde",
+						"en": "green"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'herbe est verte.",
+					"es": "El pasto es verde.",
+					"en": "The grass is green.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Je mange une pomme verte.",
+					"es": "Como una manzana verde.",
+					"en": "I'm eating a green apple.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-jaune",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "jaune",
+			"forms": {
+				"m": "jaune",
+				"f": "jaune",
+				"mp": "jaunes",
+				"fp": "jaunes"
+			},
+			"translations": {
+				"es": "amarillo",
+				"en": "yellow"
+			},
+			"definitions": {
+				"fr": "De la couleur de un citron mûr.",
+				"es": "Del color de un limón maduro.",
+				"en": "The color of a ripe lemon."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "amarillo",
+						"en": "yellow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le soleil est jaune.",
+					"es": "El sol es amarillo.",
+					"en": "The sun is yellow.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle porte un imperméable jaune.",
+					"es": "Ella lleva un impermeable amarillo.",
+					"en": "She's wearing a yellow raincoat.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-rose",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "rose",
+			"forms": {
+				"m": "rose",
+				"f": "rose",
+				"mp": "roses",
+				"fp": "roses"
+			},
+			"translations": {
+				"es": "rosa",
+				"en": "pink"
+			},
+			"definitions": {
+				"fr": "De la couleur de certaines roses claires.",
+				"es": "Del color de algunas rosas claras.",
+				"en": "The color of some pale roses."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "rosa",
+						"en": "pink"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La fleur est rose.",
+					"es": "La flor es rosa.",
+					"en": "The flower is pink.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a une robe rose.",
+					"es": "Ella tiene un vestido rosa.",
+					"en": "She has a pink dress.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-violet",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "violet",
+			"forms": {
+				"m": "violet",
+				"f": "violette",
+				"mp": "violets",
+				"fp": "violettes"
+			},
+			"translations": {
+				"es": "violeta / morado",
+				"en": "purple"
+			},
+			"definitions": {
+				"fr": "De la couleur de certaines violettes.",
+				"es": "Del color de algunas violetas.",
+				"en": "The color of some violets."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "violeta / morado",
+						"en": "purple"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il porte une chemise violette.",
+					"es": "Lleva una camisa violeta.",
+					"en": "He's wearing a purple shirt.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Les raisins sont violets.",
+					"es": "Las uvas son moradas.",
+					"en": "The grapes are purple.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-marron",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "marron",
+			"forms": {
+				"m": "marron",
+				"f": "marron",
+				"mp": "marron",
+				"fp": "marron"
+			},
+			"translations": {
+				"es": "marrón / café",
+				"en": "brown"
+			},
+			"definitions": {
+				"fr": "De la couleur du chocolat au lait.",
+				"es": "Del color de el chocolate con leche.",
+				"en": "The color of milk chocolate."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "marrón / café",
+						"en": "brown"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes chaussures sont marron.",
+					"es": "Mis zapatos son marrones.",
+					"en": "My shoes are brown.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Il a les yeux marron.",
+					"es": "Tiene los ojos marrones.",
+					"en": "He has brown eyes.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-orange",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "orange",
+			"forms": {
+				"m": "orange",
+				"f": "orange",
+				"mp": "orange",
+				"fp": "orange"
+			},
+			"translations": {
+				"es": "naranja",
+				"en": "orange"
+			},
+			"definitions": {
+				"fr": "De la couleur de la peau d'une orange mûre.",
+				"es": "Del color de la cáscara de una naranja madura.",
+				"en": "The color of the peel of a ripe orange."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "naranja",
+						"en": "orange"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma voiture est orange.",
+					"es": "Mi coche es naranja.",
+					"en": "My car is orange.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle porte une écharpe orange.",
+					"es": "Ella lleva una bufanda naranja.",
+					"en": "She's wearing an orange scarf.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-gris",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "gris",
+			"forms": {
+				"m": "gris",
+				"f": "grise",
+				"mp": "gris",
+				"fp": "grises"
+			},
+			"translations": {
+				"es": "gris",
+				"en": "gray"
+			},
+			"definitions": {
+				"fr": "De la couleur de la cendre.",
+				"es": "Del color de la ceniza.",
+				"en": "The color of ash."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gris",
+						"en": "gray"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le ciel est gris aujourd'hui.",
+					"es": "El cielo está gris hoy.",
+					"en": "The sky is gray today.",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Il porte un costume gris.",
+					"es": "Lleva un traje gris.",
+					"en": "He's wearing a gray suit.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}
