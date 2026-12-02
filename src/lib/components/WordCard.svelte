@@ -1,8 +1,9 @@
 <script lang="ts">
 	import { base } from '$app/paths';
 	import { i18n, t } from '$lib/i18n.svelte';
-	import { imageUrl } from '$lib/assets';
+	import { audioUrl, imageUrl } from '$lib/assets';
 	import type { Card } from '$lib/types';
+	import AudioButton from './AudioButton.svelte';
 	import EyeIcon from './EyeIcon.svelte';
 	import Photo from './Photo.svelte';
 	import Word from './Word.svelte';
@@ -22,12 +23,17 @@
 	<Photo src={imageUrl(card.theme, card.id, 1)} alt={card.word} label={card.word} tone={card.gender} ai={card.ai} />
 
 	<div class="body">
-		<h2 class="title">
-			<!-- The link covers the whole card (see ::after); the translation button sits above it. -->
-			<a href="{base}/w/{card.id}">
-				<Word word={card.word} article={card.article} gender={card.gender} />
-			</a>
-		</h2>
+		<div class="word-row">
+			<h2 class="title">
+				<!-- The stretched link covers the card beneath its buttons. -->
+				<a href="{base}/w/{card.id}">
+					<Word word={card.word} article={card.article} gender={card.gender} />
+				</a>
+			</h2>
+			<div class="play-word">
+				<AudioButton src={audioUrl(card.theme, card.id)} />
+			</div>
+		</div>
 
 		<button
 			type="button"
@@ -68,10 +74,24 @@
 		padding: 0 0.25rem 0.25rem;
 	}
 
+	.word-row {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.5rem;
+	}
+
+	.play-word {
+		position: relative;
+		z-index: 1;
+		display: grid;
+	}
+
 	.title {
 		margin: 0;
 		font-size: 1.3rem;
 		font-weight: 400;
+		overflow-wrap: anywhere;
 
 		a {
 			color: inherit;
@@ -104,9 +124,13 @@
 		color: var(--muted);
 		text-align: left;
 		cursor: pointer;
+		transition: background 0.12s ease;
 
 		&:hover {
 			background: var(--surface-2);
+			.masked {
+				border-color: transparent;
+			}
 		}
 
 		.text {
