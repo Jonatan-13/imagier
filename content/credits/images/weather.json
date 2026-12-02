@@ -2,16 +2,34 @@
 	"theme": "weather",
 	"images": {
 		"nuit-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Zac Ong",
+			"authorUrl": "https://unsplash.com/@zacong",
+			"url": "https://unsplash.com/photos/JHN1-mpgXjo",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"pluie-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Alvin Leopold",
+			"authorUrl": "https://unsplash.com/@anleo",
+			"url": "https://unsplash.com/photos/cWM1ZOSUzU4",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"soleil-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Manish Upadhyay",
+			"authorUrl": "https://unsplash.com/@im_manishupadhyay",
+			"url": "https://unsplash.com/photos/r4VJBODbMC8",
+			"hasPeople": false,
+			"hasBrands": false
 		}
 	}
 }

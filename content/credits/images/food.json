@@ -2,12 +2,24 @@
 	"theme": "food",
 	"images": {
 		"eau-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Marcos Paulo Prado",
+			"authorUrl": "https://unsplash.com/@marcospradobr",
+			"url": "https://unsplash.com/photos/XZolOONlk68",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"orange-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Sheraz Shaikh",
+			"authorUrl": "https://unsplash.com/@sheraz154",
+			"url": "https://unsplash.com/photos/Zx3kcU2Kw9E",
+			"hasPeople": false,
+			"hasBrands": false
 		}
 	}
 }

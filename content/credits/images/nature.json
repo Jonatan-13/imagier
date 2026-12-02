@@ -2,12 +2,24 @@
 	"theme": "nature",
 	"images": {
 		"fleur-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Marc Schulte",
+			"authorUrl": "https://unsplash.com/@marc_schulte",
+			"url": "https://unsplash.com/photos/Xxf_Hsq62lA",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"lune-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Andrew Hughes",
+			"authorUrl": "https://unsplash.com/@hughesy",
+			"url": "https://unsplash.com/photos/6C1LwWx40hs",
+			"hasPeople": false,
+			"hasBrands": false
 		}
 	}
 }

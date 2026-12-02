@@ -2,100 +2,244 @@
 	"theme": "clothing",
 	"images": {
 		"bonnet-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Hamed darzi",
+			"url": "https://unsplash.com/photos/0yddhv3hVes",
+			"authorUrl": "https://unsplash.com/@drzi_hamed",
+			"hasPeople": false,
+			"hasBrands": true
 		},
 		"bottes-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Siora Photography",
+			"authorUrl": "https://unsplash.com/@siora18",
+			"url": "https://unsplash.com/photos/obdqWrEyOB4",
+			"hasPeople": false,
+			"hasBrands": true
 		},
 		"calecon-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Cosmin Ursea",
+			"authorUrl": "https://unsplash.com/@cosminursea",
+			"url": "https://unsplash.com/photos/SGZmzGx0dG0",
+			"hasPeople": false,
+			"hasBrands": true
 		},
 		"casquette-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "sonu kumar",
+			"authorUrl": "https://unsplash.com/@sonu_kmr",
+			"url": "https://unsplash.com/photos/8XZBP38QJFM",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"ceinture-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "seeetz",
+			"authorUrl": "https://unsplash.com/@seeetz",
+			"url": "https://unsplash.com/photos/eNEa7Gsfzzs",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"chapeau-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Avi Werde",
+			"authorUrl": "https://unsplash.com/@aviwerde",
+			"url": "https://unsplash.com/photos/1dPdmg6x448",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"chaussettes-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "la crafter",
+			"authorUrl": "https://unsplash.com/@lacrafter",
+			"url": "https://unsplash.com/photos/STFrIpSDwsk",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"chaussures-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Brian Stalter",
+			"authorUrl": "https://unsplash.com/@brianstalter",
+			"url": "https://unsplash.com/photos/P17LShIWTIg",
+			"hasPeople": false,
+			"hasBrands": true
 		},
 		"chemise-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Nimble Made",
+			"authorUrl": "https://unsplash.com/@nimblemade",
+			"url": "https://unsplash.com/photos/NS2BZsGxOLE",
+			"hasPeople": false,
+			"hasBrands": true
 		},
 		"costume-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Alexander Naglestad",
+			"authorUrl": "https://unsplash.com/@alexandernaglestad",
+			"url": "https://unsplash.com/photos/RFhq0SrrgEg",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"cravate-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Rhii Photography",
+			"authorUrl": "https://unsplash.com/@rhii",
+			"url": "https://unsplash.com/photos/Xy6FpnFyVjo",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"echarpe-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "pexels",
+			"author": "pedro furtado",
+			"authorUrl": "https://www.pexels.com/@pedrofurtadoo/",
+			"url": "https://www.pexels.com/photo/32498631/",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"gants-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "eskay lim",
+			"authorUrl": "https://unsplash.com/@eskaylim",
+			"url": "https://unsplash.com/photos/5nk5mWyRDg0",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"jupe-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Pavlo Osipov",
+			"authorUrl": "https://unsplash.com/@videosipov",
+			"url": "https://unsplash.com/photos/7-VZ1xR6VVo",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"lunettes-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Bartosz Sujkowski",
+			"authorUrl": "https://unsplash.com/@art441",
+			"url": "https://unsplash.com/photos/uxzWfwOIyT8",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"pantalon-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Mnz",
+			"authorUrl": "https://unsplash.com/@mnzoutfits",
+			"url": "https://unsplash.com/photos/m1m2EZOZVwA",
+			"hasPeople": false,
+			"hasBrands": true
 		},
 		"pyjama-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "pexels",
+			"author": "SHVETS production",
+			"authorUrl": "https://www.pexels.com/@shvets-production/",
+			"url": "https://www.pexels.com/photo/8416232/",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"robe-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Tamara Bellis",
+			"url": "https://unsplash.com/photos/uN1m9Ca0aqo",
+			"authorUrl": "https://unsplash.com/@tamarabellis",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"sous-vetements-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "pexels",
+			"author": "Antonius Ferret",
+			"authorUrl": "https://www.pexels.com/@antonius-ferret/",
+			"url": "https://www.pexels.com/photo/5253436/",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"soutien-gorge-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Kristen Plastique",
+			"authorUrl": "https://unsplash.com/@kristen_plastique",
+			"url": "https://unsplash.com/photos/jAEPjQvLDOA",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"t-shirt-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Avtar Singh",
+			"url": "https://unsplash.com/photos/8ACmRoleM24",
+			"authorUrl": "https://unsplash.com/@avtar9w",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"talons-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Emily Pottiger",
+			"url": "https://unsplash.com/photos/Zx76sbAndc0",
+			"authorUrl": "https://unsplash.com/@anadventure",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"veste-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "kemal alkan",
+			"authorUrl": "https://unsplash.com/@kemalalkan",
+			"url": "https://unsplash.com/photos/_BDBEP0ePQc",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"vetements-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Hannah Morgan",
+			"authorUrl": "https://unsplash.com/@hannahmorgan7",
+			"url": "https://unsplash.com/photos/ycVFts5Ma4s",
+			"hasPeople": false,
+			"hasBrands": false
 		}
 	}
 }

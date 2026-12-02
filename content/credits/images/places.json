@@ -2,12 +2,24 @@
 	"theme": "places",
 	"images": {
 		"chambre-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Spacejoy",
+			"authorUrl": "https://unsplash.com/@spacejoy",
+			"url": "https://unsplash.com/photos/nEtpvJjnPVo",
+			"hasPeople": false,
+			"hasBrands": false
 		},
 		"maison-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Erik Mclean",
+			"authorUrl": "https://unsplash.com/@introspectivedsgn",
+			"url": "https://unsplash.com/photos/iGGVu10n3iI",
+			"hasPeople": false,
+			"hasBrands": false
 		}
 	}
 }

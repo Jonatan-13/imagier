@@ -2,8 +2,14 @@
 	"theme": "animals",
 	"images": {
 		"chat-1": {
-			"status": "draft",
-			"origin": "stock"
+			"status": "reviewed",
+			"origin": "stock",
+			"source": "unsplash",
+			"author": "Karwin Luo",
+			"authorUrl": "https://unsplash.com/@karw1n",
+			"url": "https://unsplash.com/photos/eZ3JVARvhGE",
+			"hasPeople": false,
+			"hasBrands": false
 		}
 	}
 }
