@@ -18,6 +18,7 @@
 	}
 
 	let query = $state('');
+	let searchInput: HTMLInputElement;
 	let ready = $state(false);
 	let focused = $state(false);
 	let engine: MiniSearch<SearchDoc> | null = null;
@@ -78,6 +79,7 @@
 		>
 			<input
 				type="search"
+				bind:this={searchInput}
 				bind:value={query}
 				placeholder={t('search.placeholder')}
 				aria-label={t('search.label')}
@@ -86,6 +88,22 @@
 					if (e.key === 'Escape') query = '';
 				}}
 			/>
+
+			{#if query.length > 0}
+				<button
+					type="button"
+					class="clear-search"
+					aria-label={t('search.clear')}
+					onclick={() => {
+						query = '';
+						searchInput.focus();
+					}}
+				>
+					<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+						<path d="m4 4 8 8m0-8-8 8" />
+					</svg>
+				</button>
+			{/if}
 
 			{#if open}
 				<ul class="results">
@@ -133,6 +151,12 @@
 </header>
 
 <style>
+	@property --search-focus {
+		syntax: '<percentage>';
+		inherits: false;
+		initial-value: 0%;
+	}
+
 	.site-header {
 		position: sticky;
 		top: 0;
@@ -177,14 +201,53 @@
 		}
 
 		input {
+			--search-focus: 0%;
 			width: 100%;
 			padding: 0.55rem 0.9rem;
+			padding-inline-end: 2.75rem;
 			border-radius: 999px;
-			border: 1px solid var(--border);
+			border: 1px solid color-mix(in srgb, var(--accent) var(--search-focus), var(--border));
 			background: var(--surface);
 			color: var(--text);
 			font: inherit;
+			box-shadow: 0 2px 4px color-mix(in srgb, var(--accent) calc(var(--search-focus) * 0.22), transparent);
+
+			@media (prefers-reduced-motion: no-preference) {
+				transition: --search-focus 140ms ease;
+			}
+
+			&:focus {
+				--search-focus: 100%;
+				outline: none;
+			}
+
+			&::-webkit-search-cancel-button {
+				display: none;
+			}
+
+			@media (forced-colors: active) {
+				&:focus {
+					border-color: Highlight;
+				}
+			}
 		}
+	}
+
+	.clear-search {
+		position: absolute;
+		inset-block: 0;
+		inset-inline-end: 0.4rem;
+		margin-block: auto;
+		display: grid;
+		place-items: center;
+		width: 2rem;
+		height: 2rem;
+		padding: 0;
+		border: 0;
+		border-radius: 50%;
+		background: transparent;
+		color: var(--accent);
+		cursor: pointer;
 	}
 
 	.results {
