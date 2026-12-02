@@ -5,26 +5,17 @@
 	let { data } = $props();
 
 	const illustrations: Record<string, string> = {
+		animals: 'animals',
+		objects: 'objects',
+		numbers: 'numbers',
+		colors: 'colors',
+		nature: 'nature',
+		clothing: 'clothing',
 		weather: 'weather',
 		places: 'places',
 		food: 'food'
 	};
 
-	const icons: Record<string, string> = {
-		animals: '🐾',
-		places: '🏠',
-		objects: '🧳',
-		people: '🧑',
-		actions: '🏃',
-		adjectives: '✨',
-		weather: '⛅',
-		numbers: '🔢',
-		courtesy: '💬',
-		colors: '🎨',
-		food: '🍊',
-		nature: '🌿',
-		clothing: '👕'
-	};
 </script>
 
 <svelte:head>
@@ -43,8 +34,6 @@
 				<a class="theme" class:illustrated={!!illustrations[theme]} href="{base}/t/{theme}">
 					{#if illustrations[theme]}
 						<img class="artwork" src="{base}/img/themes/{illustrations[theme]}.webp" alt="" width="960" height="640" loading="lazy" decoding="async" />
-					{:else}
-						<span class="icon" aria-hidden="true">{icons[theme]}</span>
 					{/if}
 					<span class="caption">
 						<span class="name">{t(`theme.${theme}` as UiKey)}</span>
@@ -54,7 +43,6 @@
 				</a>
 			{:else}
 				<div class="theme soon">
-					<span class="icon" aria-hidden="true">{icons[theme]}</span>
 					<span class="caption">
 						<span class="name">{t(`theme.${theme}` as UiKey)}</span>
 						<span class="count">{t('home.soon')}</span>
@@ -171,15 +159,6 @@
 		color: #704e39;
 	}
 
-	.icon {
-		position: absolute;
-		top: 1.4rem;
-		right: 1.4rem;
-		font-size: 3.5rem;
-		line-height: 1;
-		filter: grayscale(1) sepia(1);
-		opacity: 0.3;
-	}
 
 	.arrow {
 		position: absolute;
