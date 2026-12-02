@@ -9,6 +9,7 @@
 	scrollbar-color: color-mix(in srgb, var(--accent) 65%, var(--muted)) var(--surface-2);
 
 	--bg: light-dark(#faf8f5, #14161c);
+	--header-top-bg: light-dark(#fff, #14161c);
 	--surface: light-dark(#ffffff, #1d2028);
 	--surface-2: light-dark(#f2efe9, #262a35);
 	--text: light-dark(#1f2430, #eceef3);
