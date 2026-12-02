@@ -12,7 +12,7 @@
 	--text: light-dark(#1f2430, #eceef3);
 	--muted: light-dark(#646b7a, #9aa2b4);
 	--border: light-dark(#e4e0d8, #333847);
-	--accent: light-dark(#1f4fd8, #7fa2ff);
+	--accent: light-dark(#9C4518, #FFBD59); /*light-dark(#1f4fd8, #7fa2ff);*/
 	--accent-contrast: light-dark(#ffffff, #0e1220);
 
 	/* Gender: color is never used alone; it always comes with the article. */

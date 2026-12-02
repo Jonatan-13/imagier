@@ -88,8 +88,15 @@
 		color: inherit;
 		text-decoration: none;
 
-		&:is(a):hover {
-			border-color: var(--accent);
+		@media (hover: hover) {
+			&:is(a):hover {
+				/*box-shadow: 0px 0px 0px 1px var(--accent);*/
+				border: 1px solid var(--accent);
+			}
+		}
+
+		@media (prefers-reduced-motion: no-preference) {
+			transition: box-shadow 140ms ease;
 		}
 
 		&.soon {
