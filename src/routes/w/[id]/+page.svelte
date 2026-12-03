@@ -96,7 +96,9 @@
 			<h1>
 				<Word word={entry.word} article={card.article} gender={card.gender} />
 			</h1>
-			<AudioButton src={audioUrl(entry.theme, entry.id)} />
+			<div class="word-audio">
+				<AudioButton src={audioUrl(entry.theme, entry.id)} />
+			</div>
 		</header>
 
 		<p class="chips">
@@ -106,18 +108,16 @@
 			{#if entry.status === 'draft'}<span class="chip draft">{t('status.draft')}</span>{/if}
 		</p>
 
-		<div class="translation-row">
-			<p class="translation">{@render hidable(translation)}</p>
-			<button
-				type="button"
-				class="reveal"
-				aria-pressed={showTranslations}
-				onclick={() => (showTranslations = !showTranslations)}
-			>
-				<EyeIcon off={showTranslations} />
-				<span>{showTranslations ? t('translation.hideAll') : t('translation.showAll')}</span>
-			</button>
-		</div>
+		<button
+			type="button"
+			class="reveal"
+			aria-pressed={showTranslations}
+			onclick={() => (showTranslations = !showTranslations)}
+		>
+			<EyeIcon off={showTranslations} />
+			<span>{showTranslations ? t('translation.hideAll') : t('translation.showAll')}</span>
+		</button>
+		<p class="translation">{@render hidable(translation)}</p>
 
 		<section>
 			<h2>{t('entry.definition')}</h2>
@@ -287,14 +287,22 @@
 		gap: 1rem;
 
 		header {
+			--word-heading-size: clamp(2rem, 6vw, 3rem);
 			display: flex;
-			align-items: center;
+			align-items: baseline;
 			gap: 0.75rem;
 		}
 
 		h1 {
-			font-size: clamp(2rem, 6vw, 3rem);
+			font-size: var(--word-heading-size);
+			overflow-wrap: anywhere;
 		}
+	}
+
+	.word-audio {
+		display: grid;
+		flex: none;
+		translate: 0 calc((2rem - var(--word-heading-size)) * 0.375);
 	}
 
 	h2 {
@@ -323,13 +331,6 @@
 		}
 	}
 
-	.translation-row {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		gap: 0.5rem 1rem;
-	}
-
 	.translation {
 		margin: 0;
 		min-height: 2.25rem;
@@ -343,6 +344,7 @@
 
 	.reveal {
 		display: inline-flex;
+		justify-self: start;
 		align-items: center;
 		gap: 0.4rem;
 		padding: 0.3rem 0.8rem;
@@ -354,6 +356,9 @@
 
 		&:hover {
 			background: var(--surface-2);
+			&[aria-pressed='true'] {
+				background: color-mix(in srgb, var(--accent) 15%, var(--surface));
+			}
 		}
 
 		&[aria-pressed='true'] {
@@ -374,6 +379,7 @@
 	.forms {
 		display: grid;
 		grid-template-columns: max-content 1fr;
+		align-items: baseline;
 		gap: 0.35rem 1rem;
 		margin: 0;
 
