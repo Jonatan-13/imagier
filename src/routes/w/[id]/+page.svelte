@@ -2,10 +2,10 @@
 	import { base } from '$app/paths';
 	import { i18n, t, type UiKey } from '$lib/i18n.svelte';
 	import { present, passeCompose, futurProche, type Row } from '$lib/conjugation';
-	import { imageUrl, audioUrl } from '$lib/assets';
+	import { audioUrl } from '$lib/assets';
 	import { slug } from '$lib/schema/paths';
 	import Word from '$lib/components/Word.svelte';
-	import Photo from '$lib/components/Photo.svelte';
+	import PhotoGallery from '$lib/components/PhotoGallery.svelte';
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import EyeIcon from '$lib/components/EyeIcon.svelte';
 
@@ -14,15 +14,13 @@
 	const entry = $derived(data.entry);
 	const card = $derived(data.card);
 
-	let selected = $state(0);
 	// The translations (of the word, the definition and the examples) start hidden and are
 	// shown or hidden all at once. Not saved: every word you open starts hidden.
 	let showTranslations = $state(false);
 
-	// When moving to another word: first photo and translations hidden.
+	// When moving to another word, hide the translations again.
 	$effect(() => {
 		void entry.id;
-		selected = 0;
 		showTranslations = false;
 	});
 
@@ -59,37 +57,9 @@
 </nav>
 
 <article class="entry">
-	<div class="gallery">
-		{#key `${entry.id}-${selected}`}
-			<Photo
-				src={imageUrl(entry.theme, entry.id, selected + 1)}
-				alt={entry.images[selected].alt[i18n.lang]}
-				label={entry.word}
-				tone={card.gender}
-				ai={data.aiPhotos.includes(selected + 1)}
-			/>
-		{/key}
-		{#if entry.images.length > 1}
-			<div class="thumbs">
-				{#each entry.images as image, i (i)}
-					<button
-						type="button"
-						class:active={i === selected}
-						onclick={() => (selected = i)}
-						aria-label="{t('entry.images')} {i + 1}"
-					>
-						<Photo
-							src={imageUrl(entry.theme, entry.id, i + 1)}
-							alt={image.alt[i18n.lang]}
-							label={entry.word}
-							tone={card.gender}
-							ai={data.aiPhotos.includes(i + 1)}
-						/>
-					</button>
-				{/each}
-			</div>
-		{/if}
-	</div>
+	{#key entry.id}
+		<PhotoGallery {entry} tone={card.gender} aiPhotos={data.aiPhotos} />
+	{/key}
 
 	<div class="info">
 		<header>
@@ -256,29 +226,6 @@
 		@media (min-width: 52rem) {
 			grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
 			align-items: start;
-		}
-	}
-
-	.gallery {
-		display: grid;
-		gap: 0.6rem;
-	}
-
-	.thumbs {
-		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(5rem, 1fr));
-		gap: 0.5rem;
-
-		button {
-			padding: 0;
-			border: 2px solid transparent;
-			border-radius: calc(var(--radius) + 2px);
-			background: none;
-			cursor: pointer;
-
-			&.active {
-				border-color: var(--accent);
-			}
 		}
 	}
 
