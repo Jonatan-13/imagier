@@ -8,15 +8,45 @@
 		alt,
 		label,
 		tone = null,
-		ai = false
-	}: { src: string; alt: string; label: string; tone?: Gender | null; ai?: boolean } = $props();
+		ai = false,
+		loading = 'lazy',
+		onReady
+	}: {
+		src: string;
+		alt: string;
+		label: string;
+		tone?: Gender | null;
+		ai?: boolean;
+		loading?: 'eager' | 'lazy';
+		onReady?: () => void;
+	} = $props();
 
 	let failed = $state(false);
 	let img: HTMLImageElement | undefined = $state();
 
-	// If the image failed before the page hydrated, the "error" event has already fired.
+	function handleError() {
+		failed = true;
+		onReady?.();
+	}
+
+	async function handleLoad() {
+		if (!onReady || !img) return;
+
+		try {
+			await img.decode();
+		} catch {
+			handleError();
+			return;
+		}
+
+		onReady?.();
+	}
+
+	// A cached image may already have fired its load or error event before hydration.
 	onMount(() => {
-		if (img && img.complete && img.naturalWidth === 0) failed = true;
+		if (!img?.complete) return;
+		if (img.naturalWidth === 0) handleError();
+		else void handleLoad();
 	});
 </script>
 
@@ -27,7 +57,7 @@
 			<small>{t('entry.noImage')}</small>
 		</div>
 	{:else}
-		<img bind:this={img} {src} {alt} loading="lazy" onerror={() => (failed = true)} />
+		<img bind:this={img} {src} {alt} {loading} onload={handleLoad} onerror={handleError} />
 		{#if ai}
 			<span class="ai-badge" role="img" title={t('ai.label')} aria-label={t('ai.label')}>{t('ai.badge')}</span>
 		{/if}

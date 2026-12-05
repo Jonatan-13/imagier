@@ -18,6 +18,9 @@
 	}
 
 	let query = $state('');
+	let scrollY = $state(0);
+	const headerBlend = $derived(Math.min(Math.max(scrollY, 0) / 72, 1) * 100);
+	let searchInput: HTMLInputElement;
 	let ready = $state(false);
 	let focused = $state(false);
 	let engine: MiniSearch<SearchDoc> | null = null;
@@ -60,7 +63,9 @@
 	const langs: Lang[] = ['es', 'en'];
 </script>
 
-<header class="site-header">
+<svelte:window bind:scrollY />
+
+<header class="site-header" style:--header-blend={`${headerBlend}%`}>
 	<div class="container inner">
 		<a class="brand" href="{base}/">imagier</a>
 
@@ -78,6 +83,7 @@
 		>
 			<input
 				type="search"
+				bind:this={searchInput}
 				bind:value={query}
 				placeholder={t('search.placeholder')}
 				aria-label={t('search.label')}
@@ -86,6 +92,22 @@
 					if (e.key === 'Escape') query = '';
 				}}
 			/>
+
+			{#if query.length > 0}
+				<button
+					type="button"
+					class="clear-search"
+					aria-label={t('search.clear')}
+					onclick={() => {
+						query = '';
+						searchInput.focus();
+					}}
+				>
+					<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+						<path d="m4 4 8 8m0-8-8 8" />
+					</svg>
+				</button>
+			{/if}
 
 			{#if open}
 				<ul class="results">
@@ -133,28 +155,42 @@
 </header>
 
 <style>
+	@property --search-focus {
+		syntax: '<percentage>';
+		inherits: false;
+		initial-value: 0%;
+	}
+
 	.site-header {
 		position: sticky;
 		top: 0;
 		z-index: 10;
-		background: color-mix(in srgb, var(--bg) 92%, transparent);
+		--header-scrolled-bg: color-mix(in srgb, var(--bg) 92%, transparent);
+		background: color-mix(in srgb, var(--header-scrolled-bg) var(--header-blend), var(--header-top-bg));
 		backdrop-filter: blur(8px);
 		border-bottom: 1px solid var(--border);
+		box-shadow: 0 0px 10px color-mix(in srgb, var(--accent) 10%, transparent);
 	}
 
 	.inner {
 		display: flex;
-		flex-wrap: wrap;
 		align-items: center;
 		gap: 0.6rem 0.75rem;
 		padding-block: 0.6rem;
+
+		@media (max-width: 42rem) {
+			flex-wrap: wrap;
+		}
 	}
 
 	.controls {
 		display: flex;
 		align-items: center;
 		gap: 0.5rem;
-		margin-left: auto;
+
+		@media (max-width: 42rem) {
+			margin-inline-start: auto;
+		}
 	}
 
 	.brand {
@@ -167,24 +203,68 @@
 
 	.search {
 		position: relative;
-		flex: 1 1 16rem;
+		flex: 0 1 60%;
 		min-width: 0;
+		margin-inline: auto;
 
 		/* On narrow screens the search box moves to its own row. */
 		@media (max-width: 42rem) {
 			order: 3;
 			flex-basis: 100%;
+			margin-inline: 0;
 		}
 
 		input {
+			--search-focus: 0%;
 			width: 100%;
 			padding: 0.55rem 0.9rem;
+			padding-inline-end: 2.75rem;
 			border-radius: 999px;
-			border: 1px solid var(--border);
-			background: var(--surface);
+			border: 2px solid color-mix(in srgb, var(--accent) var(--search-focus), var(--border));
+			background: color-mix(
+				in srgb,
+				light-dark(var(--surface), var(--bg)) var(--header-blend),
+				var(--bg)
+			);
 			color: var(--text);
 			font: inherit;
+
+			@media (prefers-reduced-motion: no-preference) {
+				transition: --search-focus 140ms ease;
+			}
+
+			&:focus {
+				--search-focus: 100%;
+				outline: none;
+			}
+
+			&::-webkit-search-cancel-button {
+				display: none;
+			}
+
+			@media (forced-colors: active) {
+				&:focus {
+					border-color: Highlight;
+				}
+			}
 		}
+	}
+
+	.clear-search {
+		position: absolute;
+		inset-block: 0;
+		inset-inline-end: 0.4rem;
+		margin-block: auto;
+		display: grid;
+		place-items: center;
+		width: 2rem;
+		height: 2rem;
+		padding: 0;
+		border: 0;
+		border-radius: 50%;
+		background: transparent;
+		color: var(--accent);
+		cursor: pointer;
 	}
 
 	.results {
@@ -253,7 +333,11 @@
 		button {
 			padding: 0.35rem 0.7rem;
 			border: 0;
-			background: var(--surface);
+			background: color-mix(
+				in srgb,
+				var(--surface) var(--header-blend),
+				light-dark(var(--bg), var(--surface))
+			);
 			cursor: pointer;
 			font-size: 0.85rem;
 

@@ -1,11 +1,9 @@
-export type Theme = 'system' | 'light' | 'dark';
+export type Theme = 'light' | 'dark';
 
 const STORAGE_KEY = 'imagier.theme';
-export const THEME_ORDER: Theme[] = ['system', 'light', 'dark'];
 
 class ThemeState {
-	/** Chosen appearance. "system" follows the device setting. */
-	value = $state<Theme>('system');
+	value = $state<Theme>('light');
 
 	/** Called once in the browser (onMount). The script in app.html already applied the theme before painting. */
 	init() {
@@ -19,23 +17,16 @@ class ThemeState {
 
 	set(theme: Theme) {
 		this.value = theme;
-		if (theme === 'system') {
-			delete document.documentElement.dataset.theme;
-		} else {
-			document.documentElement.dataset.theme = theme;
-		}
+		document.documentElement.dataset.theme = theme;
 		try {
-			if (theme === 'system') localStorage.removeItem(STORAGE_KEY);
-			else localStorage.setItem(STORAGE_KEY, theme);
+			localStorage.setItem(STORAGE_KEY, theme);
 		} catch {
-			/* ignorar */
+			/* storage may be unavailable */
 		}
 	}
 
-	/** Pasa al siguiente: sistema → claro → oscuro → sistema. */
 	next() {
-		const i = THEME_ORDER.indexOf(this.value);
-		this.set(THEME_ORDER[(i + 1) % THEME_ORDER.length]);
+		this.set(this.value === 'light' ? 'dark' : 'light');
 	}
 }
 

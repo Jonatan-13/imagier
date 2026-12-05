@@ -57,7 +57,7 @@
 		cursor: pointer;
 
 		&:hover:not(:disabled) {
-			background: var(--surface-2);
+			background: color-mix(in srgb, var(--accent) 15%, var(--surface));
 		}
 
 		&.playing {

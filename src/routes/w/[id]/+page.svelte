@@ -2,10 +2,10 @@
 	import { base } from '$app/paths';
 	import { i18n, t, type UiKey } from '$lib/i18n.svelte';
 	import { present, passeCompose, futurProche, type Row } from '$lib/conjugation';
-	import { imageUrl, audioUrl } from '$lib/assets';
+	import { audioUrl } from '$lib/assets';
 	import { slug } from '$lib/schema/paths';
 	import Word from '$lib/components/Word.svelte';
-	import Photo from '$lib/components/Photo.svelte';
+	import PhotoGallery from '$lib/components/PhotoGallery.svelte';
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import EyeIcon from '$lib/components/EyeIcon.svelte';
 
@@ -14,15 +14,13 @@
 	const entry = $derived(data.entry);
 	const card = $derived(data.card);
 
-	let selected = $state(0);
 	// The translations (of the word, the definition and the examples) start hidden and are
 	// shown or hidden all at once. Not saved: every word you open starts hidden.
 	let showTranslations = $state(false);
 
-	// When moving to another word: first photo and translations hidden.
+	// When moving to another word, hide the translations again.
 	$effect(() => {
 		void entry.id;
-		selected = 0;
 		showTranslations = false;
 	});
 
@@ -59,44 +57,18 @@
 </nav>
 
 <article class="entry">
-	<div class="gallery">
-		{#key `${entry.id}-${selected}`}
-			<Photo
-				src={imageUrl(entry.theme, entry.id, selected + 1)}
-				alt={entry.images[selected].alt[i18n.lang]}
-				label={entry.word}
-				tone={card.gender}
-				ai={data.aiPhotos.includes(selected + 1)}
-			/>
-		{/key}
-		{#if entry.images.length > 1}
-			<div class="thumbs">
-				{#each entry.images as image, i (i)}
-					<button
-						type="button"
-						class:active={i === selected}
-						onclick={() => (selected = i)}
-						aria-label="{t('entry.images')} {i + 1}"
-					>
-						<Photo
-							src={imageUrl(entry.theme, entry.id, i + 1)}
-							alt={image.alt[i18n.lang]}
-							label={entry.word}
-							tone={card.gender}
-							ai={data.aiPhotos.includes(i + 1)}
-						/>
-					</button>
-				{/each}
-			</div>
-		{/if}
-	</div>
+	{#key entry.id}
+		<PhotoGallery {entry} tone={card.gender} aiPhotos={data.aiPhotos} />
+	{/key}
 
 	<div class="info">
 		<header>
 			<h1>
 				<Word word={entry.word} article={card.article} gender={card.gender} />
 			</h1>
-			<AudioButton src={audioUrl(entry.theme, entry.id)} />
+			<div class="word-audio">
+				<AudioButton src={audioUrl(entry.theme, entry.id)} />
+			</div>
 		</header>
 
 		<p class="chips">
@@ -106,18 +78,16 @@
 			{#if entry.status === 'draft'}<span class="chip draft">{t('status.draft')}</span>{/if}
 		</p>
 
-		<div class="translation-row">
-			<p class="translation">{@render hidable(translation)}</p>
-			<button
-				type="button"
-				class="reveal"
-				aria-pressed={showTranslations}
-				onclick={() => (showTranslations = !showTranslations)}
-			>
-				<EyeIcon off={showTranslations} />
-				<span>{showTranslations ? t('translation.hideAll') : t('translation.showAll')}</span>
-			</button>
-		</div>
+		<button
+			type="button"
+			class="reveal"
+			aria-pressed={showTranslations}
+			onclick={() => (showTranslations = !showTranslations)}
+		>
+			<EyeIcon off={showTranslations} />
+			<span>{showTranslations ? t('translation.hideAll') : t('translation.showAll')}</span>
+		</button>
+		<p class="translation">{@render hidable(translation)}</p>
 
 		<section>
 			<h2>{t('entry.definition')}</h2>
@@ -259,42 +229,27 @@
 		}
 	}
 
-	.gallery {
-		display: grid;
-		gap: 0.6rem;
-	}
-
-	.thumbs {
-		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(5rem, 1fr));
-		gap: 0.5rem;
-
-		button {
-			padding: 0;
-			border: 2px solid transparent;
-			border-radius: calc(var(--radius) + 2px);
-			background: none;
-			cursor: pointer;
-
-			&.active {
-				border-color: var(--accent);
-			}
-		}
-	}
-
 	.info {
 		display: grid;
 		gap: 1rem;
 
 		header {
+			--word-heading-size: clamp(2rem, 6vw, 3rem);
 			display: flex;
-			align-items: center;
+			align-items: baseline;
 			gap: 0.75rem;
 		}
 
 		h1 {
-			font-size: clamp(2rem, 6vw, 3rem);
+			font-size: var(--word-heading-size);
+			overflow-wrap: anywhere;
 		}
+	}
+
+	.word-audio {
+		display: grid;
+		flex: none;
+		translate: 0 calc((2rem - var(--word-heading-size)) * 0.375);
 	}
 
 	h2 {
@@ -323,13 +278,6 @@
 		}
 	}
 
-	.translation-row {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		gap: 0.5rem 1rem;
-	}
-
 	.translation {
 		margin: 0;
 		min-height: 2.25rem;
@@ -343,6 +291,7 @@
 
 	.reveal {
 		display: inline-flex;
+		justify-self: start;
 		align-items: center;
 		gap: 0.4rem;
 		padding: 0.3rem 0.8rem;
@@ -354,6 +303,9 @@
 
 		&:hover {
 			background: var(--surface-2);
+			&[aria-pressed='true'] {
+				background: color-mix(in srgb, var(--accent) 15%, var(--surface));
+			}
 		}
 
 		&[aria-pressed='true'] {
@@ -374,6 +326,7 @@
 	.forms {
 		display: grid;
 		grid-template-columns: max-content 1fr;
+		align-items: baseline;
 		gap: 0.35rem 1rem;
 		margin: 0;
 
