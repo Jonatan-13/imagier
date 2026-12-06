@@ -223,7 +223,7 @@
 			border: 2px solid color-mix(in srgb, var(--accent) var(--search-focus), var(--border));
 			background: color-mix(
 				in srgb,
-				light-dark(var(--surface), var(--bg)) var(--header-blend),
+				var(--header-top-bg) var(--header-blend),
 				var(--bg)
 			);
 			color: var(--text);

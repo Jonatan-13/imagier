@@ -124,7 +124,6 @@
 		color: var(--muted);
 		text-align: left;
 		cursor: pointer;
-		transition: background 0.12s ease;
 
 		&:hover {
 			background: var(--surface-2);
