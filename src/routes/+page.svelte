@@ -6,6 +6,7 @@
 
 	const illustrations: Record<string, string> = {
 		animals: 'animals',
+		adjectives: 'adjectives',
 		objects: 'objects',
 		numbers: 'numbers',
 		colors: 'colors',

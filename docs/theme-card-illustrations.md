@@ -1,9 +1,10 @@
 # Theme card illustration prototype
 
 The home page uses full-bleed watercolor backgrounds for Animals, Places, Objects,
-Weather, Numbers, Colors, Food, Nature and Clothing.
-These nine illustrations were generated in ChatGPT for this project on 2026-12-02,
-using a restricted terracotta, peach, sand and ivory palette.
+Weather, Numbers, Colors, Food, Nature, Clothing and Adjectives.
+The first nine illustrations were generated in ChatGPT for this project on
+2026-12-02; Adjectives was generated on 2026-12-05. All use a restricted terracotta,
+peach, sand and ivory palette.
 
 | Theme | Generated original | Web asset |
 | --- | --- | --- |
@@ -16,8 +17,11 @@ using a restricted terracotta, peach, sand and ivory palette.
 | Colors | Warm terracotta palette and brush.png | `static/img/themes/colors.webp` |
 | Nature | Terracotta Botanical Cluster with Wildflower.png | `static/img/themes/nature.webp` |
 | Clothing | Terracotta sweater, scarf, and beret.png | `static/img/themes/clothing.webp` |
+| Adjectives | Measured Terracotta Vases in Soft Peach.png | `static/img/themes/adjectives.webp` |
 
 Nature uses the first botanical illustration, with leaves, a fern and a wildflower.
+Adjectives uses the final soft-peach background version, with width guides spanning
+the vases' widest diameters.
 
 The originals are kept in the ignored `assets-src/themes/` directory. The optimized
 WebP assets are 960 × 640, encoded with Sharp at quality 85. These are decorative
