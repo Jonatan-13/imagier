@@ -2,7 +2,7 @@ import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join, basename } from 'node:path';
 import { vocabFileSchema, THEMES } from '../src/lib/schema/vocab';
 import { expectedAssets } from '../src/lib/schema/paths';
-import { imageCreditsFileSchema, toolsFileSchema, type Credit } from '../src/lib/schema/credits';
+import { creditsFileSchema, toolsFileSchema, type Credit } from '../src/lib/schema/credits';
 import { IMAGES_DIR, TOOLS_PATH, photosOnDisk } from './credits-io';
 
 const checkAssets = process.argv.includes('--assets');
@@ -115,7 +115,7 @@ if (existsSync(TOOLS_PATH)) {
 const credits = new Map<string, Map<string, Credit>>(); // theme → key (chat-1) → credit
 if (existsSync(IMAGES_DIR)) {
 	for (const file of readdirSync(IMAGES_DIR).filter((f) => f.endsWith('.json'))) {
-		const parsed = imageCreditsFileSchema.safeParse(JSON.parse(readFileSync(join(IMAGES_DIR, file), 'utf8')));
+		const parsed = creditsFileSchema.safeParse(JSON.parse(readFileSync(join(IMAGES_DIR, file), 'utf8')));
 		if (!parsed.success) {
 			creditFail(`${IMAGES_DIR}/${file}\n${issuesOf(parsed.error)}`);
 			continue;
@@ -125,17 +125,18 @@ if (existsSync(IMAGES_DIR)) {
 			creditFail(`${file}: theme "${theme}" does not match the file name`);
 		}
 		for (const [key, credit] of Object.entries(images)) {
+			if (credit.origin === 'ai' && credit.toolTermsRef && !toolIds.has(credit.toolTermsRef)) {
+				creditFail(`${file}: "${key}" uses tool "${credit.toolTermsRef}", which is not in tools.json`);
+			}
+			if (theme === 'themes') continue;
 			const entryOf = entryTheme.get(key.replace(/-\d+$/, ''));
 			if (!entryOf) {
 				creditFail(`${file}: "${key}" does not match any vocabulary entry`);
 			} else if (entryOf !== theme) {
 				creditFail(`${file}: "${key}" belongs to theme "${entryOf}"; move its credit to ${entryOf}.json`);
 			}
-			if (credit.origin === 'ai' && credit.toolTermsRef && !toolIds.has(credit.toolTermsRef)) {
-				creditFail(`${file}: "${key}" uses tool "${credit.toolTermsRef}", which is not in tools.json`);
-			}
 		}
-		credits.set(theme, new Map(Object.entries(images)));
+		if (theme !== 'themes') credits.set(theme, new Map(Object.entries(images)));
 	}
 }
 

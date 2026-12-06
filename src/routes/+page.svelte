@@ -4,21 +4,19 @@
 
 	let { data } = $props();
 
-	const icons: Record<string, string> = {
-		animals: '🐾',
-		places: '🏠',
-		objects: '🧳',
-		people: '🧑',
-		actions: '🏃',
-		adjectives: '✨',
-		weather: '⛅',
-		numbers: '🔢',
-		courtesy: '💬',
-		colors: '🎨',
-		food: '🍊',
-		nature: '🌿',
-		clothing: '👕'
+	const illustrations: Record<string, string> = {
+		animals: 'animals',
+		adjectives: 'adjectives',
+		objects: 'objects',
+		numbers: 'numbers',
+		colors: 'colors',
+		nature: 'nature',
+		clothing: 'clothing',
+		weather: 'weather',
+		places: 'places',
+		food: 'food'
 	};
+
 </script>
 
 <svelte:head>
@@ -34,16 +32,22 @@
 	{#each data.themes as { theme, count } (theme)}
 		<li>
 			{#if count > 0}
-				<a class="theme" href="{base}/t/{theme}">
-					<span class="icon" aria-hidden="true">{icons[theme]}</span>
-					<span class="name">{t(`theme.${theme}` as UiKey)}</span>
-					<span class="count">{t('home.words', { n: count })}</span>
+				<a class="theme" class:illustrated={!!illustrations[theme]} href="{base}/t/{theme}">
+					{#if illustrations[theme]}
+						<img class="artwork" src="{base}/img/themes/{illustrations[theme]}.webp" alt="" width="960" height="640" loading="lazy" decoding="async" />
+					{/if}
+					<span class="caption">
+						<span class="name">{t(`theme.${theme}` as UiKey)}</span>
+						<span class="count">{t('home.words', { n: count })}</span>
+					</span>
+					<span class="arrow" aria-hidden="true">↗</span>
 				</a>
 			{:else}
 				<div class="theme soon">
-					<span class="icon" aria-hidden="true">{icons[theme]}</span>
-					<span class="name">{t(`theme.${theme}` as UiKey)}</span>
-					<span class="count">{t('home.soon')}</span>
+					<span class="caption">
+						<span class="name">{t(`theme.${theme}` as UiKey)}</span>
+						<span class="count">{t('home.soon')}</span>
+					</span>
 				</div>
 			{/if}
 		</li>
@@ -68,54 +72,139 @@
 
 	.themes {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
-		gap: 1rem;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 1.25rem;
 		margin: 0;
 		padding: 0;
 		list-style: none;
 	}
 
 	.theme {
-		display: grid;
-		gap: 0.2rem;
-		justify-items: start;
-		padding: 1.1rem;
-		height: 100%;
+		position: relative;
+		isolation: isolate;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		min-width: 0;
+		aspect-ratio: 3 / 2;
+		padding: 1.4rem;
+		overflow: hidden;
 		border-radius: calc(var(--radius) + 4px);
-		background: var(--surface);
+		background: radial-gradient(ellipse at top right, light-dark(#f4e4d3, #302b2a), transparent 75%), var(--surface);
 		border: 1px solid var(--border);
-		box-shadow: var(--shadow);
+		box-shadow: 0 2px 8px light-dark(rgb(82 43 23 / 0.04), rgb(0 0 0 / 0.15));
 		color: inherit;
 		text-decoration: none;
 
+		&.illustrated {
+			background: #fff2dc;
+			color: #482a1b;
+
+			&::after {
+				content: '';
+				position: absolute;
+				inset: 0;
+				z-index: -1;
+				background: linear-gradient(25deg, #fff4e4 0%, rgb(255 244 228 / 0.96) 15%, rgb(255 244 228 / 0.2) 44%, transparent 65%);
+			}
+		}
+
 		@media (hover: hover) {
 			&:is(a):hover {
-				/*box-shadow: 0px 0px 0px 1px var(--accent);*/
-				border: 1px solid var(--accent);
+				border-color: var(--accent);
+				box-shadow: 0 6px 20px light-dark(rgb(82 43 23 / 0.1), rgb(0 0 0 / 0.3));
+				transform: translateY(-3px);
 			}
 		}
 
 		@media (prefers-reduced-motion: no-preference) {
-			transition: box-shadow 140ms ease;
+			transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 		}
 
 		&.soon {
 			opacity: 0.55;
 			box-shadow: none;
 		}
+	}
 
-		.icon {
-			font-size: 1.8rem;
+	.artwork {
+		position: absolute;
+		inset: 0;
+		z-index: -2;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+	.caption {
+		display: grid;
+		gap: 0.15rem;
+		margin-top: auto;
+		padding-right: 2rem;
+	}
+
+	.name {
+		font-family: var(--font-word);
+		font-size: clamp(1.1rem, 2vw, 1.35rem);
+		font-weight: 650;
+		line-height: 1.2;
+		text-wrap: balance;
+	}
+
+	.count {
+		color: var(--muted);
+		font-size: 0.85rem;
+	}
+
+	.illustrated .count {
+		color: #704e39;
+	}
+
+
+	.arrow {
+		position: absolute;
+		right: 1.2rem;
+		bottom: 1.4rem;
+		color: var(--accent);
+		font-size: 1.2rem;
+	}
+
+	:global([data-theme='dark']) .illustrated {
+		background: var(--surface);
+		color: var(--text);
+
+		&::after {
+			background: linear-gradient(25deg, #1d2028 0%, rgb(29 32 40 / 0.97) 20%, rgb(29 32 40 / 0.45) 55%, rgb(29 32 40 / 0.12) 100%);
 		}
 
-		.name {
-			font-size: 1.15rem;
-			font-weight: 600;
+		.artwork {
+			filter: brightness(0.65) saturate(0.75);
 		}
 
 		.count {
-			color: var(--muted);
-			font-size: 0.9rem;
+			color: #d1beb0;
 		}
 	}
+
+	@media (max-width: 800px) {
+		.themes {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 1rem;
+		}
+	}
+
+	@media (max-width: 480px) {
+		.themes {
+			grid-template-columns: minmax(0, 1fr);
+		}
+
+		.theme {
+			padding: 1.25rem;
+		}
+
+		.name {
+			font-size: 1.25rem;
+		}
+	}
+
 </style>

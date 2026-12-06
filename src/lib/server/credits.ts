@@ -1,4 +1,4 @@
-import { imageCreditsFileSchema, toolsFileSchema, type Credit, type Tool } from '$lib/schema/credits';
+import { creditsFileSchema, toolsFileSchema, type Credit, type Tool } from '$lib/schema/credits';
 
 /**
  * Loads and validates the credits registry (content/credits/). Runs only on the server (at build time):
@@ -7,18 +7,20 @@ import { imageCreditsFileSchema, toolsFileSchema, type Credit, type Tool } from 
 const imageFiles = import.meta.glob('/content/credits/images/*.json', { eager: true, import: 'default' });
 const toolsFile = import.meta.glob('/content/credits/tools.json', { eager: true, import: 'default' });
 
-function load(): { credits: Map<string, Credit>; tools: Tool[] } {
+function load() {
 	const credits = new Map<string, Credit>(); // key: "<theme>/<id>-<n>"
+	const themeIllustrations = new Map<string, Credit>(); // key: theme ID
 	const problems: string[] = [];
 
 	for (const [path, raw] of Object.entries(imageFiles)) {
-		const parsed = imageCreditsFileSchema.safeParse(raw);
+		const parsed = creditsFileSchema.safeParse(raw);
 		if (!parsed.success) {
 			for (const issue of parsed.error.issues) problems.push(`${path}: ${issue.path.join('.')}: ${issue.message}`);
 			continue;
 		}
 		for (const [key, credit] of Object.entries(parsed.data.images)) {
-			credits.set(`${parsed.data.theme}/${key}`, credit);
+			if (parsed.data.theme === 'themes') themeIllustrations.set(key, credit);
+			else credits.set(`${parsed.data.theme}/${key}`, credit);
 		}
 	}
 
@@ -33,10 +35,14 @@ function load(): { credits: Map<string, Credit>; tools: Tool[] } {
 	}
 
 	if (problems.length) throw new Error(`Invalid credits:\n  ${problems.join('\n  ')}`);
-	return { credits, tools };
+	return { credits, themeIllustrations, tools };
 }
 
-const { credits, tools } = load();
+const { credits, themeIllustrations, tools } = load();
+
+export function getThemeIllustrationCredit(theme: string): Credit | undefined {
+	return themeIllustrations.get(theme);
+}
 
 /** Credit of photo `n` (starting at 1) of an entry, if there is one. */
 export function getCredit(theme: string, id: string, n: number): Credit | undefined {

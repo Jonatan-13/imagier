@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
-	import { t, type UiKey } from '$lib/i18n.svelte';
+	import { t } from '$lib/i18n.svelte';
 	import { imageUrl } from '$lib/assets';
 	import Photo from '$lib/components/Photo.svelte';
 
@@ -23,28 +23,73 @@
 	{#if data.photosByTheme.length === 0}
 		<p class="empty">{t('credits.photos.empty')}</p>
 	{:else}
-		<p class="note">{t('credits.photos.note')}</p>
+		{#if data.photosByTheme.some((group) => group.photos.length)}
+			<p class="note">{t('credits.photos.note')}</p>
+		{/if}
 		{#each data.photosByTheme as group, i (group.theme)}
+			{@const artwork = group.artwork}
 			<details open={i === 0}>
-				<summary><h3>{t(`theme.${group.theme}` as UiKey)}</h3></summary>
+				<summary><h3>{t(`theme.${group.theme}`)}</h3></summary>
 				<div class="category-content">
-					<ul class="grid">
-						{#each group.items as item (item.key)}
-							<li>
-								<Photo src={imageUrl(item.theme, item.id, item.n)} alt={item.word} label={item.word} />
+					<section>
+						<h4>{t('credits.themeArtwork')}</h4>
+						{#if artwork}
+							<div class="illustration">
+								<img src="{base}/img/themes/{group.theme}.webp" alt="" width="960" height="640" loading="lazy" decoding="async" />
 								<div class="credit">
-									<p class="word">
-										<a href="{base}/w/{item.id}">{item.word}</a>
-									</p>
-									<p class="meta">
-										{t('credits.by')}
-										{#if item.authorUrl}<a href={item.authorUrl} rel="noopener">{item.author}</a>{:else}{item.author}{/if}
-										· <a href={item.url} rel="noopener">{item.source}</a>
-									</p>
+									{#if artwork.origin === 'ai'}
+										<p class="meta">
+											{[t('ai.label'), artwork.tool, artwork.model, artwork.date, artwork.status === 'draft' ? t('credits.draft') : null].filter(Boolean).join(' · ')}
+										</p>
+										{#if artwork.prompt}
+											<p><strong>{t(artwork.isSummary ? 'credits.promptSummary' : 'credits.prompt')}</strong> {artwork.prompt}</p>
+										{/if}
+									{:else}
+										<p class="meta">
+											{#if artwork.author}
+												{t('credits.illustrationBy')}
+												{#if artwork.authorUrl}<a href={artwork.authorUrl} rel="noopener">{artwork.author}</a>{:else}{artwork.author}{/if}
+											{/if}
+											{#if artwork.source}
+												{#if artwork.author} · {/if}
+												{#if artwork.url}<a href={artwork.url} rel="noopener">{artwork.source}</a>{:else}{artwork.source}{/if}
+											{/if}
+											{#if artwork.status === 'draft'}
+												{#if artwork.author || artwork.source} · {/if}
+												{t('credits.draft')}
+											{/if}
+										</p>
+									{/if}
 								</div>
-							</li>
-						{/each}
-					</ul>
+							</div>
+						{:else}
+							<p class="empty">{t('credits.themeArtwork.empty')}</p>
+						{/if}
+					</section>
+					<section>
+						<h4>{t('credits.vocabularyPhotos')}</h4>
+						{#if group.photos.length}
+							<ul class="grid">
+								{#each group.photos as item (item.key)}
+									<li>
+										<Photo src={imageUrl(item.theme, item.id, item.n)} alt={item.word} label={item.word} />
+										<div class="credit">
+											<p class="word">
+												<a href="{base}/w/{item.id}">{item.word}</a>
+											</p>
+											<p class="meta">
+												{t('credits.by')}
+												{#if item.authorUrl}<a href={item.authorUrl} rel="noopener">{item.author}</a>{:else}{item.author}{/if}
+												· <a href={item.url} rel="noopener">{item.source}</a>
+											</p>
+										</div>
+									</li>
+								{/each}
+							</ul>
+						{:else}
+							<p class="empty">{t('credits.photos.empty')}</p>
+						{/if}
+					</section>
 				</div>
 			</details>
 		{/each}
@@ -151,8 +196,14 @@
 		}
 	}
 
-	details[open] > summary::before {
-		transform: rotate(45deg);
+	details[open] {
+		padding-block-end: 1rem;
+		summary {
+			color: var(--accent);
+		}
+		summary::before {
+			transform: rotate(45deg);
+		}
 	}
 
 	summary h3 {
@@ -163,6 +214,19 @@
 
 	details .grid {
 		padding: 0.35rem 0.35rem 1rem;
+	}
+
+	.category-content > section {
+		margin-top: 0.65rem;
+
+		h4 {
+			margin: 0 0.35rem 0.3rem;
+			font-size: 0.9rem;
+		}
+
+		.empty {
+			margin: 0 0.35rem 0.8rem;
+		}
 	}
 
 	@media (prefers-reduced-motion: no-preference) {
@@ -214,6 +278,25 @@
 		display: grid;
 		gap: 0.15rem;
 		overflow-wrap: anywhere;
+	}
+
+	.illustration {
+		display: grid;
+		grid-template-columns: clamp(5rem, 20vw, 10rem) minmax(0, 1fr);
+		align-items: start;
+		gap: 0.75rem;
+		padding: 0.35rem 0.35rem 1rem;
+
+		img {
+			width: 100%;
+			height: auto;
+			border-radius: var(--radius);
+			border: 1px solid var(--border);
+		}
+
+		p {
+			margin: 0;
+		}
 	}
 
 	.word {

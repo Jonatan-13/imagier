@@ -82,12 +82,21 @@ const aiSchema = z
 		toolTermsRef: idSchema.optional(),
 		model: text.optional(),
 		date: date.optional(),
-		/** Text used to generate it. The repository is public, so the prompt will be too. */
-		prompt: text.optional()
+		/** Verbatim prompt used to generate the image. */
+		prompt: text.optional(),
+		/** Paraphrase of the generation request and any edits used for the final image. */
+		promptSummary: text.optional()
 	})
-	.superRefine((e, ctx) =>
-		requireWhenReviewed(e, ['toolTermsRef', 'model', 'date', 'prompt', 'hasPeople', 'hasBrands'], ctx)
-	);
+	.superRefine((e, ctx) => {
+		requireWhenReviewed(e, ['toolTermsRef', 'model', 'date', 'hasPeople', 'hasBrands'], ctx);
+		if (e.status === 'reviewed' && e.prompt === undefined && e.promptSummary === undefined) {
+			ctx.addIssue({
+				code: 'custom',
+				message: 'A reviewed AI image needs a prompt or prompt summary',
+				path: ['prompt']
+			});
+		}
+	});
 
 export const creditSchema = z.discriminatedUnion('origin', [stockSchema, aiSchema]);
 
@@ -97,6 +106,15 @@ export const imageCreditsFileSchema = z.strictObject({
 	theme: z.enum(THEMES),
 	images: z.record(z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*-\d+$/, 'the key must be <id>-<n>'), creditSchema)
 });
+
+/** Theme card credits use the WebP basename as the key (for example `animals`). */
+const themeCardCreditsFileSchema = z.strictObject({
+	$schema: z.string().optional(),
+	theme: z.literal('themes'),
+	images: z.partialRecord(z.enum(THEMES), creditSchema)
+});
+
+export const creditsFileSchema = z.discriminatedUnion('theme', [imageCreditsFileSchema, themeCardCreditsFileSchema]);
 
 /* ---------- Tools (tools.json) ---------- */
 

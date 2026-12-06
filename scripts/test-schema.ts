@@ -63,7 +63,8 @@ const creditCases: [string, unknown, boolean][] = [
 	['stock with extra field (license)', { ...stockOk, license: 'CC0' }, false],
 	['ai credit in draft', { status: 'draft', origin: 'ai' }, true],
 	['complete reviewed ai credit', aiOk, true],
-	['reviewed ai without prompt', { ...aiOk, prompt: undefined }, false],
+	['reviewed ai with a prompt summary', { ...aiOk, prompt: undefined, promptSummary: 'A coffee cup on a wooden table' }, true],
+	['reviewed ai without a prompt or summary', { ...aiOk, prompt: undefined }, false],
 	['ai with invalid date', { ...aiOk, date: '8/11/2026' }, false],
 	['origin desconocido', { status: 'draft', origin: 'scan' }, false]
 ];
