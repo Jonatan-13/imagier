@@ -2,9 +2,9 @@
 
 The home page uses full-bleed watercolor backgrounds for Animals, Places, Objects,
 Weather, Numbers, Colors, Food, Nature, Clothing and Adjectives.
-The first nine illustrations were generated in ChatGPT for this project on
-2026-12-02; Adjectives was generated on 2026-12-05. All use a restricted terracotta,
-peach, sand and ivory palette.
+The illustrations were generated in ChatGPT using GPT 6.1 Sol Medium. Nine were
+generated on 2026-12-02 and Adjectives was generated on 2026-12-05. All use a
+restricted terracotta, peach, sand and ivory palette.
 
 | Theme | Generated original | Web asset |
 | --- | --- | --- |
@@ -23,9 +23,13 @@ Nature uses the first botanical illustration, with leaves, a fern and a wildflow
 Adjectives uses the final soft-peach background version, with width guides spanning
 the vases' widest diameters.
 
-The originals are kept in the ignored `assets-src/themes/` directory. The optimized
-WebP assets are 960 × 640, encoded with Sharp at quality 85. These are decorative
-category illustrations, separate from the vocabulary-entry photos and their registry.
+Place originals in the ignored `assets-src/themes/` directory using the theme ID
+as the filename, for example `assets-src/themes/animals.png`. Run `npm run images`
+to generate the WebPs in `static/img/themes/` at 960 × 640 and quality 85. Use
+`npm run images -- --theme=animals` to process only that theme's card and vocabulary
+photos, `--force` to regenerate existing outputs, and `--missing` to list published
+cards whose local originals are missing. Draft credits for the illustrations live
+in [themes.json](../content/credits/images/themes.json).
 
 Cards keep the original 3:2 composition and put the translated name and live word
 count at the lower left. A light gradient supports legibility without covering the

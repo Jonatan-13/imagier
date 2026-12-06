@@ -4,7 +4,8 @@ Every photo published on the site needs a credit entry recording where it came f
 
 ```
 content/credits/
-├── images/<theme>.json   one file per theme, one entry per photo
+├── images/<theme>.json   one file per vocabulary theme, one entry per photo
+├── images/themes.json   theme card illustrations, keyed by theme ID
 └── tools.json            AI / speech tools used and the version of their terms that was reviewed
 ```
 
@@ -72,7 +73,12 @@ While `status` is `draft`, only `status` and `origin` are needed. Every field be
 | `toolTermsRef` | yes | `id` of the tool in `tools.json`. |
 | `model` | yes | Model name/version used. |
 | `date` | yes | Generation date, `YYYY-MM-DD`. |
-| `prompt` | yes | Text used to generate the image. The repository is public, so the prompt is public too. |
+| `prompt` | if no `promptSummary` | Verbatim prompt used to generate the image. |
+| `promptSummary` | if no `prompt` | A paraphrase of the generation request, including the edits that produced the selected image. |
+
+Use `promptSummary` when the image came from a conversation or the exact prompt is
+unavailable. Base the summary on the generation requests and the selected result.
+Both fields are public in the repository, so omit private details from summaries.
 
 ### Photo sources and licenses
 
@@ -84,9 +90,16 @@ While `status` is `draft`, only `status` and `origin` are needed. Every field be
 
 These are the services' own licenses, not Creative Commons. Common restrictions: do not resell or redistribute the photos on their own or build a competing photo library; be careful with recognizable people and brands (that is what `hasPeople` / `hasBrands` are for). Creative Commons sources are not supported for now. This is not legal advice; re-read the license on the photo's page when in doubt.
 
+## Theme card illustrations
+
+`content/credits/images/themes.json` stores illustration credits under their theme
+IDs, such as `animals` for `static/img/themes/animals.webp`. Validation checks the
+entry structure and tool references. The publishing requirement for reviewed credits
+applies to vocabulary photos.
+
 ## Tools: `content/credits/tools.json`
 
-Describes each AI or speech tool used to generate content (currently the TTS used for audio), and which version of its terms you read.
+Describes the AI image and speech tools used to generate content and records their reviewed terms.
 
 | Field | Meaning |
 |---|---|

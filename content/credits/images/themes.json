@@ -1,0 +1,105 @@
+{
+	"theme": "themes",
+	"images": {
+		"adjectives": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.1 Sol Medium",
+			"date": "2026-12-05",
+			"promptSummary": "Represent the Adjectives theme with two ceramic vases of different sizes and measurement guides for their height and width. The bottom guides span each vase’s widest diameter over a light peach wash. Fill the card with watercolor, placing the subject toward the upper right and fading the wash into the card background at the lower left so the category name and word count stay readable. Color the subjects with the page’s light-mode palette of warm ivory and touches of burnt orange, even where it departs from their natural colors.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"animals": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.1 Sol Medium",
+			"date": "2026-12-02",
+			"promptSummary": "Represent the Animals theme with a resting ginger cat in terracotta. Fill the card with watercolor, placing the subject toward the upper right and fading the wash into the card background at the lower left so the category name and word count stay readable. Color the subjects with the page’s light-mode palette of warm ivory and touches of burnt orange, even where it departs from their natural colors.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"clothing": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.1 Sol Medium",
+			"date": "2026-12-02",
+			"promptSummary": "Represent the Clothing theme with a sweater, scarf, and beret in terracotta. Fill the card with watercolor, placing the subject toward the upper right and fading the wash into the card background at the lower left so the category name and word count stay readable. Color the subjects with the page’s light-mode palette of warm ivory and touches of burnt orange, even where it departs from their natural colors.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"colors": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.1 Sol Medium",
+			"date": "2026-12-02",
+			"promptSummary": "Represent the Colors theme with a painter’s palette, a brush, and soft swatches in warm terracotta. Fill the card with watercolor, placing the subject toward the upper right and fading the wash into the card background at the lower left so the category name and word count stay readable. Color the subjects with the page’s light-mode palette of warm ivory and touches of burnt orange, even where it departs from their natural colors.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"food": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.1 Sol Medium",
+			"date": "2026-12-02",
+			"promptSummary": "Represent the Food theme with a French food still life in terracotta. Fill the card with watercolor, placing the subject toward the upper right and fading the wash into the card background at the lower left so the category name and word count stay readable. Color the subjects with the page’s light-mode palette of warm ivory and touches of burnt orange, even where it departs from their natural colors.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"nature": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.1 Sol Medium",
+			"date": "2026-12-02",
+			"promptSummary": "Represent the Nature theme with a botanical design, a terracotta cluster of leaves, a fern, and a wildflower. Fill the card with watercolor, placing the subject toward the upper right and fading the wash into the card background at the lower left so the category name and word count stay readable. Color the subjects with the page’s light-mode palette of warm ivory and touches of burnt orange, even where it departs from their natural colors.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"numbers": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.1 Sol Medium",
+			"date": "2026-12-02",
+			"promptSummary": "Represent the Numbers theme with the numerals 1, 2, and 3 in warm terracotta. Fill the card with watercolor, placing the subject toward the upper right and fading the wash into the card background at the lower left so the category name and word count stay readable. Color the subjects with the page’s light-mode palette of warm ivory and touches of burnt orange, even where it departs from their natural colors.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"objects": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.1 Sol Medium",
+			"date": "2026-12-02",
+			"promptSummary": "Represent the Objects theme with a book, mug, and house key in terracotta. Fill the card with watercolor, placing the subject toward the upper right and fading the wash into the card background at the lower left so the category name and word count stay readable. Color the subjects with the page’s light-mode palette of warm ivory and touches of burnt orange, even where it departs from their natural colors.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"places": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.1 Sol Medium",
+			"date": "2026-12-02",
+			"promptSummary": "Represent the Places theme with a French village square with terracotta rooftops. Fill the card with watercolor, placing the subject toward the upper right and fading the wash into the card background at the lower left so the category name and word count stay readable. Color the subjects with the page’s light-mode palette of warm ivory and touches of burnt orange, even where it departs from their natural colors.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"weather": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.1 Sol Medium",
+			"date": "2026-12-02",
+			"promptSummary": "Represent the Weather theme with a raincloud and raindrops in terracotta and peach. Exclude blue and green. Fill the card with watercolor, placing the subject toward the upper right and fading the wash into the card background at the lower left so the category name and word count stay readable. Color the subjects with the page’s light-mode palette of warm ivory and touches of burnt orange, even where it departs from their natural colors.",
+			"hasPeople": false,
+			"hasBrands": false
+		}
+	}
+}

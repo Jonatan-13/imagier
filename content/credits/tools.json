@@ -17,6 +17,22 @@
 			"allowedUse": "The Cloud TTS documentation allows using the audio files it creates to power applications or supplement media, as long as the GCP Terms and applicable law are followed. The free trial terms do not restrict commercial use.",
 			"ownership": "The customer keeps its rights over its own data and applications (GCP Terms, section 5.1). The service-specific terms state that Google claims no rights over new intellectual property in the generated output (worded for generative AI services; there is no dedicated Cloud TTS section).",
 			"restrictions": "Do not resell or redistribute the service (section 3.3). Do not use the output of AI/ML services to build a competing product or model (section 17): Text-to-Speech is listed at cloud.google.com/terms/services under AI/ML Services > Pre-Trained APIs (page checked on 2026-11-08). When the trial ends, access to the service is lost, not the audio already generated. Not legal advice."
+		},
+		{
+			"id": "openai-chatgpt-images-2026-12",
+			"name": "OpenAI ChatGPT Images",
+			"kind": "image",
+			"model": "GPT 6.1 Sol Medium",
+			"plan": "ChatGPT Plus",
+			"termsReviewedAt": "2026-12-05",
+			"termsUrls": [
+				"https://openai.com/policies/terms-of-use/",
+				"https://openai.com/policies/usage-policies/",
+				"https://help.openai.com/en/articles/6783457-what-is-chatgpt"
+			],
+			"allowedUse": "OpenAI's Help Center says ChatGPT output can be published and used commercially under the individual Terms of Use and applicable policies.",
+			"ownership": "As between the account holder and OpenAI, and to the extent permitted by law, the account holder owns their output. OpenAI assigns any rights it has in that output. Other users may receive similar output.",
+			"restrictions": "Review the illustrations for suitability and respect applicable law and third-party rights. The individual Terms of Use prohibit presenting AI output as human-generated."
 		}
 	]
 }

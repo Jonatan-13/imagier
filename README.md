@@ -19,7 +19,7 @@ All commands and their options are documented in [docs/commands.md](docs/command
 | `npm run validate` | Validates vocabulary, UI texts and the credits registry (`-- --strict` for publishing rules). |
 | `npm run test:schema` | Schema test cases. |
 | `npm run audio` | Generates the audio with Google Cloud TTS (idempotent, asks for the API key). |
-| `npm run images` | Optimizes original photos into WebP and creates draft credit entries. |
+| `npm run images` | Optimizes vocabulary photos and theme card illustrations into WebP and creates draft credits for vocabulary photos. |
 | `npm run changes` | Lists words added, modified or removed since a git ref. |
 | `npm run verify:wiktionary` | Compares the entries with Wiktionnaire and lists the differences (by hand; see [docs/wiktionary.md](docs/wiktionary.md)). |
 

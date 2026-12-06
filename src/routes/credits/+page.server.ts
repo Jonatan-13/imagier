@@ -1,6 +1,6 @@
 import { THEMES, getEntry } from '$lib/server/vocab';
 import { SOURCE_INFO } from '$lib/schema/credits';
-import { allCredits, currentTools, getTool } from '$lib/server/credits';
+import { allCredits, currentTools, getThemeIllustrationCredit, getTool } from '$lib/server/credits';
 
 interface PhotoItem {
 	key: string;
@@ -68,14 +68,38 @@ export function load() {
 	photos.sort(order);
 	ai.sort(order);
 
-	// Photos grouped by theme, in the order of THEMES.
-	const photosByTheme = THEMES.map((theme) => ({ theme, items: photos.filter((p) => p.theme === theme) })).filter(
-		(group) => group.items.length
-	);
+	const photosByTheme = THEMES.map((theme) => ({
+		theme,
+		artwork: getArtwork(theme),
+		photos: photos.filter((photo) => photo.theme === theme)
+	})).filter((group) => group.artwork || group.photos.length);
 
 	return {
 		photosByTheme,
 		ai,
 		audio: currentTools('audio').map((tool) => ({ name: tool.name, model: tool.model ?? null }))
 	};
+}
+
+function getArtwork(theme: string) {
+	const credit = getThemeIllustrationCredit(theme);
+	if (!credit) return null;
+
+	const details = credit.origin === 'ai'
+		? {
+			origin: credit.origin,
+			tool: credit.toolTermsRef ? getTool(credit.toolTermsRef)?.name : undefined,
+			model: credit.model,
+			date: credit.date,
+			prompt: credit.promptSummary ?? credit.prompt,
+			isSummary: Boolean(credit.promptSummary)
+		}
+		: {
+			origin: credit.origin,
+			author: credit.author,
+			authorUrl: credit.authorUrl,
+			source: credit.source ? SOURCE_INFO[credit.source].name : undefined,
+			url: credit.url
+		};
+	return { status: credit.status, ...details };
 }

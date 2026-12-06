@@ -1,13 +1,15 @@
 /**
- * Converts original photos to optimized WebP, organized by theme.
+ * Converts vocabulary photos and theme card illustrations to optimized WebP.
  *
  *   assets-src/<theme>/<id>-<n>.jpg   (originals, not in git)
  *   static/img/<theme>/<id>-<n>.webp  (optimized, committed to git)
+ *   assets-src/themes/<theme>.png    (theme card originals)
+ *   static/img/themes/<theme>.webp   (optimized theme cards)
  *
  *   npm run images                  processes only what is new or modified
  *   npm run images -- --theme=animals
  *   npm run images -- --force       redoes everything
- *   npm run images -- --missing     also lists entries that have no original photo yet
+ *   npm run images -- --missing     also lists the names of missing originals
  *
  * Idempotent: a photo is skipped if its WebP already exists and is newer than the original.
  * Original file names follow the usual convention: `<id>-<n>` with n starting at 1
@@ -24,13 +26,17 @@ import { photosOnDisk, readCreditsFile, writeCreditsFile } from './credits-io';
 const SRC_DIR = 'assets-src';
 const OUT_DIR = 'static/img';
 const VOCAB_DIR = 'content/vocab';
+const THEME_CARDS = 'themes';
 const QUALITY = 80;
 const EXTENSIONS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.avif', '.tif', '.tiff']);
 /**
  * Sizes generated per photo. Only one for now, with the usual name (`chat-1.webp`).
  * To add a thumbnail later: { suffix: '-thumb', width: 400 } (`chat-1-thumb.webp`).
  */
-const SIZES = [{ suffix: '', width: 1200 }];
+const SIZES: { suffix: string; width: number; height?: number }[] = [{ suffix: '', width: 1200 }];
+const CARD_SIZES = [{ suffix: '', width: 960, height: 640 }];
+const CARD_QUALITY = 85;
+const isTheme = (name: string) => (THEMES as readonly string[]).includes(name);
 
 /* ---------- Program ---------- */
 
@@ -50,10 +56,11 @@ for (const file of readdirSync(VOCAB_DIR).filter((f) => f.endsWith('.json'))) {
 	for (const e of parsed.data.entries) entries.set(e.id, { theme: e.theme, images: e.images.length });
 }
 
-// 2. Create the per-theme folders for the originals (so you know where to put the photos).
+// 2. Create the folders for the originals.
 for (const theme of THEMES) mkdirSync(join(SRC_DIR, theme), { recursive: true });
+mkdirSync(join(SRC_DIR, THEME_CARDS), { recursive: true });
 
-if (themeFilter && !(THEMES as readonly string[]).includes(themeFilter)) {
+if (themeFilter && !isTheme(themeFilter)) {
 	console.error(`✗ Unknown theme "${themeFilter}". Themes: ${THEMES.join(', ')}`);
 	process.exit(1);
 }
@@ -61,7 +68,7 @@ if (themeFilter && !(THEMES as readonly string[]).includes(themeFilter)) {
 // 3. Walk the originals.
 interface Job {
 	theme: string;
-	base: string; // "chat-1"
+	base: string; // "chat-1" for a photo, "animals" for a theme card
 	src: string;
 	mtime: number;
 }
@@ -79,11 +86,12 @@ for (const dirName of readdirSync(SRC_DIR, { withFileTypes: true })) {
 		continue;
 	}
 	const theme = dirName.name;
-	if (!(THEMES as readonly string[]).includes(theme)) {
+	const isCard = theme === THEME_CARDS;
+	if (!isCard && !isTheme(theme)) {
 		warn(`${SRC_DIR}/${theme}/: is not a valid theme (${THEMES.join(', ')}); ignored.`);
 		continue;
 	}
-	if (themeFilter && theme !== themeFilter) continue;
+	if (themeFilter && !isCard && theme !== themeFilter) continue;
 
 	for (const file of readdirSync(join(SRC_DIR, theme))) {
 		const ext = extname(file).toLowerCase();
@@ -92,28 +100,36 @@ for (const dirName of readdirSync(SRC_DIR, { withFileTypes: true })) {
 			continue;
 		}
 		const base = file.slice(0, -ext.length);
-		const m = /^(.+)-(\d+)$/.exec(base);
-		if (!m) {
-			fail(`${SRC_DIR}/${theme}/${file}: the name must be <id>-<n> (for example chat-1${ext}).`);
-			continue;
-		}
-		const [, id, nStr] = m;
-		const n = Number(nStr);
-		const entry = entries.get(id);
-		if (!entry) {
-			fail(`${SRC_DIR}/${theme}/${file}: there is no entry with id "${id}".`);
-			continue;
-		}
-		if (entry.theme !== theme) {
-			fail(`${SRC_DIR}/${theme}/${file}: "${id}" belongs to theme "${entry.theme}"; move the photo to ${SRC_DIR}/${entry.theme}/.`);
-			continue;
-		}
-		if (n < 1) {
-			fail(`${SRC_DIR}/${theme}/${file}: numbering starts at 1.`);
-			continue;
-		}
-		if (n > entry.images) {
-			warn(`${file}: "${id}" declares ${entry.images} image(s) in the JSON; add the missing one(s) to "images" for it to be used.`);
+		if (isCard) {
+			if (themeFilter && base !== themeFilter) continue;
+			if (!isTheme(base)) {
+				fail(`${SRC_DIR}/${theme}/${file}: the name must be a theme ID (for example animals${ext}).`);
+				continue;
+			}
+		} else {
+			const m = /^(.+)-(\d+)$/.exec(base);
+			if (!m) {
+				fail(`${SRC_DIR}/${theme}/${file}: the name must be <id>-<n> (for example chat-1${ext}).`);
+				continue;
+			}
+			const [, id, nStr] = m;
+			const n = Number(nStr);
+			const entry = entries.get(id);
+			if (!entry) {
+				fail(`${SRC_DIR}/${theme}/${file}: there is no entry with id "${id}".`);
+				continue;
+			}
+			if (entry.theme !== theme) {
+				fail(`${SRC_DIR}/${theme}/${file}: "${id}" belongs to theme "${entry.theme}"; move the photo to ${SRC_DIR}/${entry.theme}/.`);
+				continue;
+			}
+			if (n < 1) {
+				fail(`${SRC_DIR}/${theme}/${file}: numbering starts at 1.`);
+				continue;
+			}
+			if (n > entry.images) {
+				warn(`${file}: "${id}" declares ${entry.images} image(s) in the JSON; add the missing one(s) to "images" for it to be used.`);
+			}
 		}
 		const src = join(SRC_DIR, theme, file);
 		const key = `${theme}/${base}`;
@@ -134,7 +150,8 @@ let bytesIn = 0;
 let bytesOut = 0;
 
 for (const job of [...jobs.values()].sort((a, b) => a.src.localeCompare(b.src))) {
-	const outputs = SIZES.map((s) => ({ ...s, path: join(OUT_DIR, job.theme, `${job.base}${s.suffix}.webp`) }));
+	const isCard = job.theme === THEME_CARDS;
+	const outputs = (isCard ? CARD_SIZES : SIZES).map((s) => ({ ...s, path: join(OUT_DIR, job.theme, `${job.base}${s.suffix}.webp`) }));
 	const upToDate = outputs.every((o) => existsSync(o.path) && statSync(o.path).mtimeMs >= job.mtime);
 	if (upToDate && !force) {
 		skipped++;
@@ -147,8 +164,8 @@ for (const job of [...jobs.values()].sort((a, b) => a.src.localeCompare(b.src)))
 			// rotate() applies the EXIF orientation; sharp strips the remaining metadata (e.g. GPS location).
 			const info = await sharp(job.src)
 				.rotate()
-				.resize({ width: o.width, withoutEnlargement: true })
-				.webp({ quality: QUALITY })
+				.resize({ width: o.width, height: o.height, withoutEnlargement: true })
+				.webp({ quality: isCard ? CARD_QUALITY : QUALITY })
 				.toFile(o.path);
 			sizes.push(info.size);
 		}
@@ -202,7 +219,15 @@ for (const [id, e] of entries) {
 for (const [theme, names] of missingByTheme) {
 	console.log(`No original in ${SRC_DIR}/${theme}/: ${names.length} photo(s)${showMissing ? ' → ' + names.join(', ') : ''}`);
 }
-if (missingByTheme.size && !showMissing) console.log('(use --missing to see the names)');
+const missingCards = THEMES.filter((theme) =>
+	(!themeFilter || theme === themeFilter) &&
+	existsSync(join(OUT_DIR, THEME_CARDS, `${theme}.webp`)) &&
+	!jobs.has(`${THEME_CARDS}/${theme}`)
+);
+if (missingCards.length) {
+	console.log(`No original in ${SRC_DIR}/${THEME_CARDS}/: ${missingCards.length} theme card(s)${showMissing ? ' → ' + missingCards.join(', ') : ''}`);
+}
+if ((missingByTheme.size || missingCards.length) && !showMissing) console.log('(use --missing to see the names)');
 
 process.exit(problems ? 1 : 0);
 
