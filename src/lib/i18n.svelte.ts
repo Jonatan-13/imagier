@@ -13,8 +13,8 @@ const LANG_KEY = 'imagier.lang';
 const FR_KEY = 'imagier.fr';
 
 class I18n {
-	/** Language of the translations. Starts as Spanish and is adjusted after hydration (see init). */
-	lang = $state<Lang>('es');
+	/** Language of the translations. Defaults to English until a saved preference is loaded. */
+	lang = $state<Lang>('en');
 
 	/** If true, the UI text is in French (translations stay in `lang`). Enabled by default. */
 	fr = $state(true);
@@ -34,8 +34,6 @@ class I18n {
 		}
 		if (storedLang === 'es' || storedLang === 'en') {
 			this.lang = storedLang;
-		} else if (navigator.language?.toLowerCase().startsWith('en')) {
-			this.lang = 'en';
 		}
 		// With no saved preference it stays in French; it is only disabled if the user did so.
 		if (storedFr === '0') this.fr = false;
