@@ -35,6 +35,7 @@
 				<a class="theme" class:illustrated={!!illustrations[theme]} href="{base}/t/{theme}">
 					{#if illustrations[theme]}
 						<img class="artwork" src="{base}/img/themes/{illustrations[theme]}.webp" alt="" width="960" height="640" loading="lazy" decoding="async" />
+						<img class="artwork artwork-dark" src="{base}/img/themes/{illustrations[theme]}-dark.webp" alt="" width="960" height="640" loading="lazy" decoding="async" />
 					{/if}
 					<span class="caption">
 						<span class="name">{t(`theme.${theme}` as UiKey)}</span>
@@ -105,7 +106,13 @@
 				position: absolute;
 				inset: 0;
 				z-index: -1;
-				background: linear-gradient(25deg, #fff4e4 0%, rgb(255 244 228 / 0.96) 15%, rgb(255 244 228 / 0.2) 44%, transparent 65%);
+				background: linear-gradient(
+					25deg,
+					var(--surface-2) 0%,
+					color-mix(in srgb, var(--surface-2) 96%, transparent) 15%,
+					color-mix(in srgb, var(--surface-2) 20%, transparent) 44%,
+					transparent 65%
+				);
 			}
 		}
 
@@ -118,7 +125,7 @@
 		}
 
 		@media (prefers-reduced-motion: no-preference) {
-			transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+			transition: transform 180ms ease;
 		}
 
 		&.soon {
@@ -134,6 +141,10 @@
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
+	}
+
+	.artwork-dark {
+		display: none;
 	}
 
 	.caption {
@@ -173,12 +184,22 @@
 		background: var(--surface);
 		color: var(--text);
 
-		&::after {
-			background: linear-gradient(25deg, #1d2028 0%, rgb(29 32 40 / 0.97) 20%, rgb(29 32 40 / 0.45) 55%, rgb(29 32 40 / 0.12) 100%);
+		.artwork {
+			display: none;
 		}
 
-		.artwork {
-			filter: brightness(0.65) saturate(0.75);
+		.artwork-dark {
+			display: block;
+		}
+
+		&::after {
+			background: linear-gradient(
+				25deg,
+				var(--surface) 0%,
+				color-mix(in srgb, var(--surface) 97%, transparent) 20%,
+				color-mix(in srgb, var(--surface) 22%, transparent) 55%,
+				transparent 100%
+			);
 		}
 
 		.count {

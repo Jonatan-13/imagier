@@ -82,6 +82,7 @@
 	"credits.title": "Créditos",
 	"credits.intro": "imagier es un proyecto personal y gratuito. Aquí se indica el origen de las fotos, las ilustraciones de los temas y los audios.",
 	"credits.themeArtwork": "Ilustración del tema",
+	"credits.themeArtwork.dark": "Versión para el modo oscuro",
 	"credits.themeArtwork.empty": "Todavía no hay crédito para la ilustración de este tema.",
 	"credits.vocabularyPhotos": "Fotos del vocabulario",
 	"credits.illustrationBy": "Ilustración de",

@@ -9,7 +9,7 @@ const toolsFile = import.meta.glob('/content/credits/tools.json', { eager: true,
 
 function load() {
 	const credits = new Map<string, Credit>(); // key: "<theme>/<id>-<n>"
-	const themeIllustrations = new Map<string, Credit>(); // key: theme ID
+	const themeIllustrations = new Map<string, Credit>(); // key: illustration basename
 	const problems: string[] = [];
 
 	for (const [path, raw] of Object.entries(imageFiles)) {
@@ -40,8 +40,8 @@ function load() {
 
 const { credits, themeIllustrations, tools } = load();
 
-export function getThemeIllustrationCredit(theme: string): Credit | undefined {
-	return themeIllustrations.get(theme);
+export function getThemeIllustrationCredit(basename: string): Credit | undefined {
+	return themeIllustrations.get(basename);
 }
 
 /** Credit of photo `n` (starting at 1) of an entry, if there is one. */

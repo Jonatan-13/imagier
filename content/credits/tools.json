@@ -22,7 +22,7 @@
 			"id": "openai-chatgpt-images-2026-12",
 			"name": "OpenAI ChatGPT Images",
 			"kind": "image",
-			"model": "GPT 6.1 Sol Medium",
+			"model": ["GPT 6.1 Sol Medium", "GPT 6.2 Sol Medium"],
 			"plan": "ChatGPT Plus",
 			"termsReviewedAt": "2026-12-05",
 			"termsUrls": [

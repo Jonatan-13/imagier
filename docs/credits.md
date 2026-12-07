@@ -106,7 +106,7 @@ Describes the AI image and speech tools used to generate content and records the
 | `id` | Referenced by `toolTermsRef` in photo credits. Include the month, for example `google-cloud-tts-2026-11`. |
 | `name` | Tool name. |
 | `kind` | `audio` or `image`. |
-| `model` | Model, voice or settings used (optional). |
+| `model` | One model, voice or setting as a string, or several as a list (optional). |
 | `plan` | Plan used (free, paid…). |
 | `termsReviewedAt` | Date the terms were read, `YYYY-MM-DD`. |
 | `termsUrls` | Pages of the terms that were read. |

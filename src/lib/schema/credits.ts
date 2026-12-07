@@ -107,11 +107,11 @@ export const imageCreditsFileSchema = z.strictObject({
 	images: z.record(z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*-\d+$/, 'the key must be <id>-<n>'), creditSchema)
 });
 
-/** Theme card credits use the WebP basename as the key (for example `animals`). */
+/** Theme card credits use the WebP basename as the key (for example `animals` or `animals-dark`). */
 const themeCardCreditsFileSchema = z.strictObject({
 	$schema: z.string().optional(),
 	theme: z.literal('themes'),
-	images: z.partialRecord(z.enum(THEMES), creditSchema)
+	images: z.partialRecord(z.enum([...THEMES, ...THEMES.map((theme) => `${theme}-dark` as const)]), creditSchema)
 });
 
 export const creditsFileSchema = z.discriminatedUnion('theme', [imageCreditsFileSchema, themeCardCreditsFileSchema]);
@@ -125,8 +125,8 @@ export const toolSchema = z.strictObject({
 	id: idSchema,
 	name: text,
 	kind: z.enum(TOOL_KINDS),
-	/** Specific model or voice. */
-	model: text.optional(),
+	/** Model or voice names used under these terms. */
+	model: z.union([text, z.array(text).min(1)]).optional(),
 	/** Plan used (free, paid…). */
 	plan: text,
 	/** Date the terms were read. */

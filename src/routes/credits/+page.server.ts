@@ -70,19 +70,22 @@ export function load() {
 
 	const photosByTheme = THEMES.map((theme) => ({
 		theme,
-		artwork: getArtwork(theme),
+		artwork: [getArtwork(theme), getArtwork(`${theme}-dark`, true)].filter((artwork) => artwork !== null),
 		photos: photos.filter((photo) => photo.theme === theme)
-	})).filter((group) => group.artwork || group.photos.length);
+	})).filter((group) => group.artwork.length || group.photos.length);
 
 	return {
 		photosByTheme,
 		ai,
-		audio: currentTools('audio').map((tool) => ({ name: tool.name, model: tool.model ?? null }))
+		audio: currentTools('audio').map(({ name, model }) => ({
+			name,
+			model: Array.isArray(model) ? model.join(' · ') : model ?? null
+		}))
 	};
 }
 
-function getArtwork(theme: string) {
-	const credit = getThemeIllustrationCredit(theme);
+function getArtwork(basename: string, dark = false) {
+	const credit = getThemeIllustrationCredit(basename);
 	if (!credit) return null;
 
 	const details = credit.origin === 'ai'
@@ -101,5 +104,5 @@ function getArtwork(theme: string) {
 			source: credit.source ? SOURCE_INFO[credit.source].name : undefined,
 			url: credit.url
 		};
-	return { status: credit.status, ...details };
+	return { basename, dark, status: credit.status, ...details };
 }
