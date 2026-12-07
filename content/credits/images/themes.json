@@ -100,6 +100,106 @@
 			"promptSummary": "Represent the Weather theme with a raincloud and raindrops in terracotta and peach. Exclude blue and green. Fill the card with watercolor, placing the subject toward the upper right and fading the wash into the card background at the lower left so the category name and word count stay readable. Color the subjects with the page’s light-mode palette of warm ivory and touches of burnt orange, even where it departs from their natural colors.",
 			"hasPeople": false,
 			"hasBrands": false
+		},
+		"adjectives-dark": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.2 Sol Medium",
+			"date": "2026-12-06",
+			"promptSummary": "Recolor the existing Adjectives illustration to complement the dark theme UI, preserving its objects and their placement. Match the background brightness of the approved reference.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"animals-dark": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.2 Sol Medium",
+			"date": "2026-12-06",
+			"promptSummary": "Recolor the existing Animals illustration to complement the dark theme UI, preserving its objects and their placement. Match the background brightness of the approved reference.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"clothing-dark": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.2 Sol Medium",
+			"date": "2026-12-06",
+			"promptSummary": "Recolor the existing Clothing illustration to complement the dark theme UI, preserving its objects and their placement. Match the background brightness of the approved reference.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"colors-dark": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.2 Sol Medium",
+			"date": "2026-12-06",
+			"promptSummary": "Recolor the existing Colors illustration to complement the dark theme UI, preserving its objects and their placement. Match the background brightness of the approved reference.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"food-dark": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.2 Sol Medium",
+			"date": "2026-12-06",
+			"promptSummary": "Recolor the existing Food illustration to complement the dark theme UI, preserving its objects and their placement. Refine the background wash over several passes, including a request to make the background slightly brighter.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"nature-dark": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.2 Sol Medium",
+			"date": "2026-12-06",
+			"promptSummary": "Recolor the existing Nature illustration to complement the dark theme UI, preserving its objects and their placement. Match the background brightness of the approved reference.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"numbers-dark": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.2 Sol Medium",
+			"date": "2026-12-06",
+			"promptSummary": "Recolor the existing Numbers illustration to complement the dark theme UI, preserving its objects and their placement. Match the background brightness of the approved reference.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"objects-dark": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.2 Sol Medium",
+			"date": "2026-12-06",
+			"promptSummary": "Recolor the existing Objects illustration to complement the dark theme UI, preserving its objects and their placement. Match the background brightness of the approved reference.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"places-dark": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.2 Sol Medium",
+			"date": "2026-12-06",
+			"promptSummary": "Recolor the existing Places illustration to complement the dark theme UI, preserving its objects and their placement. Match the background brightness of the approved reference.",
+			"hasPeople": false,
+			"hasBrands": false
+		},
+		"weather-dark": {
+			"status": "reviewed",
+			"origin": "ai",
+			"toolTermsRef": "openai-chatgpt-images-2026-12",
+			"model": "GPT 6.2 Sol Medium",
+			"date": "2026-12-06",
+			"promptSummary": "Recolor the existing Weather illustration to complement the dark theme UI, preserving its objects and their placement. Match the background brightness of the approved reference.",
+			"hasPeople": false,
+			"hasBrands": false
 		}
 	}
 }

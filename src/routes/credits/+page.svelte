@@ -27,16 +27,16 @@
 			<p class="note">{t('credits.photos.note')}</p>
 		{/if}
 		{#each data.photosByTheme as group, i (group.theme)}
-			{@const artwork = group.artwork}
 			<details open={i === 0}>
 				<summary><h3>{t(`theme.${group.theme}`)}</h3></summary>
 				<div class="category-content">
 					<section>
 						<h4>{t('credits.themeArtwork')}</h4>
-						{#if artwork}
+						{#each group.artwork as artwork (artwork.basename)}
 							<div class="illustration">
-								<img src="{base}/img/themes/{group.theme}.webp" alt="" width="960" height="640" loading="lazy" decoding="async" />
+								<img src="{base}/img/themes/{artwork.basename}.webp" alt="" width="960" height="640" loading="lazy" decoding="async" />
 								<div class="credit">
+									{#if artwork.dark}<p><strong>{t('credits.themeArtwork.dark')}</strong></p>{/if}
 									{#if artwork.origin === 'ai'}
 										<p class="meta">
 											{[t('ai.label'), artwork.tool, artwork.model, artwork.date, artwork.status === 'draft' ? t('credits.draft') : null].filter(Boolean).join(' · ')}
@@ -64,7 +64,7 @@
 							</div>
 						{:else}
 							<p class="empty">{t('credits.themeArtwork.empty')}</p>
-						{/if}
+						{/each}
 					</section>
 					<section>
 						<h4>{t('credits.vocabularyPhotos')}</h4>

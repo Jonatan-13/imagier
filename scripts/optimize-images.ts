@@ -5,6 +5,7 @@
  *   static/img/<theme>/<id>-<n>.webp  (optimized, committed to git)
  *   assets-src/themes/<theme>.png    (theme card originals)
  *   static/img/themes/<theme>.webp   (optimized theme cards)
+ *   Theme cards also accept <theme>-dark originals and keep the suffix in the WebP.
  *
  *   npm run images                  processes only what is new or modified
  *   npm run images -- --theme=animals
@@ -68,7 +69,7 @@ if (themeFilter && !isTheme(themeFilter)) {
 // 3. Walk the originals.
 interface Job {
 	theme: string;
-	base: string; // "chat-1" for a photo, "animals" for a theme card
+	base: string; // "chat-1" for a photo, "animals" or "animals-dark" for a theme card
 	src: string;
 	mtime: number;
 }
@@ -101,9 +102,10 @@ for (const dirName of readdirSync(SRC_DIR, { withFileTypes: true })) {
 		}
 		const base = file.slice(0, -ext.length);
 		if (isCard) {
-			if (themeFilter && base !== themeFilter) continue;
-			if (!isTheme(base)) {
-				fail(`${SRC_DIR}/${theme}/${file}: the name must be a theme ID (for example animals${ext}).`);
+			const cardTheme = base.replace(/-dark$/, '');
+			if (themeFilter && cardTheme !== themeFilter) continue;
+			if (!isTheme(cardTheme)) {
+				fail(`${SRC_DIR}/${theme}/${file}: the name must be a theme ID with an optional -dark suffix (for example animals${ext} or animals-dark${ext}).`);
 				continue;
 			}
 		} else {
@@ -219,11 +221,11 @@ for (const [id, e] of entries) {
 for (const [theme, names] of missingByTheme) {
 	console.log(`No original in ${SRC_DIR}/${theme}/: ${names.length} photo(s)${showMissing ? ' → ' + names.join(', ') : ''}`);
 }
-const missingCards = THEMES.filter((theme) =>
-	(!themeFilter || theme === themeFilter) &&
-	existsSync(join(OUT_DIR, THEME_CARDS, `${theme}.webp`)) &&
-	!jobs.has(`${THEME_CARDS}/${theme}`)
-);
+const missingCards = THEMES.filter((theme) => !themeFilter || theme === themeFilter)
+	.flatMap((theme) => [theme, `${theme}-dark`])
+	.filter((base) =>
+		existsSync(join(OUT_DIR, THEME_CARDS, `${base}.webp`)) && !jobs.has(`${THEME_CARDS}/${base}`)
+	);
 if (missingCards.length) {
 	console.log(`No original in ${SRC_DIR}/${THEME_CARDS}/: ${missingCards.length} theme card(s)${showMissing ? ' → ' + missingCards.join(', ') : ''}`);
 }

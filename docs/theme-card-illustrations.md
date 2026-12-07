@@ -24,9 +24,11 @@ Adjectives uses the final soft-peach background version, with width guides spann
 the vases' widest diameters.
 
 Place originals in the ignored `assets-src/themes/` directory using the theme ID
-as the filename, for example `assets-src/themes/animals.png`. Run `npm run images`
+as the filename, for example `assets-src/themes/animals.png`. For a dark variant,
+add `-dark` to the theme ID, as in `assets-src/themes/animals-dark.png`.
+Run `npm run images`
 to generate the WebPs in `static/img/themes/` at 960 × 640 and quality 85. Use
-`npm run images -- --theme=animals` to process only that theme's card and vocabulary
+`npm run images -- --theme=animals` to process only that theme's card variants and vocabulary
 photos, `--force` to regenerate existing outputs, and `--missing` to list published
 cards whose local originals are missing. Draft credits for the illustrations live
 in [themes.json](../content/credits/images/themes.json).
