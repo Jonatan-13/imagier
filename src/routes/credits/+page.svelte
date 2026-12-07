@@ -48,11 +48,11 @@
 										<p class="meta">
 											{#if artwork.author}
 												{t('credits.illustrationBy')}
-												{#if artwork.authorUrl}<a href={artwork.authorUrl} rel="noopener">{artwork.author}</a>{:else}{artwork.author}{/if}
+												{#if artwork.authorUrl}<a href={artwork.authorUrl} target="_blank" rel="noopener">{artwork.author}</a>{:else}{artwork.author}{/if}
 											{/if}
 											{#if artwork.source}
 												{#if artwork.author} · {/if}
-												{#if artwork.url}<a href={artwork.url} rel="noopener">{artwork.source}</a>{:else}{artwork.source}{/if}
+												{#if artwork.url}<a href={artwork.url} target="_blank" rel="noopener">{artwork.source}</a>{:else}{artwork.source}{/if}
 											{/if}
 											{#if artwork.status === 'draft'}
 												{#if artwork.author || artwork.source} · {/if}
@@ -79,8 +79,8 @@
 											</p>
 											<p class="meta">
 												{t('credits.by')}
-												{#if item.authorUrl}<a href={item.authorUrl} rel="noopener">{item.author}</a>{:else}{item.author}{/if}
-												· <a href={item.url} rel="noopener">{item.source}</a>
+												{#if item.authorUrl}<a href={item.authorUrl} target="_blank" rel="noopener">{item.author}</a>{:else}{item.author}{/if}
+												· <a href={item.url} target="_blank" rel="noopener">{item.source}</a>
 											</p>
 										</div>
 									</li>
