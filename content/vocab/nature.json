@@ -93,6 +93,880 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "arbre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "arbre",
+			"gender": "m",
+			"article": "l'",
+			"plural": "arbres",
+			"translations": {
+				"es": "árbol",
+				"en": "tree"
+			},
+			"definitions": {
+				"fr": "Grande plante avec un tronc et des branches.",
+				"es": "Planta grande con tronco y ramas.",
+				"en": "Tall plant with a trunk and branches."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "árbol",
+						"en": "tree"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un oiseau chante dans l'arbre.",
+					"es": "Un pájaro canta en el árbol.",
+					"en": "A bird is singing in the tree.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous plantons deux arbres.",
+					"es": "Plantamos dos árboles.",
+					"en": "We plant two trees.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "riviere",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "rivière",
+			"gender": "f",
+			"article": "la",
+			"plural": "rivières",
+			"translations": {
+				"es": "río",
+				"en": "river"
+			},
+			"definitions": {
+				"fr": "Cours d'eau naturel qui rejoint généralement un autre cours d'eau.",
+				"es": "Curso de agua natural que suele desembocar en otro río.",
+				"en": "Natural stream of water that usually flows into another river."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "río",
+						"en": "river"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La rivière traverse le village.",
+					"es": "El río atraviesa el pueblo.",
+					"en": "The river runs through the village.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous marchons le long de la rivière.",
+					"es": "Caminamos junto al río.",
+					"en": "We walk along the river.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mer",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "mer",
+			"gender": "f",
+			"article": "la",
+			"plural": "mers",
+			"translations": {
+				"es": "mar",
+				"en": "sea"
+			},
+			"definitions": {
+				"fr": "Grande étendue d'eau salée.",
+				"es": "Gran extensión de agua salada.",
+				"en": "Large expanse of salt water."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mar",
+						"en": "sea"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La mer est calme.",
+					"es": "El mar está tranquilo.",
+					"en": "The sea is calm.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je nage dans la mer.",
+					"es": "Nado en el mar.",
+					"en": "I swim in the sea.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "montagne",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "montagne",
+			"gender": "f",
+			"article": "la",
+			"plural": "montagnes",
+			"translations": {
+				"es": "montaña",
+				"en": "mountain"
+			},
+			"definitions": {
+				"fr": "Partie du relief qui s'élève très haut.",
+				"es": "Elevación natural del terreno de gran altura.",
+				"en": "High natural rise in the land."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "montaña",
+						"en": "mountain"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La montagne est blanche.",
+					"es": "La montaña está blanca.",
+					"en": "The mountain is white.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On voit les montagnes d'ici.",
+					"es": "Desde aquí se ven las montañas.",
+					"en": "We can see the mountains from here.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ciel",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "ciel",
+			"gender": "m",
+			"article": "le",
+			"plural": "cieux",
+			"translations": {
+				"es": "cielo",
+				"en": "sky"
+			},
+			"definitions": {
+				"fr": "Espace que l'on voit au-dessus de nous.",
+				"es": "Espacio que vemos sobre nosotros.",
+				"en": "Space we see above us."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cielo",
+						"en": "sky"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le ciel est bleu.",
+					"es": "El cielo es azul.",
+					"en": "The sky is blue.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je vois un avion dans le ciel.",
+					"es": "Veo un avión en el cielo.",
+					"en": "I see a plane in the sky.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "etoile",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "étoile",
+			"gender": "f",
+			"article": "l'",
+			"plural": "étoiles",
+			"translations": {
+				"es": "estrella",
+				"en": "star"
+			},
+			"definitions": {
+				"fr": "Astre qui produit sa propre lumière.",
+				"es": "Astro que produce su propia luz.",
+				"en": "Celestial body that gives off its own light."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "estrella",
+						"en": "star"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le soleil est une étoile.",
+					"es": "El sol es una estrella.",
+					"en": "The sun is a star.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous regardons les étoiles.",
+					"es": "Miramos las estrellas.",
+					"en": "We look at the stars.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "terre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "terre",
+			"gender": "f",
+			"article": "la",
+			"plural": "terres",
+			"translations": {
+				"es": "tierra",
+				"en": "earth"
+			},
+			"definitions": {
+				"fr": "Matière du sol où poussent les plantes.",
+				"es": "Material del suelo donde crecen las plantas.",
+				"en": "Material in the ground that plants grow in."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tierra",
+						"en": "earth"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La terre est humide.",
+					"es": "La tierra está húmeda.",
+					"en": "The earth is damp.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je mets de la terre dans le pot.",
+					"es": "Pongo tierra en la maceta.",
+					"en": "I put soil in the pot.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "herbe",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "herbe",
+			"gender": "f",
+			"article": "l'",
+			"plural": "herbes",
+			"translations": {
+				"es": "hierba",
+				"en": "grass"
+			},
+			"definitions": {
+				"fr": "Petites plantes vertes qui couvrent le sol.",
+				"es": "Plantas verdes pequeñas que cubren el suelo.",
+				"en": "Short green plants that cover the ground."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hierba",
+						"en": "grass"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous sommes assis dans l'herbe.",
+					"es": "Estamos sentados en la hierba.",
+					"en": "We're sitting on the grass.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La vache mange de l'herbe.",
+					"es": "La vaca come hierba.",
+					"en": "The cow eats grass.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "feuille",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "feuille",
+			"gender": "f",
+			"article": "la",
+			"plural": "feuilles",
+			"translations": {
+				"es": "hoja",
+				"en": "leaf"
+			},
+			"definitions": {
+				"fr": "Partie souvent verte et plate d'une plante.",
+				"es": "Parte de una planta que suele ser verde y plana.",
+				"en": "Usually flat green part of a plant."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hoja",
+						"en": "leaf"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Une feuille tombe de l'arbre.",
+					"es": "Una hoja cae del árbol.",
+					"en": "A leaf falls from the tree.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les feuilles sont jaunes.",
+					"es": "Las hojas son amarillas.",
+					"en": "The leaves are yellow.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "plante",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "plante",
+			"gender": "f",
+			"article": "la",
+			"plural": "plantes",
+			"translations": {
+				"es": "planta",
+				"en": "plant"
+			},
+			"definitions": {
+				"fr": "Être vivant qui pousse et qui a souvent des racines et des feuilles.",
+				"es": "Ser vivo que crece y suele tener raíces y hojas.",
+				"en": "Living thing that grows and usually has roots and leaves."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "planta",
+						"en": "plant"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'arrose ma plante.",
+					"es": "Riego mi planta.",
+					"en": "I water my plant.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces plantes aiment le soleil.",
+					"es": "A estas plantas les gusta el sol.",
+					"en": "These plants like sunlight.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sable",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "sable",
+			"gender": "m",
+			"article": "le",
+			"plural": "sables",
+			"translations": {
+				"es": "arena",
+				"en": "sand"
+			},
+			"definitions": {
+				"fr": "Ensemble de petits grains de roche.",
+				"es": "Conjunto de pequeños granos de roca.",
+				"en": "Tiny grains of rock."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "arena",
+						"en": "sand"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le sable est chaud.",
+					"es": "La arena está caliente.",
+					"en": "The sand is hot.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les enfants jouent dans le sable.",
+					"es": "Los niños juegan en la arena.",
+					"en": "The children play in the sand.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pierre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "pierre",
+			"gender": "f",
+			"article": "la",
+			"plural": "pierres",
+			"translations": {
+				"es": "piedra",
+				"en": "stone"
+			},
+			"definitions": {
+				"fr": "Morceau de roche.",
+				"es": "Trozo de roca.",
+				"en": "Piece of rock."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "piedra",
+						"en": "stone"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je ramasse une pierre.",
+					"es": "Recojo una piedra.",
+					"en": "I pick up a stone.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le chemin est couvert de pierres.",
+					"es": "El camino está cubierto de piedras.",
+					"en": "The path is covered in stones.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ocean",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "océan",
+			"gender": "m",
+			"article": "l'",
+			"plural": "océans",
+			"translations": {
+				"es": "océano",
+				"en": "ocean"
+			},
+			"definitions": {
+				"fr": "Immense étendue d'eau salée entre les continents.",
+				"es": "Enorme extensión de agua salada entre continentes.",
+				"en": "Vast expanse of salt water between continents."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "océano",
+						"en": "ocean"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous traversons l'océan en avion.",
+					"es": "Cruzamos el océano en avión.",
+					"en": "We fly across the ocean.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma chambre donne sur l'océan.",
+					"es": "Mi habitación da al océano.",
+					"en": "My room overlooks the ocean.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ile",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "île",
+			"gender": "f",
+			"article": "l'",
+			"plural": "îles",
+			"translations": {
+				"es": "isla",
+				"en": "island"
+			},
+			"definitions": {
+				"fr": "Terre entourée d'eau.",
+				"es": "Tierra rodeada de agua.",
+				"en": "Land surrounded by water."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "isla",
+						"en": "island"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle habite sur une île.",
+					"es": "Vive en una isla.",
+					"en": "She lives on an island.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bateau va jusqu'à l'île.",
+					"es": "El barco llega hasta la isla.",
+					"en": "The boat goes to the island.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "foret",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "forêt",
+			"gender": "f",
+			"article": "la",
+			"plural": "forêts",
+			"translations": {
+				"es": "bosque",
+				"en": "forest"
+			},
+			"definitions": {
+				"fr": "Grande étendue de terrain couverte d'arbres.",
+				"es": "Gran extensión de terreno cubierta de árboles.",
+				"en": "Large area of land covered with trees."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bosque",
+						"en": "forest"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous marchons dans la forêt.",
+					"es": "Caminamos por el bosque.",
+					"en": "We walk in the forest.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La forêt est près du village.",
+					"es": "El bosque está cerca del pueblo.",
+					"en": "The forest is near the village.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lac",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "lac",
+			"gender": "m",
+			"article": "le",
+			"plural": "lacs",
+			"translations": {
+				"es": "lago",
+				"en": "lake"
+			},
+			"definitions": {
+				"fr": "Étendue d'eau entourée de terre.",
+				"es": "Extensión de agua rodeada de tierra.",
+				"en": "Body of water surrounded by land."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lago",
+						"en": "lake"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le lac est profond.",
+					"es": "El lago es profundo.",
+					"en": "The lake is deep.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous pique-niquons au bord du lac.",
+					"es": "Hacemos un picnic junto al lago.",
+					"en": "We have a picnic by the lake.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bois",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "bois",
+			"gender": "m",
+			"article": "le",
+			"plural": "bois",
+			"translations": {
+				"es": "madera",
+				"en": "wood"
+			},
+			"definitions": {
+				"fr": "Matière dure du tronc et des branches des arbres.",
+				"es": "Material duro del tronco y las ramas de los árboles.",
+				"en": "Hard material from tree trunks and branches."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "madera",
+						"en": "wood"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La table est en bois.",
+					"es": "La mesa es de madera.",
+					"en": "The table is made of wood.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je coupe du bois.",
+					"es": "Corto madera.",
+					"en": "I cut wood.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "feu",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "feu",
+			"gender": "m",
+			"article": "le",
+			"plural": "feux",
+			"translations": {
+				"es": "fuego",
+				"en": "fire"
+			},
+			"definitions": {
+				"fr": "Flammes et chaleur produites quand une matière brûle.",
+				"es": "Llamas y calor que se producen al arder un material.",
+				"en": "Flames and heat produced when something burns."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "fuego",
+						"en": "fire"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le feu brûle dans la cheminée.",
+					"es": "El fuego arde en la chimenea.",
+					"en": "The fire is burning in the fireplace.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous sommes près du feu.",
+					"es": "Estamos junto al fuego.",
+					"en": "We're by the fire.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "air",
+			"type": "noun",
+			"level": "a1",
+			"theme": "nature",
+			"status": "draft",
+			"word": "air",
+			"gender": "m",
+			"article": "l'",
+			"plural": "airs",
+			"translations": {
+				"es": "aire",
+				"en": "air"
+			},
+			"definitions": {
+				"fr": "Mélange de gaz que nous respirons.",
+				"es": "Mezcla de gases que respiramos.",
+				"en": "Mixture of gases we breathe."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "aire",
+						"en": "air"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'air est frais ce matin.",
+					"es": "El aire está fresco esta mañana.",
+					"en": "The air is cool this morning.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ouvre la fenêtre pour faire entrer l'air.",
+					"es": "Abro la ventana para que entre el aire.",
+					"en": "I open the window to let the air in.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
