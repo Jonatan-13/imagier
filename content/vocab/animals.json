@@ -480,6 +480,438 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "cochon",
+			"type": "noun",
+			"level": "a1",
+			"theme": "animals",
+			"status": "draft",
+			"word": "cochon",
+			"gender": "m",
+			"article": "le",
+			"plural": "cochons",
+			"feminine": {
+				"word": "cochonne",
+				"article": "la",
+				"plural": "cochonnes"
+			},
+			"translations": {
+				"es": "cerdo / cerda",
+				"en": "pig"
+			},
+			"definitions": {
+				"fr": "Animal de ferme avec un groin et une queue souvent enroulée.",
+				"es": "Animal de granja con hocico y cola a menudo enroscada.",
+				"en": "Farm animal with a snout and often a curly tail."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cerdo / cerda",
+						"en": "pig"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le cochon mange une pomme.",
+					"es": "El cerdo come una manzana.",
+					"en": "The pig eats an apple.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les cochons jouent dans la boue.",
+					"es": "Los cerdos juegan en el barro.",
+					"en": "The pigs play in the mud.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mouton",
+			"type": "noun",
+			"level": "a1",
+			"theme": "animals",
+			"status": "draft",
+			"word": "mouton",
+			"gender": "m",
+			"article": "le",
+			"plural": "moutons",
+			"translations": {
+				"es": "oveja",
+				"en": "sheep"
+			},
+			"definitions": {
+				"fr": "Animal de ferme élevé notamment pour sa laine.",
+				"es": "Animal de granja criado entre otras cosas por su lana.",
+				"en": "Farm animal often raised for its wool."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "oveja",
+						"en": "sheep"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le mouton a de la laine blanche.",
+					"es": "La oveja tiene lana blanca.",
+					"en": "The sheep has white wool.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les moutons mangent de l'herbe.",
+					"es": "Las ovejas comen hierba.",
+					"en": "The sheep are eating grass.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poule",
+			"type": "noun",
+			"level": "a1",
+			"theme": "animals",
+			"status": "draft",
+			"word": "poule",
+			"gender": "f",
+			"article": "la",
+			"plural": "poules",
+			"translations": {
+				"es": "gallina",
+				"en": "hen"
+			},
+			"definitions": {
+				"fr": "Oiseau de basse-cour qui pond des œufs et dont le mâle est le coq.",
+				"es": "Ave de corral que pone huevos y cuyo macho es el gallo.",
+				"en": "Adult female chicken."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gallina",
+						"en": "hen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La poule pond un œuf.",
+					"es": "La gallina pone un huevo.",
+					"en": "The hen lays an egg.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je donne des graines aux poules.",
+					"es": "Les doy semillas a las gallinas.",
+					"en": "I give seeds to the hens.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chevre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "animals",
+			"status": "draft",
+			"word": "chèvre",
+			"gender": "f",
+			"article": "la",
+			"plural": "chèvres",
+			"translations": {
+				"es": "cabra",
+				"en": "goat"
+			},
+			"definitions": {
+				"fr": "Animal de ferme qui a souvent une barbe et des cornes.",
+				"es": "Animal de granja que suele tener barba y cuernos.",
+				"en": "Farm animal that often has a beard and horns."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cabra",
+						"en": "goat"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La chèvre grimpe sur un rocher.",
+					"es": "La cabra sube a una roca.",
+					"en": "The goat climbs onto a rock.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les chèvres mangent des feuilles.",
+					"es": "Las cabras comen hojas.",
+					"en": "The goats eat leaves.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ane",
+			"type": "noun",
+			"level": "a1",
+			"theme": "animals",
+			"status": "draft",
+			"word": "âne",
+			"gender": "m",
+			"article": "l'",
+			"plural": "ânes",
+			"feminine": {
+				"word": "ânesse",
+				"article": "l'",
+				"plural": "ânesses"
+			},
+			"translations": {
+				"es": "burro / burra",
+				"en": "donkey"
+			},
+			"definitions": {
+				"fr": "Animal proche du cheval avec de longues oreilles.",
+				"es": "Animal parecido al caballo con orejas largas.",
+				"en": "Animal related to the horse with long ears."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "burro / burra",
+						"en": "donkey"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'âne porte deux paniers.",
+					"es": "El burro lleva dos cestas.",
+					"en": "The donkey carries two baskets.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'ânesse marche avec son petit.",
+					"es": "La burra camina con su cría.",
+					"en": "The female donkey walks with her foal.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "animal",
+			"type": "noun",
+			"level": "a1",
+			"theme": "animals",
+			"status": "draft",
+			"word": "animal",
+			"gender": "m",
+			"article": "l'",
+			"plural": "animaux",
+			"translations": {
+				"es": "animal",
+				"en": "animal"
+			},
+			"definitions": {
+				"fr": "Être vivant comme un chien, un poisson ou un oiseau.",
+				"es": "Ser vivo como un perro, un pez o un pájaro.",
+				"en": "Living creature such as a dog, fish or bird."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "animal",
+						"en": "animal"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quel est ton animal préféré ?",
+					"es": "¿Cuál es tu animal favorito?",
+					"en": "What's your favourite animal?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'aime les animaux.",
+					"es": "Me gustan los animales.",
+					"en": "I like animals.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "animal-de-compagnie",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "animals",
+			"status": "draft",
+			"word": "animal de compagnie",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "l'",
+				"plural": "animaux de compagnie"
+			},
+			"translations": {
+				"es": "mascota",
+				"en": "pet"
+			},
+			"definitions": {
+				"fr": "Animal qui vit avec des personnes pour leur tenir compagnie.",
+				"es": "Animal que vive con personas para hacerles compañía.",
+				"en": "Animal kept for companionship."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mascota",
+						"en": "pet"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tu as un animal de compagnie ?",
+					"es": "¿Tienes mascota?",
+					"en": "Do you have a pet?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons deux animaux de compagnie.",
+					"es": "Tenemos dos mascotas.",
+					"en": "We have two pets.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "hamster",
+			"type": "noun",
+			"level": "a1",
+			"theme": "animals",
+			"status": "draft",
+			"word": "hamster",
+			"gender": "m",
+			"article": "le",
+			"plural": "hamsters",
+			"translations": {
+				"es": "hámster",
+				"en": "hamster"
+			},
+			"definitions": {
+				"fr": "Petit rongeur qui peut garder de la nourriture dans ses joues.",
+				"es": "Pequeño roedor que puede guardar comida en las mejillas.",
+				"en": "Small rodent that can store animals in its cheeks."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hámster",
+						"en": "hamster"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le hamster dort dans sa maison.",
+					"es": "El hámster duerme en su casita.",
+					"en": "The hamster sleeps in its little house.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon hamster court dans sa roue.",
+					"es": "Mi hámster corre en su rueda.",
+					"en": "My hamster runs in its wheel.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poisson-rouge",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "animals",
+			"status": "draft",
+			"word": "poisson rouge",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "poissons rouges"
+			},
+			"translations": {
+				"es": "pez dorado",
+				"en": "goldfish"
+			},
+			"definitions": {
+				"fr": "Petit poisson d'eau douce souvent orange ou rouge.",
+				"es": "Pez pequeño de agua dulce que suele ser naranja o rojo.",
+				"en": "Small freshwater fish that is often orange or red."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pez dorado",
+						"en": "goldfish"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le poisson rouge nage dans l'aquarium.",
+					"es": "El pez dorado nada en el acuario.",
+					"en": "The goldfish swims in the aquarium.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je regarde les poissons rouges.",
+					"es": "Miro los peces dorados.",
+					"en": "I'm watching the goldfish.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
