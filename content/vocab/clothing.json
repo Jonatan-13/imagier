@@ -1129,6 +1129,858 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "pull",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "pull",
+			"gender": "m",
+			"article": "le",
+			"plural": "pulls",
+			"translations": {
+				"es": "suéter",
+				"en": "sweater"
+			},
+			"definitions": {
+				"fr": "Vêtement chaud que l'on enfile par la tête.",
+				"es": "Prenda de abrigo que se pone por la cabeza.",
+				"en": "Warm top pulled on over the head."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "suéter",
+						"en": "sweater"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets un pull en laine.",
+					"es": "Me pongo un suéter de lana.",
+					"en": "I put on a wool sweater.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ton pull est bleu.",
+					"es": "Tu suéter es azul.",
+					"en": "Your sweater is blue.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "manteau",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "manteau",
+			"gender": "m",
+			"article": "le",
+			"plural": "manteaux",
+			"translations": {
+				"es": "abrigo",
+				"en": "coat"
+			},
+			"definitions": {
+				"fr": "Vêtement que l'on porte par-dessus les autres pour sortir quand il fait froid.",
+				"es": "Prenda que se lleva sobre la ropa para salir cuando hace frío.",
+				"en": "Outer garment worn in cold weather."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "abrigo",
+						"en": "coat"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je ferme mon manteau.",
+					"es": "Me abrocho el abrigo.",
+					"en": "I fasten my coat.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les manteaux sont dans l'entrée.",
+					"es": "Los abrigos están en la entrada.",
+					"en": "The coats are in the hall.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "short",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "short",
+			"gender": "m",
+			"article": "le",
+			"plural": "shorts",
+			"translations": {
+				"es": "pantalón corto",
+				"en": "shorts"
+			},
+			"definitions": {
+				"fr": "Pantalon court qui laisse les genoux découverts.",
+				"es": "Pantalón que deja las rodillas al descubierto.",
+				"en": "Short trousers that leave the knees bare."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pantalón corto",
+						"en": "shorts"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je porte un short en été.",
+					"es": "Llevo pantalón corto en verano.",
+					"en": "I wear shorts in summer.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce short est trop grand.",
+					"es": "Este pantalón corto me queda grande.",
+					"en": "These shorts are too big.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "jean",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "jean",
+			"gender": "m",
+			"article": "le",
+			"plural": "jeans",
+			"translations": {
+				"es": "pantalón vaquero",
+				"en": "jeans"
+			},
+			"definitions": {
+				"fr": "Pantalon en toile de denim.",
+				"es": "Pantalón de tela vaquera.",
+				"en": "Trousers made of denim."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pantalón vaquero",
+						"en": "jeans"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je cherche un jean noir.",
+					"es": "Busco unos vaqueros negros.",
+					"en": "I'm looking for black jeans.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon jean est neuf.",
+					"es": "Mis vaqueros son nuevos.",
+					"en": "My jeans are new.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chemisier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "chemisier",
+			"gender": "m",
+			"article": "le",
+			"plural": "chemisiers",
+			"translations": {
+				"es": "blusa",
+				"en": "blouse"
+			},
+			"definitions": {
+				"fr": "Chemise légère pour femme, souvent à boutons.",
+				"es": "Camisa ligera de mujer, a menudo con botones.",
+				"en": "Light shirt for women, often with buttons."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "blusa",
+						"en": "blouse"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle porte un chemisier blanc.",
+					"es": "Lleva una blusa blanca.",
+					"en": "She's wearing a white blouse.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je repasse mon chemisier.",
+					"es": "Plancho mi blusa.",
+					"en": "I iron my blouse.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sweat-shirt",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "sweat-shirt",
+			"gender": "m",
+			"article": "le",
+			"plural": "sweat-shirts",
+			"translations": {
+				"es": "sudadera",
+				"en": "sweatshirt"
+			},
+			"definitions": {
+				"fr": "Haut souple à manches longues en tissu épais.",
+				"es": "Prenda de manga larga de tela gruesa y flexible.",
+				"en": "Soft long-sleeved top made of thick fabric."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sudadera",
+						"en": "sweatshirt"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets un sweat-shirt après le sport.",
+					"es": "Me pongo una sudadera después de hacer deporte.",
+					"en": "I put on a sweatshirt after exercising.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce sweat-shirt est doux.",
+					"es": "Esta sudadera es suave.",
+					"en": "This sweatshirt is soft.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "gilet",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "gilet",
+			"gender": "m",
+			"article": "le",
+			"plural": "gilets",
+			"translations": {
+				"es": "cárdigan",
+				"en": "cardigan"
+			},
+			"definitions": {
+				"fr": "Vêtement en maille qui s'ouvre devant.",
+				"es": "Prenda de punto que se abre por delante.",
+				"en": "Knitted top that opens at the front."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cárdigan",
+						"en": "cardigan"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je boutonne mon gilet.",
+					"es": "Me abrocho el cárdigan.",
+					"en": "I button up my cardigan.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle porte un gilet en laine.",
+					"es": "Lleva un cárdigan de lana.",
+					"en": "She wears a wool cardigan.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "survetement",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "survêtement",
+			"gender": "m",
+			"article": "le",
+			"plural": "survêtements",
+			"translations": {
+				"es": "chándal",
+				"en": "tracksuit"
+			},
+			"definitions": {
+				"fr": "Ensemble de sport avec une veste et un pantalon.",
+				"es": "Conjunto deportivo de chaqueta y pantalón.",
+				"en": "Sports outfit with a jacket and trousers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "chándal",
+						"en": "tracksuit"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il court en survêtement.",
+					"es": "Corre en chándal.",
+					"en": "He runs in a tracksuit.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon survêtement est gris.",
+					"es": "Mi chándal es gris.",
+					"en": "My tracksuit is grey.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "baskets",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "baskets",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "zapatillas deportivas",
+				"en": "trainers"
+			},
+			"definitions": {
+				"fr": "Chaussures souples pour le sport ou la marche.",
+				"es": "Calzado flexible para hacer deporte o caminar.",
+				"en": "Flexible shoes for sport or walking."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "zapatillas deportivas",
+						"en": "trainers"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets mes baskets pour courir.",
+					"es": "Me pongo las zapatillas deportivas para correr.",
+					"en": "I put on my trainers to run.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes baskets sont blanches.",
+					"es": "Mis zapatillas deportivas son blancas.",
+					"en": "My trainers are white.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sandales",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "sandales",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "sandalias",
+				"en": "sandals"
+			},
+			"definitions": {
+				"fr": "Chaussures ouvertes tenues par des lanières.",
+				"es": "Zapatos abiertos sujetos con tiras.",
+				"en": "Open shoes held on by straps."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sandalias",
+						"en": "sandals"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je porte des sandales à la plage.",
+					"es": "Llevo sandalias en la playa.",
+					"en": "I wear sandals at the beach.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces sandales sont confortables.",
+					"es": "Estas sandalias son cómodas.",
+					"en": "These sandals are comfortable.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chaussons",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "chaussons",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "pantuflas",
+				"en": "slippers"
+			},
+			"definitions": {
+				"fr": "Chaussures souples pour la maison.",
+				"es": "Calzado cómodo para estar en casa.",
+				"en": "Soft shoes worn indoors."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pantuflas",
+						"en": "slippers"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'enfile mes chaussons.",
+					"es": "Me pongo las pantuflas.",
+					"en": "I put on my slippers.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tes chaussons sont sous le lit.",
+					"es": "Tus pantuflas están debajo de la cama.",
+					"en": "Your slippers are under the bed.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "maillot-de-bain",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "maillot de bain",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "maillots de bain"
+			},
+			"translations": {
+				"es": "traje de baño",
+				"en": "swimsuit"
+			},
+			"definitions": {
+				"fr": "Vêtement pour nager ou se baigner.",
+				"es": "Prenda para nadar o bañarse.",
+				"en": "Garment worn for swimming."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "traje de baño",
+						"en": "swimsuit"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon maillot de bain est mouillé.",
+					"es": "Mi traje de baño está mojado.",
+					"en": "My swimsuit is wet.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je prends mon maillot de bain pour la piscine.",
+					"es": "Llevo mi traje de baño a la piscina.",
+					"en": "I take my swimsuit to the pool.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bottines",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "bottines",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "botines",
+				"en": "ankle boots"
+			},
+			"definitions": {
+				"fr": "Bottes courtes qui couvrent les chevilles.",
+				"es": "Botas cortas que cubren los tobillos.",
+				"en": "Short boots that cover the ankles."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "botines",
+						"en": "ankle boots"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle porte des bottines noires.",
+					"es": "Lleva botines negros.",
+					"en": "She's wearing black ankle boots.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces bottines sont en cuir.",
+					"es": "Estos botines son de cuero.",
+					"en": "These ankle boots are made of leather.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sweat-a-capuche",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "sweat à capuche",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "sweats à capuche"
+			},
+			"translations": {
+				"es": "sudadera con capucha",
+				"en": "hoodie"
+			},
+			"definitions": {
+				"fr": "Sweat-shirt avec une capuche pour couvrir la tête.",
+				"es": "Sudadera con una capucha para cubrir la cabeza.",
+				"en": "Sweatshirt with a hood."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sudadera con capucha",
+						"en": "hoodie"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'aime ton sweat à capuche.",
+					"es": "Me gusta tu sudadera con capucha.",
+					"en": "I like your hoodie.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon sweat à capuche est dans mon sac.",
+					"es": "Mi sudadera con capucha está en mi bolsa.",
+					"en": "My hoodie is in my bag.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sac-a-main",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "sac à main",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "sacs à main"
+			},
+			"translations": {
+				"es": "bolso de mano",
+				"en": "handbag"
+			},
+			"definitions": {
+				"fr": "Sac pour les objets personnels que l'on porte à la main ou à l'épaule.",
+				"es": "Bolso para objetos personales que se lleva en la mano o al hombro.",
+				"en": "Bag for personal items carried by hand or over the shoulder."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bolso de mano",
+						"en": "handbag"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes clés sont dans mon sac à main.",
+					"es": "Mis llaves están en mi bolso de mano.",
+					"en": "My keys are in my handbag.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle ferme son sac à main.",
+					"es": "Cierra su bolso de mano.",
+					"en": "She closes her handbag.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "taille",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "taille",
+			"gender": "f",
+			"article": "la",
+			"plural": "tailles",
+			"translations": {
+				"es": "talla",
+				"en": "clothing size"
+			},
+			"definitions": {
+				"fr": "Lettre ou nombre qui indique les dimensions d'un vêtement.",
+				"es": "Letra o número que indica las medidas de una prenda.",
+				"en": "Letter or number indicating how big a garment is."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "talla",
+						"en": "clothing size"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quelle taille faites-vous ?",
+					"es": "¿Qué talla usa?",
+					"en": "What size do you wear?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je voudrais ce pull en taille M.",
+					"es": "Quisiera este suéter en talla M.",
+					"en": "I'd like this sweater in size M.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "paire",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "paire",
+			"gender": "f",
+			"article": "la",
+			"plural": "paires",
+			"translations": {
+				"es": "par",
+				"en": "pair"
+			},
+			"definitions": {
+				"fr": "Ensemble de deux objets que l'on utilise ensemble.",
+				"es": "Dos objetos que se usan juntos.",
+				"en": "Two items used together."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "par",
+						"en": "pair"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'achète une paire de chaussures.",
+					"es": "Compro un par de zapatos.",
+					"en": "I buy a pair of shoes.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il me faut deux paires de chaussettes.",
+					"es": "Necesito dos pares de calcetines.",
+					"en": "I need two pairs of socks.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "porte-monnaie",
+			"type": "noun",
+			"level": "a1",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "porte-monnaie",
+			"gender": "m",
+			"article": "le",
+			"plural": "porte-monnaie",
+			"translations": {
+				"es": "monedero",
+				"en": "coin purse"
+			},
+			"definitions": {
+				"fr": "Petit étui pour garder des pièces de monnaie.",
+				"es": "Estuche pequeño para guardar monedas.",
+				"en": "Small case for carrying coins."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "monedero",
+						"en": "coin purse"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets les pièces dans mon porte-monnaie.",
+					"es": "Guardo las monedas en mi monedero.",
+					"en": "I put the coins in my coin purse.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon porte-monnaie est vide.",
+					"es": "Mi monedero está vacío.",
+					"en": "My coin purse is empty.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
