@@ -415,6 +415,1873 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "supermarche",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "supermarché",
+			"gender": "m",
+			"article": "le",
+			"plural": "supermarchés",
+			"translations": {
+				"es": "supermercado",
+				"en": "supermarket"
+			},
+			"definitions": {
+				"fr": "Grand magasin où l'on achète des aliments et des produits courants.",
+				"es": "Tienda grande de alimentos y productos de uso diario.",
+				"en": "Large shop selling places and everyday goods."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "supermercado",
+						"en": "supermarket"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vais au supermarché.",
+					"es": "Voy al supermercado.",
+					"en": "I'm going to the supermarket.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le supermarché ferme à huit heures.",
+					"es": "El supermercado cierra a las ocho.",
+					"en": "The supermarket closes at eight.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "restaurant",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "restaurant",
+			"gender": "m",
+			"article": "le",
+			"plural": "restaurants",
+			"translations": {
+				"es": "restaurante",
+				"en": "restaurant"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on paie pour manger des plats préparés sur place.",
+				"es": "Lugar donde se paga por comer platos preparados allí.",
+				"en": "Place where people pay to eat prepared meals."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "restaurante",
+						"en": "restaurant"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous mangeons au restaurant.",
+					"es": "Comemos en un restaurante.",
+					"en": "We eat at a restaurant.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce restaurant est près de la gare.",
+					"es": "Este restaurante está cerca de la estación.",
+					"en": "This restaurant is near the station.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cuisine",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "cuisine",
+			"gender": "f",
+			"article": "la",
+			"plural": "cuisines",
+			"translations": {
+				"es": "cocina",
+				"en": "kitchen"
+			},
+			"definitions": {
+				"fr": "Pièce où l'on prépare les repas.",
+				"es": "Habitación donde se preparan las comidas.",
+				"en": "Room where meals are prepared."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cocina",
+						"en": "kitchen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Papa est dans la cuisine.",
+					"es": "Papá está en la cocina.",
+					"en": "Dad is in the kitchen.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Notre cuisine est petite.",
+					"es": "Nuestra cocina es pequeña.",
+					"en": "Our kitchen is small.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "salle-de-bains",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "salle de bains",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "la",
+				"plural": "salles de bains"
+			},
+			"translations": {
+				"es": "cuarto de baño",
+				"en": "bathroom"
+			},
+			"definitions": {
+				"fr": "Pièce avec une douche ou une baignoire.",
+				"es": "Habitación con ducha o bañera.",
+				"en": "Room with a shower or a bath."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuarto de baño",
+						"en": "bathroom"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La salle de bains est à droite.",
+					"es": "El cuarto de baño está a la derecha.",
+					"en": "The bathroom is on the right.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma serviette est dans la salle de bains.",
+					"es": "Mi toalla está en el baño.",
+					"en": "My towel is in the bathroom.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cinema",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "cinéma",
+			"gender": "m",
+			"article": "le",
+			"plural": "cinémas",
+			"translations": {
+				"es": "cine",
+				"en": "cinema"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on regarde des films sur grand écran.",
+				"es": "Lugar donde se ven películas en pantalla grande.",
+				"en": "Place where films are shown on a big screen."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cine",
+						"en": "cinema"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "On va au cinéma ce soir ?",
+					"es": "¿Vamos al cine esta noche?",
+					"en": "Shall we go to the cinema tonight?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le cinéma est en face du parc.",
+					"es": "El cine está frente al parque.",
+					"en": "The cinema is opposite the park.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "rue",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "rue",
+			"gender": "f",
+			"article": "la",
+			"plural": "rues",
+			"translations": {
+				"es": "calle",
+				"en": "street"
+			},
+			"definitions": {
+				"fr": "Voie bordée de bâtiments dans une ville ou un village.",
+				"es": "Vía entre edificios en una ciudad o un pueblo.",
+				"en": "Road lined with buildings in a town or village."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "calle",
+						"en": "street"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'habite dans cette rue.",
+					"es": "Vivo en esta calle.",
+					"en": "I live on this street.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous traversons la rue.",
+					"es": "Cruzamos la calle.",
+					"en": "We cross the street.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ville",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "ville",
+			"gender": "f",
+			"article": "la",
+			"plural": "villes",
+			"translations": {
+				"es": "ciudad",
+				"en": "city"
+			},
+			"definitions": {
+				"fr": "Lieu peuplé avec de nombreux bâtiments et services.",
+				"es": "Lugar poblado con muchos edificios y servicios.",
+				"en": "Populated area with many buildings and services."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ciudad",
+						"en": "city"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Paris est une grande ville.",
+					"es": "París es una ciudad grande.",
+					"en": "Paris is a big city.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'aime ma ville.",
+					"es": "Me gusta mi ciudad.",
+					"en": "I like my city.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "village",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "village",
+			"gender": "m",
+			"article": "le",
+			"plural": "villages",
+			"translations": {
+				"es": "pueblo",
+				"en": "village"
+			},
+			"definitions": {
+				"fr": "Petit groupe de maisons à la campagne.",
+				"es": "Pequeño conjunto de casas en el campo.",
+				"en": "Small community of houses in the countryside."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pueblo",
+						"en": "village"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes parents habitent dans un village.",
+					"es": "Mis padres viven en un pueblo.",
+					"en": "My parents live in a village.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le village est calme.",
+					"es": "El pueblo es tranquilo.",
+					"en": "The village is quiet.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pays",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "pays",
+			"gender": "m",
+			"article": "le",
+			"plural": "pays",
+			"translations": {
+				"es": "país",
+				"en": "country"
+			},
+			"definitions": {
+				"fr": "Territoire avec une population et un gouvernement.",
+				"es": "Territorio con población y gobierno.",
+				"en": "Territory with a population and a government."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "país",
+						"en": "country"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Dans quel pays habites-tu ?",
+					"es": "¿En qué país vives?",
+					"en": "Which country do you live in?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous visitons deux pays.",
+					"es": "Visitamos dos países.",
+					"en": "We visit two countries.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "magasin",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "magasin",
+			"gender": "m",
+			"article": "le",
+			"plural": "magasins",
+			"translations": {
+				"es": "tienda",
+				"en": "shop"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on vend des produits.",
+				"es": "Lugar donde se venden productos.",
+				"en": "Place where goods are sold."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tienda",
+						"en": "shop"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le magasin est ouvert.",
+					"es": "La tienda está abierta.",
+					"en": "The shop is open.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle travaille dans un magasin de vêtements.",
+					"es": "Trabaja en una tienda de ropa.",
+					"en": "She works in a clothes shop.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "hotel",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "hôtel",
+			"gender": "m",
+			"article": "l'",
+			"plural": "hôtels",
+			"translations": {
+				"es": "hotel",
+				"en": "hotel"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on paie pour dormir dans une chambre.",
+				"es": "Lugar donde se paga por dormir en una habitación.",
+				"en": "Place where you pay to stay in a room."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hotel",
+						"en": "hotel"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous dormons à l'hôtel.",
+					"es": "Dormimos en un hotel.",
+					"en": "We're staying at a hotel.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cet hôtel a une piscine.",
+					"es": "Este hotel tiene piscina.",
+					"en": "This hotel has a swimming pool.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "piscine",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "piscine",
+			"gender": "f",
+			"article": "la",
+			"plural": "piscines",
+			"translations": {
+				"es": "piscina",
+				"en": "swimming pool"
+			},
+			"definitions": {
+				"fr": "Bassin rempli d'eau pour nager.",
+				"es": "Estanque de agua para nadar.",
+				"en": "Pool of water for swimming."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "piscina",
+						"en": "swimming pool"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vais à la piscine le mercredi.",
+					"es": "Voy a la piscina los miércoles.",
+					"en": "I go to the swimming pool on Wednesdays.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La piscine est fermée aujourd'hui.",
+					"es": "La piscina está cerrada hoy.",
+					"en": "The swimming pool is closed today.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bibliotheque",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "bibliothèque",
+			"gender": "f",
+			"article": "la",
+			"plural": "bibliothèques",
+			"translations": {
+				"es": "biblioteca",
+				"en": "library"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on peut lire et emprunter des livres.",
+				"es": "Lugar donde se pueden leer y pedir prestados libros.",
+				"en": "Place where you can read and borrow books."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "biblioteca",
+						"en": "library"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'étudie à la bibliothèque.",
+					"es": "Estudio en la biblioteca.",
+					"en": "I study at the library.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La bibliothèque ouvre à neuf heures.",
+					"es": "La biblioteca abre a las nueve.",
+					"en": "The library opens at nine.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "musee",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "musée",
+			"gender": "m",
+			"article": "le",
+			"plural": "musées",
+			"translations": {
+				"es": "museo",
+				"en": "museum"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on expose des œuvres ou des objets au public.",
+				"es": "Lugar donde se exhiben obras u objetos al público.",
+				"en": "Place where works of art or other objects are on display."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "museo",
+						"en": "museum"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous visitons le musée d'art.",
+					"es": "Visitamos el museo de arte.",
+					"en": "We visit the art museum.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'entrée du musée est gratuite.",
+					"es": "La entrada al museo es gratuita.",
+					"en": "Admission to the museum is free.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "banque",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "banque",
+			"gender": "f",
+			"article": "la",
+			"plural": "banques",
+			"translations": {
+				"es": "banco",
+				"en": "bank"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on peut déposer ou retirer de l'argent.",
+				"es": "Lugar donde se puede depositar o retirar dinero.",
+				"en": "Place where you can deposit or withdraw money."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "banco",
+						"en": "bank"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vais à la banque.",
+					"es": "Voy al banco.",
+					"en": "I'm going to the bank.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La banque est en face de la poste.",
+					"es": "El banco está frente a la oficina de correos.",
+					"en": "The bank is opposite the post office.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "jardin",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "jardin",
+			"gender": "m",
+			"article": "le",
+			"plural": "jardins",
+			"translations": {
+				"es": "jardín",
+				"en": "garden"
+			},
+			"definitions": {
+				"fr": "Terrain où l'on cultive des fleurs ou des légumes.",
+				"es": "Terreno donde se cultivan flores o verduras.",
+				"en": "Area where flowers or vegetables are grown."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "jardín",
+						"en": "garden"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les enfants jouent dans le jardin.",
+					"es": "Los niños juegan en el jardín.",
+					"en": "The children are playing in the garden.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Notre jardin est petit.",
+					"es": "Nuestro jardín es pequeño.",
+					"en": "Our garden is small.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "salon",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "salon",
+			"gender": "m",
+			"article": "le",
+			"plural": "salons",
+			"translations": {
+				"es": "sala de estar",
+				"en": "living room"
+			},
+			"definitions": {
+				"fr": "Pièce où l'on se détend et reçoit ses amis.",
+				"es": "Habitación para descansar y recibir visitas.",
+				"en": "Room for relaxing and welcoming visitors."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sala de estar",
+						"en": "living room"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le canapé est dans le salon.",
+					"es": "El sofá está en la sala de estar.",
+					"en": "The sofa is in the living room.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous lisons au salon.",
+					"es": "Leemos en la sala de estar.",
+					"en": "We read in the living room.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "salle-a-manger",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "salle à manger",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "la",
+				"plural": "salles à manger"
+			},
+			"translations": {
+				"es": "comedor",
+				"en": "dining room"
+			},
+			"definitions": {
+				"fr": "Pièce où l'on prend les repas.",
+				"es": "Habitación donde se come.",
+				"en": "Room where people eat meals."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "comedor",
+						"en": "dining room"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous mangeons dans la salle à manger.",
+					"es": "Comemos en el comedor.",
+					"en": "We eat in the dining room.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La salle à manger est à gauche.",
+					"es": "El comedor está a la izquierda.",
+					"en": "The dining room is on the left.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "toilettes",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "toilettes",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "baños",
+				"en": "toilet"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on va pour faire ses besoins.",
+				"es": "Lugar donde se hacen las necesidades.",
+				"en": "Room where people go to use the toilet."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "baños",
+						"en": "toilet"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Où sont les toilettes ?",
+					"es": "¿Dónde están los baños?",
+					"en": "Where are the toilets?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les toilettes sont au fond du couloir.",
+					"es": "Los baños están al final del pasillo.",
+					"en": "The toilets are at the end of the corridor.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "place",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "place",
+			"gender": "f",
+			"article": "la",
+			"plural": "places",
+			"translations": {
+				"es": "plaza",
+				"en": "square"
+			},
+			"definitions": {
+				"fr": "Espace public ouvert entre des bâtiments.",
+				"es": "Espacio público abierto entre edificios.",
+				"en": "Open public space between buildings."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "plaza",
+						"en": "square"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le marché est sur la place.",
+					"es": "El mercado está en la plaza.",
+					"en": "The market is in the square.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On se retrouve sur la place du village ?",
+					"es": "¿Nos vemos en la plaza del pueblo?",
+					"en": "Shall we meet in the village square?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "route",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "route",
+			"gender": "f",
+			"article": "la",
+			"plural": "routes",
+			"translations": {
+				"es": "carretera",
+				"en": "road"
+			},
+			"definitions": {
+				"fr": "Voie qui relie des lieux et permet aux véhicules de circuler.",
+				"es": "Vía que conecta lugares y permite la circulación de vehículos.",
+				"en": "Way for vehicles to travel between places."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "carretera",
+						"en": "road"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cette route va à la mer.",
+					"es": "Esta carretera lleva al mar.",
+					"en": "This road leads to the sea.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La route est fermée.",
+					"es": "La carretera está cerrada.",
+					"en": "The road is closed.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "zoo",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "zoo",
+			"gender": "m",
+			"article": "le",
+			"plural": "zoos",
+			"translations": {
+				"es": "zoológico",
+				"en": "zoo"
+			},
+			"definitions": {
+				"fr": "Parc où le public peut voir des animaux de différentes espèces.",
+				"es": "Parque donde el público puede ver animales de distintas especies.",
+				"en": "Park where visitors can see different kinds of animals."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "zoológico",
+						"en": "zoo"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous allons au zoo dimanche.",
+					"es": "Vamos al zoológico el domingo.",
+					"en": "We're going to the zoo on Sunday.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a deux lions au zoo.",
+					"es": "Hay dos leones en el zoológico.",
+					"en": "There are two lions at the zoo.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "aire-de-jeux",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "aire de jeux",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "l'",
+				"plural": "aires de jeux"
+			},
+			"translations": {
+				"es": "zona de juegos",
+				"en": "playground"
+			},
+			"definitions": {
+				"fr": "Espace aménagé pour les jeux des enfants.",
+				"es": "Espacio equipado para que jueguen los niños.",
+				"en": "Area with play equipment for children."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "zona de juegos",
+						"en": "playground"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les enfants sont à l'aire de jeux.",
+					"es": "Los niños están en la zona de juegos.",
+					"en": "The children are at the playground.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a un toboggan dans l'aire de jeux.",
+					"es": "Hay un tobogán en la zona de juegos.",
+					"en": "There's a slide in the playground.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "gymnase",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "gymnase",
+			"gender": "m",
+			"article": "le",
+			"plural": "gymnases",
+			"translations": {
+				"es": "gimnasio",
+				"en": "sports hall"
+			},
+			"definitions": {
+				"fr": "Grande salle pour faire du sport.",
+				"es": "Sala grande para practicar deportes.",
+				"en": "Large indoor space for sports."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gimnasio",
+						"en": "sports hall"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous jouons au basket dans le gymnase.",
+					"es": "Jugamos al baloncesto en el gimnasio.",
+					"en": "We play basketball in the sports hall.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le gymnase est derrière l'école.",
+					"es": "El gimnasio está detrás de la escuela.",
+					"en": "The sports hall is behind the school.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pharmacie",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "pharmacie",
+			"gender": "f",
+			"article": "la",
+			"plural": "pharmacies",
+			"translations": {
+				"es": "farmacia",
+				"en": "pharmacy"
+			},
+			"definitions": {
+				"fr": "Magasin où l'on achète des médicaments.",
+				"es": "Tienda donde se compran medicamentos.",
+				"en": "Shop where you can buy medicines."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "farmacia",
+						"en": "pharmacy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je cherche une pharmacie.",
+					"es": "Busco una farmacia.",
+					"en": "I'm looking for a pharmacy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La pharmacie est encore ouverte.",
+					"es": "La farmacia sigue abierta.",
+					"en": "The pharmacy is still open.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bureau-de-poste",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "bureau de poste",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "bureaux de poste"
+			},
+			"translations": {
+				"es": "oficina de correos",
+				"en": "post office"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on envoie des lettres et des colis.",
+				"es": "Lugar donde se envían cartas y paquetes.",
+				"en": "Place where you send letters and parcels."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "oficina de correos",
+						"en": "post office"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vais au bureau de poste.",
+					"es": "Voy a la oficina de correos.",
+					"en": "I'm going to the post office.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bureau de poste est près de la gare.",
+					"es": "La oficina de correos está cerca de la estación.",
+					"en": "The post office is near the station.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bureau",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "bureau",
+			"gender": "m",
+			"article": "le",
+			"plural": "bureaux",
+			"translations": {
+				"es": "oficina",
+				"en": "office"
+			},
+			"definitions": {
+				"fr": "Pièce où l'on travaille, souvent devant un ordinateur.",
+				"es": "Habitación donde se trabaja, a menudo con una computadora.",
+				"en": "Room where people work, often at a computer."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "oficina",
+						"en": "office"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je travaille dans un bureau.",
+					"es": "Trabajo en una oficina.",
+					"en": "I work in an office.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Son bureau est au premier étage.",
+					"es": "Su oficina está en el primer piso.",
+					"en": "Her office is on the first floor.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "centre-commercial",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "centre commercial",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "centres commerciaux"
+			},
+			"translations": {
+				"es": "centro comercial",
+				"en": "shopping centre"
+			},
+			"definitions": {
+				"fr": "Ensemble de magasins réunis au même endroit.",
+				"es": "Conjunto de tiendas en un mismo lugar.",
+				"en": "Group of shops in one complex."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "centro comercial",
+						"en": "shopping centre"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous allons au centre commercial.",
+					"es": "Vamos al centro comercial.",
+					"en": "We're going to the shopping centre.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a un cinéma dans ce centre commercial.",
+					"es": "Hay un cine en este centro comercial.",
+					"en": "There's a cinema in this shopping centre.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pont",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "pont",
+			"gender": "m",
+			"article": "le",
+			"plural": "ponts",
+			"translations": {
+				"es": "puente",
+				"en": "bridge"
+			},
+			"definitions": {
+				"fr": "Construction qui permet de passer au-dessus d'un obstacle.",
+				"es": "Construcción que permite pasar sobre un obstáculo.",
+				"en": "Structure that lets people cross over an obstacle."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "puente",
+						"en": "bridge"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je traverse le pont à pied.",
+					"es": "Cruzo el puente a pie.",
+					"en": "I walk across the bridge.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un bateau passe sous le pont.",
+					"es": "Un barco pasa bajo el puente.",
+					"en": "A boat passes under the bridge.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "stade",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "stade",
+			"gender": "m",
+			"article": "le",
+			"plural": "stades",
+			"translations": {
+				"es": "estadio",
+				"en": "stadium"
+			},
+			"definitions": {
+				"fr": "Lieu avec un terrain de sport et des places pour le public.",
+				"es": "Recinto con un campo deportivo y gradas para el público.",
+				"en": "Sports ground with seating for spectators."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "estadio",
+						"en": "stadium"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le stade est plein.",
+					"es": "El estadio está lleno.",
+					"en": "The stadium is full.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous allons au stade en bus.",
+					"es": "Vamos al estadio en autobús.",
+					"en": "We go to the stadium by bus.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "appartement",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "appartement",
+			"gender": "m",
+			"article": "l'",
+			"plural": "appartements",
+			"translations": {
+				"es": "apartamento",
+				"en": "apartment"
+			},
+			"definitions": {
+				"fr": "Logement dans un immeuble.",
+				"es": "Vivienda en un edificio.",
+				"en": "Home within a larger building."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "apartamento",
+						"en": "apartment"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je loue un appartement.",
+					"es": "Alquilo un apartamento.",
+					"en": "I rent an apartment.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Notre appartement a deux chambres.",
+					"es": "Nuestro apartamento tiene dos habitaciones.",
+					"en": "Our apartment has two bedrooms.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "salle-de-classe",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "salle de classe",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "la",
+				"plural": "salles de classe"
+			},
+			"translations": {
+				"es": "aula",
+				"en": "classroom"
+			},
+			"definitions": {
+				"fr": "Pièce où les élèves suivent les cours.",
+				"es": "Sala donde los alumnos reciben clases.",
+				"en": "Room where students have lessons."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "aula",
+						"en": "classroom"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les élèves entrent dans la salle de classe.",
+					"es": "Los alumnos entran en el aula.",
+					"en": "The pupils enter the classroom.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Notre salle de classe est grande.",
+					"es": "Nuestra aula es grande.",
+					"en": "Our classroom is big.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "boucherie",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "boucherie",
+			"gender": "f",
+			"article": "la",
+			"plural": "boucheries",
+			"translations": {
+				"es": "carnicería",
+				"en": "butcher’s shop"
+			},
+			"definitions": {
+				"fr": "Magasin où l'on vend de la viande.",
+				"es": "Tienda donde se vende carne.",
+				"en": "Shop that sells meat."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "carnicería",
+						"en": "butcher’s shop"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'achète du poulet à la boucherie.",
+					"es": "Compro pollo en la carnicería.",
+					"en": "I buy chicken at the butcher's shop.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La boucherie ferme à six heures.",
+					"es": "La carnicería cierra a las seis.",
+					"en": "The butcher's shop closes at six.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cantine",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "cantine",
+			"gender": "f",
+			"article": "la",
+			"plural": "cantines",
+			"translations": {
+				"es": "comedor escolar o laboral",
+				"en": "canteen"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on mange à l'école ou au travail.",
+				"es": "Lugar donde se come en la escuela o el trabajo.",
+				"en": "Place to eat at school or work."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "comedor escolar o laboral",
+						"en": "canteen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je déjeune à la cantine.",
+					"es": "Almuerzo en el comedor.",
+					"en": "I have lunch in the canteen.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La cantine de l'école est grande.",
+					"es": "El comedor de la escuela es grande.",
+					"en": "The school canteen is big.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "garage",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "garage",
+			"gender": "m",
+			"article": "le",
+			"plural": "garages",
+			"translations": {
+				"es": "garaje",
+				"en": "garage"
+			},
+			"definitions": {
+				"fr": "Local où l'on gare une voiture.",
+				"es": "Espacio cubierto donde se guarda un coche.",
+				"en": "Enclosed space for parking a car."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "garaje",
+						"en": "garage"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La voiture est dans le garage.",
+					"es": "El coche está en el garaje.",
+					"en": "The car is in the garage.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ouvre la porte du garage.",
+					"es": "Abro la puerta del garaje.",
+					"en": "I open the garage door.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "entree",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "entrée",
+			"gender": "f",
+			"article": "l'",
+			"plural": "entrées",
+			"translations": {
+				"es": "entrada",
+				"en": "entrance"
+			},
+			"definitions": {
+				"fr": "Passage par lequel on entre.",
+				"es": "Paso por el que se entra.",
+				"en": "Way into a place."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "entrada",
+						"en": "entrance"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je t'attends à l'entrée.",
+					"es": "Te espero en la entrada.",
+					"en": "I'm waiting for you at the entrance.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'entrée du parc est ici.",
+					"es": "La entrada del parque está aquí.",
+					"en": "The park entrance is here.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sortie",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "sortie",
+			"gender": "f",
+			"article": "la",
+			"plural": "sorties",
+			"translations": {
+				"es": "salida",
+				"en": "exit"
+			},
+			"definitions": {
+				"fr": "Passage par lequel on quitte un lieu.",
+				"es": "Paso por el que se sale de un lugar.",
+				"en": "Way out of a place."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "salida",
+						"en": "exit"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Où est la sortie ?",
+					"es": "¿Dónde está la salida?",
+					"en": "Where is the exit?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La sortie est à droite.",
+					"es": "La salida está a la derecha.",
+					"en": "The exit is on the right.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "centre-ville",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "centre-ville",
+			"gender": "m",
+			"article": "le",
+			"plural": "centres-villes",
+			"translations": {
+				"es": "centro de la ciudad",
+				"en": "town centre"
+			},
+			"definitions": {
+				"fr": "Partie centrale d'une ville.",
+				"es": "Parte central de una ciudad.",
+				"en": "Central part of a town."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "centro de la ciudad",
+						"en": "town centre"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'habite en centre-ville.",
+					"es": "Vivo en el centro de la ciudad.",
+					"en": "I live in the town centre.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce bus va au centre-ville.",
+					"es": "Este autobús va al centro de la ciudad.",
+					"en": "This bus goes to the town centre.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "universite",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "université",
+			"gender": "f",
+			"article": "l'",
+			"plural": "universités",
+			"translations": {
+				"es": "universidad",
+				"en": "university"
+			},
+			"definitions": {
+				"fr": "Établissement où l'on fait des études supérieures.",
+				"es": "Institución donde se cursan estudios superiores.",
+				"en": "Institution where people study for degrees."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "universidad",
+						"en": "university"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma sœur étudie à l'université.",
+					"es": "Mi hermana estudia en la universidad.",
+					"en": "My sister studies at university.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'université est près du parc.",
+					"es": "La universidad está cerca del parque.",
+					"en": "The university is near the park.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lycee",
+			"type": "noun",
+			"level": "a1",
+			"theme": "places",
+			"status": "draft",
+			"word": "lycée",
+			"gender": "m",
+			"article": "le",
+			"plural": "lycées",
+			"translations": {
+				"es": "instituto de enseñanza secundaria superior",
+				"en": "upper secondary school"
+			},
+			"definitions": {
+				"fr": "En France, établissement où l'on étudie après le collège.",
+				"es": "En Francia, centro educativo donde se cursa la última etapa de secundaria.",
+				"en": "School for the final years of secondary education in France."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "instituto de enseñanza secundaria superior",
+						"en": "upper secondary school"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon frère va au lycée.",
+					"es": "Mi hermano va al instituto.",
+					"en": "My brother goes to upper secondary school.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je prends le bus pour aller au lycée.",
+					"es": "Tomo el autobús para ir al instituto.",
+					"en": "I take the bus to school.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
