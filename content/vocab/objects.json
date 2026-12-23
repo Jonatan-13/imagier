@@ -1153,6 +1153,1861 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "tasse",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "tasse",
+			"gender": "f",
+			"article": "la",
+			"plural": "tasses",
+			"translations": {
+				"es": "taza",
+				"en": "cup"
+			},
+			"definitions": {
+				"fr": "Petit récipient à anse pour boire.",
+				"es": "Recipiente pequeño con asa para beber.",
+				"en": "Small drinking vessel with a handle."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "taza",
+						"en": "cup"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma tasse est vide.",
+					"es": "Mi taza está vacía.",
+					"en": "My cup is empty.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je lave les tasses.",
+					"es": "Lavo las tazas.",
+					"en": "I wash the cups.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fourchette",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "fourchette",
+			"gender": "f",
+			"article": "la",
+			"plural": "fourchettes",
+			"translations": {
+				"es": "tenedor",
+				"en": "fork"
+			},
+			"definitions": {
+				"fr": "Ustensile à dents pour piquer les aliments.",
+				"es": "Utensilio con dientes para pinchar alimentos.",
+				"en": "Utensil with prongs for picking up objects."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tenedor",
+						"en": "fork"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mange avec une fourchette.",
+					"es": "Como con un tenedor.",
+					"en": "I eat with a fork.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il manque une fourchette.",
+					"es": "Falta un tenedor.",
+					"en": "A fork is missing.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cuillere",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "cuillère",
+			"gender": "f",
+			"article": "la",
+			"plural": "cuillères",
+			"translations": {
+				"es": "cuchara",
+				"en": "spoon"
+			},
+			"definitions": {
+				"fr": "Ustensile creux pour manger ou mélanger.",
+				"es": "Utensilio cóncavo para comer o mezclar.",
+				"en": "Bowl-shaped utensil for eating or stirring."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuchara",
+						"en": "spoon"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prends une cuillère.",
+					"es": "Tomo una cuchara.",
+					"en": "I take a spoon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les cuillères sont ici.",
+					"es": "Las cucharas están aquí.",
+					"en": "The spoons are here.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couteau",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "couteau",
+			"gender": "m",
+			"article": "le",
+			"plural": "couteaux",
+			"translations": {
+				"es": "cuchillo",
+				"en": "knife"
+			},
+			"definitions": {
+				"fr": "Outil à lame pour couper.",
+				"es": "Herramienta con hoja para cortar.",
+				"en": "Tool with a blade for cutting."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuchillo",
+						"en": "knife"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je coupe le pain avec un couteau.",
+					"es": "Corto el pan con un cuchillo.",
+					"en": "I cut the bread with a knife.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le couteau est sur la table.",
+					"es": "El cuchillo está en la mesa.",
+					"en": "The knife is on the table.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "horloge",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "horloge",
+			"gender": "f",
+			"article": "l'",
+			"plural": "horloges",
+			"translations": {
+				"es": "reloj de pared",
+				"en": "clock"
+			},
+			"definitions": {
+				"fr": "Appareil qui indique l'heure, souvent fixé au mur.",
+				"es": "Aparato que indica la hora, a menudo en la pared.",
+				"en": "Device that shows the time, often on a wall."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "reloj de pared",
+						"en": "clock"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'horloge indique midi.",
+					"es": "El reloj marca el mediodía.",
+					"en": "The clock shows noon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je regarde l'horloge.",
+					"es": "Miro el reloj de pared.",
+					"en": "I look at the clock.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "miroir",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "miroir",
+			"gender": "m",
+			"article": "le",
+			"plural": "miroirs",
+			"translations": {
+				"es": "espejo",
+				"en": "mirror"
+			},
+			"definitions": {
+				"fr": "Surface qui reflète une image.",
+				"es": "Superficie que refleja una imagen.",
+				"en": "Surface that reflects an image."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "espejo",
+						"en": "mirror"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je me regarde dans le miroir.",
+					"es": "Me miro en el espejo.",
+					"en": "I look at myself in the mirror.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le miroir est rond.",
+					"es": "El espejo es redondo.",
+					"en": "The mirror is round.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "porte",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "porte",
+			"gender": "f",
+			"article": "la",
+			"plural": "portes",
+			"translations": {
+				"es": "puerta",
+				"en": "door"
+			},
+			"definitions": {
+				"fr": "Panneau mobile qui ferme une entrée.",
+				"es": "Panel móvil que cierra una entrada.",
+				"en": "Movable panel that closes an entrance."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "puerta",
+						"en": "door"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La porte est ouverte.",
+					"es": "La puerta está abierta.",
+					"en": "The door is open.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu peux fermer la porte ?",
+					"es": "¿Puedes cerrar la puerta?",
+					"en": "Can you close the door?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bol",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "bol",
+			"gender": "m",
+			"article": "le",
+			"plural": "bols",
+			"translations": {
+				"es": "tazón",
+				"en": "bowl"
+			},
+			"definitions": {
+				"fr": "Récipient rond et profond pour les aliments.",
+				"es": "Recipiente redondo y hondo para alimentos.",
+				"en": "Deep round container for objects."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tazón",
+						"en": "bowl"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prends un bol de soupe.",
+					"es": "Tomo un tazón de sopa.",
+					"en": "I have a bowl of soup.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les bols sont blancs.",
+					"es": "Los tazones son blancos.",
+					"en": "The bowls are white.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "four",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "four",
+			"gender": "m",
+			"article": "le",
+			"plural": "fours",
+			"translations": {
+				"es": "horno",
+				"en": "oven"
+			},
+			"definitions": {
+				"fr": "Appareil fermé pour cuire les aliments.",
+				"es": "Aparato cerrado para cocinar alimentos.",
+				"en": "Enclosed appliance for baking or roasting."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "horno",
+						"en": "oven"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le four est chaud.",
+					"es": "El horno está caliente.",
+					"en": "The oven is hot.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je mets la pizza au four.",
+					"es": "Pongo la pizza en el horno.",
+					"en": "I put the pizza in the oven.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "refrigerateur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "réfrigérateur",
+			"gender": "m",
+			"article": "le",
+			"plural": "réfrigérateurs",
+			"translations": {
+				"es": "refrigerador",
+				"en": "refrigerator"
+			},
+			"definitions": {
+				"fr": "Appareil qui garde les aliments au froid.",
+				"es": "Aparato que conserva los alimentos fríos.",
+				"en": "Appliance that keeps objects cold."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "refrigerador",
+						"en": "refrigerator"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le lait est au réfrigérateur.",
+					"es": "La leche está en el refrigerador.",
+					"en": "The milk is in the refrigerator.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je ferme le réfrigérateur.",
+					"es": "Cierro el refrigerador.",
+					"en": "I close the refrigerator.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "serviette",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "serviette",
+			"gender": "f",
+			"article": "la",
+			"plural": "serviettes",
+			"translations": {
+				"es": "toalla",
+				"en": "towel"
+			},
+			"definitions": {
+				"fr": "Tissu qui sert à se sécher.",
+				"es": "Tela que sirve para secarse.",
+				"en": "Cloth used to dry yourself."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "toalla",
+						"en": "towel"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma serviette est mouillée.",
+					"es": "Mi toalla está mojada.",
+					"en": "My towel is wet.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je prends une serviette propre.",
+					"es": "Tomo una toalla limpia.",
+					"en": "I take a clean towel.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "savon",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "savon",
+			"gender": "m",
+			"article": "le",
+			"plural": "savons",
+			"translations": {
+				"es": "jabón",
+				"en": "soap"
+			},
+			"definitions": {
+				"fr": "Produit pour se laver.",
+				"es": "Producto para lavarse.",
+				"en": "Product used for washing."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "jabón",
+						"en": "soap"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je me lave les mains avec du savon.",
+					"es": "Me lavo las manos con jabón.",
+					"en": "I wash my hands with soap.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le savon sent bon.",
+					"es": "El jabón huele bien.",
+					"en": "The soap smells nice.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "brosse-a-dents",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "brosse à dents",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "la",
+				"plural": "brosses à dents"
+			},
+			"translations": {
+				"es": "cepillo de dientes",
+				"en": "toothbrush"
+			},
+			"definitions": {
+				"fr": "Petite brosse pour nettoyer les dents.",
+				"es": "Cepillo pequeño para limpiar los dientes.",
+				"en": "Small brush for cleaning teeth."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cepillo de dientes",
+						"en": "toothbrush"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma brosse à dents est bleue.",
+					"es": "Mi cepillo de dientes es azul.",
+					"en": "My toothbrush is blue.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'achète deux brosses à dents.",
+					"es": "Compro dos cepillos de dientes.",
+					"en": "I buy two toothbrushes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dentifrice",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "dentifrice",
+			"gender": "m",
+			"article": "le",
+			"plural": "dentifrices",
+			"translations": {
+				"es": "pasta de dientes",
+				"en": "toothpaste"
+			},
+			"definitions": {
+				"fr": "Pâte utilisée pour nettoyer les dents.",
+				"es": "Pasta para limpiar los dientes.",
+				"en": "Paste used to clean teeth."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pasta de dientes",
+						"en": "toothpaste"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets du dentifrice sur ma brosse.",
+					"es": "Pongo pasta de dientes en mi cepillo.",
+					"en": "I put toothpaste on my brush.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il reste du dentifrice ?",
+					"es": "¿Queda pasta de dientes?",
+					"en": "Is there any toothpaste left?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "peigne",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "peigne",
+			"gender": "m",
+			"article": "le",
+			"plural": "peignes",
+			"translations": {
+				"es": "peine",
+				"en": "comb"
+			},
+			"definitions": {
+				"fr": "Objet à dents pour démêler les cheveux.",
+				"es": "Objeto con dientes para desenredar el pelo.",
+				"en": "Toothed tool for untangling hair."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "peine",
+						"en": "comb"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je cherche mon peigne.",
+					"es": "Busco mi peine.",
+					"en": "I'm looking for my comb.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce peigne est en bois.",
+					"es": "Este peine es de madera.",
+					"en": "This comb is made of wood.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "brosse",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "brosse",
+			"gender": "f",
+			"article": "la",
+			"plural": "brosses",
+			"translations": {
+				"es": "cepillo",
+				"en": "brush"
+			},
+			"definitions": {
+				"fr": "Objet à poils pour lisser les cheveux.",
+				"es": "Objeto con cerdas para alisar el pelo.",
+				"en": "Tool with bristles for smoothing hair."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cepillo",
+						"en": "brush"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je passe la brosse dans mes cheveux.",
+					"es": "Me paso el cepillo por el pelo.",
+					"en": "I run the brush through my hair.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ta brosse est près du miroir.",
+					"es": "Tu cepillo está junto al espejo.",
+					"en": "Your brush is by the mirror.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ciseaux",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "ciseaux",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "tijeras",
+				"en": "scissors"
+			},
+			"definitions": {
+				"fr": "Outil à deux lames pour découper.",
+				"es": "Herramienta de dos hojas para recortar.",
+				"en": "Cutting tool with two blades."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tijeras",
+						"en": "scissors"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Où sont les ciseaux ?",
+					"es": "¿Dónde están las tijeras?",
+					"en": "Where are the scissors?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je coupe le papier avec des ciseaux.",
+					"es": "Corto el papel con tijeras.",
+					"en": "I cut the paper with scissors.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "papier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "papier",
+			"gender": "m",
+			"article": "le",
+			"plural": "papiers",
+			"translations": {
+				"es": "papel",
+				"en": "paper"
+			},
+			"definitions": {
+				"fr": "Matière en feuilles pour écrire ou dessiner.",
+				"es": "Material en hojas para escribir o dibujar.",
+				"en": "Material in sheets for writing or drawing."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "papel",
+						"en": "paper"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il me faut du papier.",
+					"es": "Necesito papel.",
+					"en": "I need some paper.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je plie une feuille de papier.",
+					"es": "Doblo una hoja de papel.",
+					"en": "I fold a sheet of paper.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cahier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "cahier",
+			"gender": "m",
+			"article": "le",
+			"plural": "cahiers",
+			"translations": {
+				"es": "cuaderno",
+				"en": "notebook"
+			},
+			"definitions": {
+				"fr": "Ensemble de feuilles attachées pour écrire.",
+				"es": "Conjunto de hojas unidas para escribir.",
+				"en": "Bound pages for writing."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuaderno",
+						"en": "notebook"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'écris dans mon cahier.",
+					"es": "Escribo en mi cuaderno.",
+					"en": "I write in my notebook.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ouvrez vos cahiers.",
+					"es": "Abran sus cuadernos.",
+					"en": "Open your notebooks.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "enveloppe",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "enveloppe",
+			"gender": "f",
+			"article": "l'",
+			"plural": "enveloppes",
+			"translations": {
+				"es": "sobre",
+				"en": "envelope"
+			},
+			"definitions": {
+				"fr": "Pochette en papier pour envoyer une lettre.",
+				"es": "Funda de papel para enviar una carta.",
+				"en": "Paper cover for sending a letter."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sobre",
+						"en": "envelope"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je ferme l'enveloppe.",
+					"es": "Cierro el sobre.",
+					"en": "I seal the envelope.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'écris ton adresse sur l'enveloppe.",
+					"es": "Escribo tu dirección en el sobre.",
+					"en": "I write your address on the envelope.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "timbre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "timbre",
+			"gender": "m",
+			"article": "le",
+			"plural": "timbres",
+			"translations": {
+				"es": "sello postal",
+				"en": "stamp"
+			},
+			"definitions": {
+				"fr": "Petite vignette qui indique que l'envoi est payé.",
+				"es": "Etiqueta que indica que el envío está pagado.",
+				"en": "Small label showing that postage has been paid."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sello postal",
+						"en": "stamp"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je colle un timbre sur l'enveloppe.",
+					"es": "Pego un sello en el sobre.",
+					"en": "I stick a stamp on the envelope.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je voudrais trois timbres.",
+					"es": "Quisiera tres sellos.",
+					"en": "I'd like three stamps.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "portefeuille",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "portefeuille",
+			"gender": "m",
+			"article": "le",
+			"plural": "portefeuilles",
+			"translations": {
+				"es": "billetera",
+				"en": "wallet"
+			},
+			"definitions": {
+				"fr": "Petit étui pour les billets et les cartes.",
+				"es": "Estuche pequeño para billetes y tarjetas.",
+				"en": "Small case for banknotes and cards."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "billetera",
+						"en": "wallet"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma carte est dans mon portefeuille.",
+					"es": "Mi tarjeta está en mi billetera.",
+					"en": "My card is in my wallet.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai perdu mon portefeuille.",
+					"es": "Perdí mi billetera.",
+					"en": "I lost my wallet.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "panier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "panier",
+			"gender": "m",
+			"article": "le",
+			"plural": "paniers",
+			"translations": {
+				"es": "cesta",
+				"en": "basket"
+			},
+			"definitions": {
+				"fr": "Récipient souvent muni d'une anse pour transporter des objets.",
+				"es": "Recipiente que suele tener un asa para transportar objetos.",
+				"en": "Container often fitted with a handle for carrying things."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cesta",
+						"en": "basket"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le panier est plein.",
+					"es": "La cesta está llena.",
+					"en": "The basket is full.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je mets les pommes dans le panier.",
+					"es": "Pongo las manzanas en la cesta.",
+					"en": "I put the apples in the basket.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "boite",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "boîte",
+			"gender": "f",
+			"article": "la",
+			"plural": "boîtes",
+			"translations": {
+				"es": "caja",
+				"en": "box"
+			},
+			"definitions": {
+				"fr": "Récipient rigide souvent fermé par un couvercle.",
+				"es": "Recipiente rígido que suele tener tapa.",
+				"en": "Rigid container often closed with a lid."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "caja",
+						"en": "box"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ouvre la boîte.",
+					"es": "Abro la caja.",
+					"en": "I open the box.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les photos sont dans une boîte.",
+					"es": "Las fotos están en una caja.",
+					"en": "The photos are in a box.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "jouet",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "jouet",
+			"gender": "m",
+			"article": "le",
+			"plural": "jouets",
+			"translations": {
+				"es": "juguete",
+				"en": "toy"
+			},
+			"definitions": {
+				"fr": "Objet fait pour jouer.",
+				"es": "Objeto hecho para jugar.",
+				"en": "Object made for play."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "juguete",
+						"en": "toy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bébé tient un jouet.",
+					"es": "El bebé sostiene un juguete.",
+					"en": "The baby is holding a toy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous rangeons les jouets.",
+					"es": "Guardamos los juguetes.",
+					"en": "We put the toys away.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ballon",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "ballon",
+			"gender": "m",
+			"article": "le",
+			"plural": "ballons",
+			"translations": {
+				"es": "balón",
+				"en": "ball"
+			},
+			"definitions": {
+				"fr": "Grosse balle gonflée pour jouer.",
+				"es": "Pelota grande inflada para jugar.",
+				"en": "Large inflated ball for games."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "balón",
+						"en": "ball"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lance le ballon.",
+					"es": "Lanzo el balón.",
+					"en": "I throw the ball.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le ballon est sous la table.",
+					"es": "El balón está debajo de la mesa.",
+					"en": "The ball is under the table.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "appareil-photo",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "appareil photo",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "l'",
+				"plural": "appareils photo"
+			},
+			"translations": {
+				"es": "cámara de fotos",
+				"en": "camera"
+			},
+			"definitions": {
+				"fr": "Appareil pour prendre des photos.",
+				"es": "Aparato para sacar fotos.",
+				"en": "Device for taking photographs."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cámara de fotos",
+						"en": "camera"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon appareil photo est neuf.",
+					"es": "Mi cámara de fotos es nueva.",
+					"en": "My camera is new.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'emporte mon appareil photo.",
+					"es": "Llevo mi cámara de fotos.",
+					"en": "I'm taking my camera along.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "montre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "montre",
+			"gender": "f",
+			"article": "la",
+			"plural": "montres",
+			"translations": {
+				"es": "reloj de pulsera",
+				"en": "watch"
+			},
+			"definitions": {
+				"fr": "Petit appareil porté au poignet pour lire l'heure.",
+				"es": "Aparato pequeño que se lleva en la muñeca para ver la hora.",
+				"en": "Small device worn on the wrist to tell time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "reloj de pulsera",
+						"en": "watch"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je regarde ma montre.",
+					"es": "Miro mi reloj de pulsera.",
+					"en": "I look at my watch.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ta montre est jolie.",
+					"es": "Tu reloj es bonito.",
+					"en": "Your watch is pretty.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "photo",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "photo",
+			"gender": "f",
+			"article": "la",
+			"plural": "photos",
+			"translations": {
+				"es": "foto",
+				"en": "photo"
+			},
+			"definitions": {
+				"fr": "Image prise avec un appareil photo.",
+				"es": "Imagen tomada con una cámara.",
+				"en": "Image taken with a camera."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "foto",
+						"en": "photo"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prends une photo.",
+					"es": "Saco una foto.",
+					"en": "I take a photo.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Voici mes photos de vacances.",
+					"es": "Estas son mis fotos de vacaciones.",
+					"en": "Here are my holiday photos.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "radio",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "radio",
+			"gender": "f",
+			"article": "la",
+			"plural": "radios",
+			"translations": {
+				"es": "radio",
+				"en": "radio"
+			},
+			"definitions": {
+				"fr": "Appareil pour écouter des émissions.",
+				"es": "Aparato para escuchar programas.",
+				"en": "Device for listening to broadcasts."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "radio",
+						"en": "radio"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'allume la radio.",
+					"es": "Enciendo la radio.",
+					"en": "I turn on the radio.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La radio est dans la cuisine.",
+					"es": "La radio está en la cocina.",
+					"en": "The radio is in the kitchen.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "guitare",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "guitare",
+			"gender": "f",
+			"article": "la",
+			"plural": "guitares",
+			"translations": {
+				"es": "guitarra",
+				"en": "guitar"
+			},
+			"definitions": {
+				"fr": "Instrument à cordes avec un long manche.",
+				"es": "Instrumento de cuerda con un mástil largo.",
+				"en": "Stringed instrument with a long neck."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "guitarra",
+						"en": "guitar"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je joue de la guitare.",
+					"es": "Toco la guitarra.",
+					"en": "I play the guitar.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette guitare a six cordes.",
+					"es": "Esta guitarra tiene seis cuerdas.",
+					"en": "This guitar has six strings.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "piano",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "piano",
+			"gender": "m",
+			"article": "le",
+			"plural": "pianos",
+			"translations": {
+				"es": "piano",
+				"en": "piano"
+			},
+			"definitions": {
+				"fr": "Instrument à clavier dont les marteaux frappent des cordes.",
+				"es": "Instrumento de teclado cuyos martillos golpean cuerdas.",
+				"en": "Keyboard instrument with hammers that strike strings."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "piano",
+						"en": "piano"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle joue du piano.",
+					"es": "Toca el piano.",
+					"en": "She plays the piano.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le piano est dans le salon.",
+					"es": "El piano está en la sala.",
+					"en": "The piano is in the living room.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poupee",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "poupée",
+			"gender": "f",
+			"article": "la",
+			"plural": "poupées",
+			"translations": {
+				"es": "muñeca",
+				"en": "doll"
+			},
+			"definitions": {
+				"fr": "Jouet qui représente une personne.",
+				"es": "Juguete que representa a una persona.",
+				"en": "Toy shaped like a person."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "muñeca",
+						"en": "doll"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La poupée porte une robe.",
+					"es": "La muñeca lleva un vestido.",
+					"en": "The doll is wearing a dress.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il joue avec sa poupée.",
+					"es": "Juega con su muñeca.",
+					"en": "He plays with his doll.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "regle",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "règle",
+			"gender": "f",
+			"article": "la",
+			"plural": "règles",
+			"translations": {
+				"es": "regla",
+				"en": "ruler"
+			},
+			"definitions": {
+				"fr": "Instrument droit et gradué pour mesurer et tracer des lignes.",
+				"es": "Instrumento recto y graduado para medir y trazar líneas.",
+				"en": "Straight marked tool for measuring and drawing lines."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "regla",
+						"en": "ruler"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je trace une ligne avec ma règle.",
+					"es": "Trazo una línea con mi regla.",
+					"en": "I draw a line with my ruler.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma règle mesure trente centimètres.",
+					"es": "Mi regla mide treinta centímetros.",
+					"en": "My ruler is thirty centimetres long.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "taille-crayon",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "taille-crayon",
+			"gender": "m",
+			"article": "le",
+			"plural": "taille-crayons",
+			"translations": {
+				"es": "sacapuntas",
+				"en": "pencil sharpener"
+			},
+			"definitions": {
+				"fr": "Petit outil pour tailler les crayons.",
+				"es": "Herramienta pequeña para afilar lápices.",
+				"en": "Small tool for sharpening pencils."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sacapuntas",
+						"en": "pencil sharpener"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tu as un taille-crayon ?",
+					"es": "¿Tienes un sacapuntas?",
+					"en": "Do you have a pencil sharpener?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le taille-crayon est dans ma trousse.",
+					"es": "El sacapuntas está en mi estuche.",
+					"en": "The pencil sharpener is in my pencil case.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sac-a-dos",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "sac à dos",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "sacs à dos"
+			},
+			"translations": {
+				"es": "mochila",
+				"en": "backpack"
+			},
+			"definitions": {
+				"fr": "Sac porté sur le dos avec deux bretelles.",
+				"es": "Bolsa que se lleva en la espalda con dos correas.",
+				"en": "Bag worn on the back with two shoulder straps."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mochila",
+						"en": "backpack"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon sac à dos est lourd.",
+					"es": "Mi mochila pesa mucho.",
+					"en": "My backpack is heavy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je prépare mon sac à dos.",
+					"es": "Preparo mi mochila.",
+					"en": "I pack my backpack.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "carte",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "carte",
+			"gender": "f",
+			"article": "la",
+			"plural": "cartes",
+			"translations": {
+				"es": "mapa",
+				"en": "map"
+			},
+			"definitions": {
+				"fr": "Dessin qui représente un territoire.",
+				"es": "Dibujo que representa un territorio.",
+				"en": "Drawing showing an area of land."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mapa",
+						"en": "map"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je regarde la carte de France.",
+					"es": "Miro el mapa de Francia.",
+					"en": "I look at the map of France.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu vois la ville sur la carte ?",
+					"es": "¿Ves la ciudad en el mapa?",
+					"en": "Can you see the city on the map?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "affiche",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "affiche",
+			"gender": "f",
+			"article": "l'",
+			"plural": "affiches",
+			"translations": {
+				"es": "cartel",
+				"en": "poster"
+			},
+			"definitions": {
+				"fr": "Grande feuille exposée pour montrer une image ou un message.",
+				"es": "Hoja grande que se exhibe con una imagen o un mensaje.",
+				"en": "Large sheet displayed with a picture or message."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cartel",
+						"en": "poster"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je colle une affiche au mur.",
+					"es": "Pego un cartel en la pared.",
+					"en": "I put a poster on the wall.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Voici l'affiche du film.",
+					"es": "Este es el cartel de la película.",
+					"en": "Here's the film poster.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cadeau",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "cadeau",
+			"gender": "m",
+			"article": "le",
+			"plural": "cadeaux",
+			"translations": {
+				"es": "regalo",
+				"en": "present"
+			},
+			"definitions": {
+				"fr": "Objet que l'on offre à quelqu'un.",
+				"es": "Objeto que se da a alguien como obsequio.",
+				"en": "Something given to someone as a gift."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "regalo",
+						"en": "present"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce cadeau est pour toi.",
+					"es": "Este regalo es para ti.",
+					"en": "This present is for you.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ouvre mes cadeaux.",
+					"es": "Abro mis regalos.",
+					"en": "I open my presents.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fauteuil",
+			"type": "noun",
+			"level": "a1",
+			"theme": "objects",
+			"status": "draft",
+			"word": "fauteuil",
+			"gender": "m",
+			"article": "le",
+			"plural": "fauteuils",
+			"translations": {
+				"es": "sillón",
+				"en": "armchair"
+			},
+			"definitions": {
+				"fr": "Siège pour une personne avec un dossier et des accoudoirs.",
+				"es": "Asiento individual con respaldo y apoyabrazos.",
+				"en": "Seat for one person with a back and armrests."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sillón",
+						"en": "armchair"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lis dans mon fauteuil.",
+					"es": "Leo en mi sillón.",
+					"en": "I read in my armchair.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce fauteuil est confortable.",
+					"es": "Este sillón es cómodo.",
+					"en": "This armchair is comfortable.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
