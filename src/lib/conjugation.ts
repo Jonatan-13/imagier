@@ -22,9 +22,19 @@ function row(i: number, form: string): Row {
 	return { pronoun: elide ? "j'" : PRONOUNS[i], form };
 }
 
+const REFLEXIVE = ['me', 'te', 'se', 'nous', 'vous', 'se'];
+
+function withReflexive(v: Verb, i: number, form: string): string {
+	if (!v.reflexive) return form;
+	const pronoun = REFLEXIVE[i];
+	return pronoun.endsWith('e') && startsWithVowelSound(form)
+		? pronoun.slice(0, -1) + "'" + form
+		: pronoun + ' ' + form;
+}
+
 /** Present tense: stored in the JSON. */
 export function present(v: Verb): Row[] {
-	return KEYS.map((k, i) => row(i, v.present[k]));
+	return KEYS.map((k, i) => row(i, withReflexive(v, i, v.present[k])));
 }
 
 /** Passé composé: built from the auxiliary and the participle. With "être" the agreement is indicated. */
@@ -33,13 +43,14 @@ export function passeCompose(v: Verb): Row[] {
 	return aux.map((a, i) => {
 		let participle = v.participle;
 		if (v.auxiliary === 'être') {
-			participle += i >= 3 ? (i === 4 ? '(e)(s)' : '(e)s') : '(e)';
+			participle += i >= 3 && participle.endsWith('s') ? (' / ' + participle + (i === 4 ? 'e(s)' : 'es')) : i >= 3 ? (i === 4 ? '(e)(s)' : '(e)s') : '(e)';
 		}
-		return row(i, `${a} ${participle}`);
+		return row(i, withReflexive(v, i, `${a} ${participle}`));
 	});
 }
 
 /** Futur proche: built from "aller" in the present + infinitive. */
 export function futurProche(v: Verb): Row[] {
-	return ALLER.map((a, i) => row(i, `${a} ${v.word}`));
+	const infinitive = v.reflexive ? v.word.replace(/^s(?:e |['’])/, '') : v.word;
+	return ALLER.map((a, i) => row(i, a + ' ' + withReflexive(v, i, infinitive)));
 }
