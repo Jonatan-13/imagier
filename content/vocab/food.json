@@ -2864,6 +2864,1539 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "ail",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "ail",
+			"gender": "m",
+			"article": "l'",
+			"plural": "ails",
+			"translations": {
+				"es": "ajo",
+				"en": "garlic"
+			},
+			"definitions": {
+				"fr": "Bulbe à plusieurs gousses utilisé pour parfumer les plats.",
+				"es": "Bulbo de varios dientes que se usa para dar sabor a la comida.",
+				"en": "Bulb made of cloves used to flavour food."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ajo",
+						"en": "garlic"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ajoute une gousse d'ail à la sauce.",
+					"es": "Añado un diente de ajo a la salsa.",
+					"en": "I add a clove of garlic to the sauce.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu aimes le pain à l'ail ?",
+					"es": "¿Te gusta el pan de ajo?",
+					"en": "Do you like garlic bread?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "concombre",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "concombre",
+			"gender": "m",
+			"article": "le",
+			"plural": "concombres",
+			"translations": {
+				"es": "pepino",
+				"en": "cucumber"
+			},
+			"definitions": {
+				"fr": "Légume long à peau verte que l'on mange souvent cru.",
+				"es": "Verdura alargada de piel verde que suele comerse cruda.",
+				"en": "Long green vegetable often eaten raw."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pepino",
+						"en": "cucumber"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je coupe le concombre en rondelles.",
+					"es": "Corto el pepino en rodajas.",
+					"en": "I slice the cucumber into rounds.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a du concombre dans la salade.",
+					"es": "Hay pepino en la ensalada.",
+					"en": "There's cucumber in the salad.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "petit-pois",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "petit pois",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "petits pois"
+			},
+			"translations": {
+				"es": "guisante",
+				"en": "pea"
+			},
+			"definitions": {
+				"fr": "Petite graine verte et ronde qui pousse dans une gousse.",
+				"es": "Semilla pequeña, verde y redonda que crece en una vaina.",
+				"en": "Small round green seed that grows in a pod."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "guisante",
+						"en": "pea"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un petit pois est tombé de mon assiette.",
+					"es": "Se me cayó un guisante del plato.",
+					"en": "A pea fell off my plate.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous mangeons des petits pois avec des carottes.",
+					"es": "Comemos guisantes con zanahorias.",
+					"en": "We eat peas with carrots.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "haricot-vert",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "haricot vert",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "haricots verts"
+			},
+			"translations": {
+				"es": "judía verde",
+				"en": "green bean"
+			},
+			"definitions": {
+				"fr": "Gousse verte et allongée que l'on mange avec ses graines.",
+				"es": "Vaina verde y alargada que se come con sus semillas.",
+				"en": "Long green pod eaten with the seeds inside."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "judía verde",
+						"en": "green bean"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je coupe les bouts des haricots verts.",
+					"es": "Corto las puntas de las judías verdes.",
+					"en": "I trim the ends off the green beans.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu veux des haricots verts avec le poisson ?",
+					"es": "¿Quieres judías verdes con el pescado?",
+					"en": "Would you like green beans with the fish?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mais",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "maïs",
+			"gender": "m",
+			"article": "le",
+			"plural": "maïs",
+			"translations": {
+				"es": "maíz",
+				"en": "corn"
+			},
+			"definitions": {
+				"fr": "Céréale dont les grains poussent en rangées sur un épi.",
+				"es": "Cereal cuyos granos crecen en filas en una mazorca.",
+				"en": "Cereal with kernels that grow in rows on a cob."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "maíz",
+						"en": "corn"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ajoute du maïs à la salade.",
+					"es": "Añado maíz a la ensalada.",
+					"en": "I add corn to the salad.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous faisons griller des épis de maïs.",
+					"es": "Asamos mazorcas de maíz.",
+					"en": "We grill corn on the cob.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "farine",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "farine",
+			"gender": "f",
+			"article": "la",
+			"plural": "farines",
+			"translations": {
+				"es": "harina",
+				"en": "flour"
+			},
+			"definitions": {
+				"fr": "Poudre obtenue en moulant des grains, par exemple du blé.",
+				"es": "Polvo que se obtiene al moler granos como el trigo.",
+				"en": "Powder made by grinding grain such as wheat."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "harina",
+						"en": "flour"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il faut deux cents grammes de farine.",
+					"es": "Se necesitan doscientos gramos de harina.",
+					"en": "We need two hundred grams of flour.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je mélange la farine et les œufs.",
+					"es": "Mezclo la harina y los huevos.",
+					"en": "I mix the flour and eggs.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "miel",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "miel",
+			"gender": "m",
+			"article": "le",
+			"plural": "miels",
+			"translations": {
+				"es": "miel",
+				"en": "honey"
+			},
+			"definitions": {
+				"fr": "Aliment sucré produit par les abeilles.",
+				"es": "Alimento dulce producido por las abejas.",
+				"en": "Sweet food made by bees."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "miel",
+						"en": "honey"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets du miel dans mon thé.",
+					"es": "Pongo miel en el té.",
+					"en": "I put honey in my tea.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce miel vient du village voisin.",
+					"es": "Esta miel viene del pueblo vecino.",
+					"en": "This honey comes from the next village.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "champignon",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "champignon",
+			"gender": "m",
+			"article": "le",
+			"plural": "champignons",
+			"translations": {
+				"es": "seta",
+				"en": "mushroom"
+			},
+			"definitions": {
+				"fr": "Aliment souvent formé d'un pied et d'un chapeau.",
+				"es": "Alimento que suele tener un pie y un sombrero.",
+				"en": "Food that often has a stalk and a cap."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "seta",
+						"en": "mushroom"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prépare une omelette aux champignons.",
+					"es": "Preparo una tortilla de setas.",
+					"en": "I'm making a mushroom omelette.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les champignons sont déjà cuits.",
+					"es": "Las setas ya están cocinadas.",
+					"en": "The mushrooms are already cooked.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lentille",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "lentille",
+			"gender": "f",
+			"article": "la",
+			"plural": "lentilles",
+			"translations": {
+				"es": "lenteja",
+				"en": "lentil"
+			},
+			"definitions": {
+				"fr": "Petite graine plate et ronde que l'on mange cuite.",
+				"es": "Semilla pequeña, plana y redonda que se come cocida.",
+				"en": "Small flat round seed eaten cooked."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lenteja",
+						"en": "lentil"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prépare une soupe de lentilles.",
+					"es": "Preparo una sopa de lentejas.",
+					"en": "I'm making lentil soup.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les lentilles sont encore dures.",
+					"es": "Las lentejas todavía están duras.",
+					"en": "The lentils are still hard.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "abricot",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "abricot",
+			"gender": "m",
+			"article": "l'",
+			"plural": "abricots",
+			"translations": {
+				"es": "albaricoque",
+				"en": "apricot"
+			},
+			"definitions": {
+				"fr": "Petit fruit orange à noyau et à peau douce.",
+				"es": "Fruta pequeña de color naranja con hueso y piel suave.",
+				"en": "Small orange fruit with a stone and soft skin."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "albaricoque",
+						"en": "apricot"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je coupe un abricot en deux.",
+					"es": "Corto un albaricoque por la mitad.",
+					"en": "I cut an apricot in half.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle achète des abricots secs.",
+					"es": "Compra albaricoques secos.",
+					"en": "She buys dried apricots.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "prune",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "prune",
+			"gender": "f",
+			"article": "la",
+			"plural": "prunes",
+			"translations": {
+				"es": "ciruela",
+				"en": "plum"
+			},
+			"definitions": {
+				"fr": "Fruit à noyau à peau lisse, souvent violette.",
+				"es": "Fruta con hueso y piel lisa, a menudo morada.",
+				"en": "Fruit with a stone and smooth skin that is often purple."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ciruela",
+						"en": "plum"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cette prune est très juteuse.",
+					"es": "Esta ciruela es muy jugosa.",
+					"en": "This plum is very juicy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous faisons une tarte aux prunes.",
+					"es": "Hacemos una tarta de ciruelas.",
+					"en": "We're making a plum tart.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cerise",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "cerise",
+			"gender": "f",
+			"article": "la",
+			"plural": "cerises",
+			"translations": {
+				"es": "cereza",
+				"en": "cherry"
+			},
+			"definitions": {
+				"fr": "Petit fruit rond à noyau, souvent rouge.",
+				"es": "Fruta pequeña y redonda con hueso, generalmente roja.",
+				"en": "Small round fruit with a stone, usually red."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cereza",
+						"en": "cherry"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je retire le noyau de la cerise.",
+					"es": "Quito el hueso de la cereza.",
+					"en": "I remove the stone from the cherry.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les cerises sont mûres en juin ici.",
+					"es": "Aquí las cerezas maduran en junio.",
+					"en": "Cherries ripen here in June.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "framboise",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "framboise",
+			"gender": "f",
+			"article": "la",
+			"plural": "framboises",
+			"translations": {
+				"es": "frambuesa",
+				"en": "raspberry"
+			},
+			"definitions": {
+				"fr": "Petit fruit fragile souvent rose ou rouge, composé de petites boules.",
+				"es": "Fruta delicada, generalmente rosa o roja, formada por pequeñas bolitas.",
+				"en": "Delicate fruit made up of small rounded parts, usually pink or red."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "frambuesa",
+						"en": "raspberry"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets des framboises dans mon yaourt.",
+					"es": "Pongo frambuesas en el yogur.",
+					"en": "I put raspberries in my yogurt.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu veux une glace à la framboise ?",
+					"es": "¿Quieres un helado de frambuesa?",
+					"en": "Would you like raspberry ice cream?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ananas",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "ananas",
+			"gender": "m",
+			"article": "l'",
+			"plural": "ananas",
+			"translations": {
+				"es": "piña",
+				"en": "pineapple"
+			},
+			"definitions": {
+				"fr": "Fruit tropical à chair jaune avec des feuilles au sommet.",
+				"es": "Fruta tropical de pulpa amarilla con hojas en la parte superior.",
+				"en": "Tropical fruit with yellow flesh and leaves on top."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "piña",
+						"en": "pineapple"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je coupe l'ananas en morceaux.",
+					"es": "Corto la piña en trozos.",
+					"en": "I cut the pineapple into pieces.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un jus d'ananas, s'il vous plaît.",
+					"es": "Un jugo de piña, por favor.",
+					"en": "A pineapple juice, please.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pasteque",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "pastèque",
+			"gender": "f",
+			"article": "la",
+			"plural": "pastèques",
+			"translations": {
+				"es": "sandía",
+				"en": "watermelon"
+			},
+			"definitions": {
+				"fr": "Gros fruit à peau verte et à chair très juteuse, souvent rouge.",
+				"es": "Fruta grande de piel verde y pulpa muy jugosa, generalmente roja.",
+				"en": "Large fruit with green skin and juicy flesh that is usually red."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sandía",
+						"en": "watermelon"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "On partage une tranche de pastèque ?",
+					"es": "¿Compartimos una rebanada de sandía?",
+					"en": "Shall we share a slice of watermelon?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "En été, je mange souvent de la pastèque.",
+					"es": "En verano como sandía a menudo.",
+					"en": "I often eat watermelon in summer.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chou",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "chou",
+			"gender": "m",
+			"article": "le",
+			"plural": "choux",
+			"translations": {
+				"es": "col",
+				"en": "cabbage"
+			},
+			"definitions": {
+				"fr": "Légume dont les feuilles forment souvent une boule serrée.",
+				"es": "Verdura cuyas hojas suelen formar una bola compacta.",
+				"en": "Vegetable whose leaves often form a tight round head."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "col",
+						"en": "cabbage"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je coupe le chou en fines lamelles.",
+					"es": "Corto la col en tiras finas.",
+					"en": "I cut the cabbage into thin strips.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La soupe au chou est prête.",
+					"es": "La sopa de col está lista.",
+					"en": "The cabbage soup is ready.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chou-fleur",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "chou-fleur",
+			"gender": "m",
+			"article": "le",
+			"plural": "choux-fleurs",
+			"translations": {
+				"es": "coliflor",
+				"en": "cauliflower"
+			},
+			"definitions": {
+				"fr": "Variété de chou dont on mange la partie centrale, souvent blanche.",
+				"es": "Variedad de col de la que se come la parte central, generalmente blanca.",
+				"en": "Type of cabbage grown for its usually white head."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "coliflor",
+						"en": "cauliflower"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je fais cuire le chou-fleur à la vapeur.",
+					"es": "Cocino la coliflor al vapor.",
+					"en": "I steam the cauliflower.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons acheté deux choux-fleurs.",
+					"es": "Compramos dos coliflores.",
+					"en": "We bought two cauliflowers.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "brocoli",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "brocoli",
+			"gender": "m",
+			"article": "le",
+			"plural": "brocolis",
+			"translations": {
+				"es": "brócoli",
+				"en": "broccoli"
+			},
+			"definitions": {
+				"fr": "Légume vert dont on mange les petits bouquets et la tige.",
+				"es": "Verdura verde de la que se comen los ramilletes y el tallo.",
+				"en": "Green vegetable with edible florets and a stalk."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "brócoli",
+						"en": "broccoli"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je coupe le brocoli en petits bouquets.",
+					"es": "Corto el brócoli en ramilletes pequeños.",
+					"en": "I cut the broccoli into small florets.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu préfères le brocoli ou le chou-fleur ?",
+					"es": "¿Prefieres el brócoli o la coliflor?",
+					"en": "Do you prefer broccoli or cauliflower?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "epinards",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "épinards",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "espinacas",
+				"en": "spinach"
+			},
+			"definitions": {
+				"fr": "Feuilles vertes que l'on mange crues ou cuites.",
+				"es": "Hojas verdes que se comen crudas o cocidas.",
+				"en": "Green leaves eaten raw or cooked."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "espinacas",
+						"en": "spinach"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ajoute des épinards à la soupe.",
+					"es": "Añado espinacas a la sopa.",
+					"en": "I add spinach to the soup.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les épinards sont dans le réfrigérateur.",
+					"es": "Las espinacas están en el refrigerador.",
+					"en": "The spinach is in the refrigerator.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "courgette",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "courgette",
+			"gender": "f",
+			"article": "la",
+			"plural": "courgettes",
+			"translations": {
+				"es": "calabacín",
+				"en": "courgette"
+			},
+			"definitions": {
+				"fr": "Petite courge souvent longue et verte à chair claire.",
+				"es": "Calabaza pequeña, generalmente alargada y verde, de pulpa clara.",
+				"en": "Small squash, usually long and green with pale flesh."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "calabacín",
+						"en": "courgette"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je râpe une courgette.",
+					"es": "Rallo un calabacín.",
+					"en": "I grate a courgette.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces courgettes viennent de notre jardin.",
+					"es": "Estos calabacines son de nuestro jardín.",
+					"en": "These courgettes come from our garden.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "aubergine",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "aubergine",
+			"gender": "f",
+			"article": "l'",
+			"plural": "aubergines",
+			"translations": {
+				"es": "berenjena",
+				"en": "aubergine"
+			},
+			"definitions": {
+				"fr": "Légume à peau souvent violette et à chair claire.",
+				"es": "Verdura de piel generalmente morada y pulpa clara.",
+				"en": "Vegetable with pale flesh and usually purple skin."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "berenjena",
+						"en": "aubergine"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je fais griller des tranches d'aubergine.",
+					"es": "Aso rodajas de berenjena.",
+					"en": "I grill slices of aubergine.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il reste une aubergine dans le panier.",
+					"es": "Queda una berenjena en la cesta.",
+					"en": "There's one aubergine left in the basket.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pois-chiche",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "pois chiche",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "pois chiches"
+			},
+			"translations": {
+				"es": "garbanzo",
+				"en": "chickpea"
+			},
+			"definitions": {
+				"fr": "Graine ronde et souvent beige que l'on mange cuite.",
+				"es": "Semilla redonda y generalmente beige que se come cocida.",
+				"en": "Round, usually beige seed eaten cooked."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "garbanzo",
+						"en": "chickpea"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ajoute des pois chiches à la salade.",
+					"es": "Añado garbanzos a la ensalada.",
+					"en": "I add chickpeas to the salad.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On fait du houmous avec des pois chiches.",
+					"es": "El hummus se hace con garbanzos.",
+					"en": "We make hummus with chickpeas.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "avoine",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "avoine",
+			"gender": "f",
+			"article": "l'",
+			"plural": "avoines",
+			"translations": {
+				"es": "avena",
+				"en": "oats"
+			},
+			"definitions": {
+				"fr": "Céréale que l'on mange souvent en flocons.",
+				"es": "Cereal que se suele comer en copos.",
+				"en": "Cereal grain often eaten as flakes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "avena",
+						"en": "oats"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mange des flocons d'avoine le matin.",
+					"es": "Como copos de avena por la mañana.",
+					"en": "I eat rolled oats in the morning.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces biscuits sont à l'avoine.",
+					"es": "Estas galletas son de avena.",
+					"en": "These biscuits are made with oats.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "noix",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "noix",
+			"gender": "f",
+			"article": "la",
+			"plural": "noix",
+			"translations": {
+				"es": "nuez",
+				"en": "walnut"
+			},
+			"definitions": {
+				"fr": "Fruit du noyer protégé par une coque dure.",
+				"es": "Fruto del nogal protegido por una cáscara dura.",
+				"en": "Fruit of the walnut tree with a hard shell."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "nuez",
+						"en": "walnut"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je casse une noix.",
+					"es": "Abro una nuez.",
+					"en": "I crack a walnut.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a des noix dans ce gâteau.",
+					"es": "Hay nueces en este pastel.",
+					"en": "There are walnuts in this cake.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "amande",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "amande",
+			"gender": "f",
+			"article": "l'",
+			"plural": "amandes",
+			"translations": {
+				"es": "almendra",
+				"en": "almond"
+			},
+			"definitions": {
+				"fr": "Graine comestible du fruit de l'amandier.",
+				"es": "Semilla comestible del fruto del almendro.",
+				"en": "Edible seed of the fruit of the almond tree."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "almendra",
+						"en": "almond"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'achète un sachet d'amandes.",
+					"es": "Compro una bolsa de almendras.",
+					"en": "I buy a bag of almonds.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle prépare une tarte aux amandes.",
+					"es": "Prepara una tarta de almendras.",
+					"en": "She's making an almond tart.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "vinaigre",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "vinaigre",
+			"gender": "m",
+			"article": "le",
+			"plural": "vinaigres",
+			"translations": {
+				"es": "vinagre",
+				"en": "vinegar"
+			},
+			"definitions": {
+				"fr": "Liquide acide qui sert à assaisonner les plats.",
+				"es": "Líquido ácido que se usa para condimentar platos.",
+				"en": "Sour liquid used to season food."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "vinagre",
+						"en": "vinegar"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mélange du vinaigre et de l'huile.",
+					"es": "Mezclo vinagre y aceite.",
+					"en": "I mix vinegar and oil.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a trop de vinaigre dans la salade.",
+					"es": "Hay demasiado vinagre en la ensalada.",
+					"en": "There's too much vinegar in the salad.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "moutarde",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "moutarde",
+			"gender": "f",
+			"article": "la",
+			"plural": "moutardes",
+			"translations": {
+				"es": "mostaza",
+				"en": "mustard"
+			},
+			"definitions": {
+				"fr": "Condiment souvent jaune et piquant fait avec des graines de moutarde.",
+				"es": "Condimento generalmente amarillo y picante elaborado con semillas de mostaza.",
+				"en": "Often yellow and spicy condiment made from mustard seeds."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mostaza",
+						"en": "mustard"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tu veux de la moutarde dans ton sandwich ?",
+					"es": "¿Quieres mostaza en tu sándwich?",
+					"en": "Do you want mustard in your sandwich?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La sauce à la moutarde est douce.",
+					"es": "La salsa de mostaza es suave.",
+					"en": "The mustard sauce is mild.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dinde",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "dinde",
+			"gender": "f",
+			"article": "la",
+			"plural": "dindes",
+			"translations": {
+				"es": "carne de pavo",
+				"en": "turkey"
+			},
+			"definitions": {
+				"fr": "Viande d'une grande volaille appelée dinde.",
+				"es": "Carne de un ave grande llamada pavo.",
+				"en": "Meat from a large bird called a turkey."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "carne de pavo",
+						"en": "turkey"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prends un sandwich à la dinde.",
+					"es": "Pido un sándwich de pavo.",
+					"en": "I'll have a turkey sandwich.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous mangeons de la dinde avec du riz.",
+					"es": "Comemos pavo con arroz.",
+					"en": "We eat turkey with rice.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "agneau",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "agneau",
+			"gender": "m",
+			"article": "l'",
+			"plural": "agneaux",
+			"translations": {
+				"es": "carne de cordero",
+				"en": "lamb"
+			},
+			"definitions": {
+				"fr": "Viande d'un jeune mouton.",
+				"es": "Carne de una oveja joven.",
+				"en": "Meat from a young sheep."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "carne de cordero",
+						"en": "lamb"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le restaurant propose de l'agneau rôti.",
+					"es": "El restaurante ofrece cordero asado.",
+					"en": "The restaurant serves roast lamb.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je voudrais deux côtelettes d'agneau.",
+					"es": "Quisiera dos chuletas de cordero.",
+					"en": "I'd like two lamb chops.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "thon",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "thon",
+			"gender": "m",
+			"article": "le",
+			"plural": "thons",
+			"translations": {
+				"es": "atún",
+				"en": "tuna"
+			},
+			"definitions": {
+				"fr": "Chair d'un grand poisson de mer souvent vendue en conserve.",
+				"es": "Carne de un pez marino grande que suele venderse en conserva.",
+				"en": "Flesh of a large sea fish often sold in tins."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "atún",
+						"en": "tuna"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ouvre une boîte de thon.",
+					"es": "Abro una lata de atún.",
+					"en": "I open a tin of tuna.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle prépare une salade au thon.",
+					"es": "Prepara una ensalada de atún.",
+					"en": "She's making a tuna salad.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "saumon",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "saumon",
+			"gender": "m",
+			"article": "le",
+			"plural": "saumons",
+			"translations": {
+				"es": "salmón",
+				"en": "salmon"
+			},
+			"definitions": {
+				"fr": "Poisson à chair rose ou orangée que l'on mange frais ou fumé.",
+				"es": "Pescado de carne rosada o anaranjada que se come fresco o ahumado.",
+				"en": "Fish with pink or orange flesh eaten fresh or smoked."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "salmón",
+						"en": "salmon"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous faisons cuire le saumon au four.",
+					"es": "Cocinamos el salmón al horno.",
+					"en": "We bake the salmon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu aimes le saumon fumé ?",
+					"es": "¿Te gusta el salmón ahumado?",
+					"en": "Do you like smoked salmon?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "crevette",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "crevette",
+			"gender": "f",
+			"article": "la",
+			"plural": "crevettes",
+			"translations": {
+				"es": "camarón",
+				"en": "shrimp"
+			},
+			"definitions": {
+				"fr": "Petit crustacé au corps courbé que l'on mange souvent sans sa carapace.",
+				"es": "Crustáceo pequeño de cuerpo curvo que suele comerse sin cáscara.",
+				"en": "Small curved shellfish usually eaten without its shell."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "camarón",
+						"en": "shrimp"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je décortique une crevette.",
+					"es": "Pelo un camarón.",
+					"en": "I peel a shrimp.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce riz contient des crevettes.",
+					"es": "Este arroz lleva camarones.",
+					"en": "This rice contains shrimp.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "moule",
+			"type": "noun",
+			"level": "a2",
+			"theme": "food",
+			"status": "draft",
+			"word": "moule",
+			"gender": "f",
+			"article": "la",
+			"plural": "moules",
+			"translations": {
+				"es": "mejillón",
+				"en": "mussel"
+			},
+			"definitions": {
+				"fr": "Mollusque comestible dans une coquille sombre et allongée.",
+				"es": "Molusco comestible de concha oscura y alargada.",
+				"en": "Edible shellfish in a long dark shell."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mejillón",
+						"en": "mussel"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous commandons des moules avec des frites.",
+					"es": "Pedimos mejillones con papas fritas.",
+					"en": "We order mussels with chips.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette moule est encore fermée.",
+					"es": "Este mejillón sigue cerrado.",
+					"en": "This mussel is still closed.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
