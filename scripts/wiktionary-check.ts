@@ -248,16 +248,19 @@ function checkAdjective(ctx: Context, e: Extract<Entry, { type: 'adjective' }>, 
 
 function checkVerb(ctx: Context, e: Extract<Entry, { type: 'verb' }>, mk: Make): FieldResult[] {
 	const out: FieldResult[] = [];
+	// Check the verb itself for expressions such as "avoir besoin de".
+	const infinitive = e.word.replace(/^s(?:e |['’])/, '');
+	const lemma = infinitive.includes(' ') ? infinitive.split(' ')[0] : e.word;
 	// The lemma page is read only to learn which inflection templates exist (reported when not understood).
-	lemmaSections(ctx, e, e.word, ['verbe'], () => false);
+	lemmaSections(ctx, e, lemma, ['verbe'], () => false);
 
-	out.push(mk('participle', e.participle, reverseCheck(ctx, e.word, e.participle, { kind: 'participle' }, 'the past participle')));
+	out.push(mk('participle', e.participle, reverseCheck(ctx, lemma, e.participle, { kind: 'participle' }, 'the past participle')));
 
-	const conj = ctx.store.get(conjugationTitle(e.word));
+	const conj = ctx.store.get(conjugationTitle(lemma));
 	if (!conj) {
 		out.push(mk('auxiliary', e.auxiliary, { status: 'unverified', message: NOT_LOADED }));
 	} else if (!conj.exists) {
-		out.push(mk('auxiliary', e.auxiliary, { status: 'unverified', message: `no conjugation page for "${e.word}"` }));
+		out.push(mk('auxiliary', e.auxiliary, { status: 'unverified', message: `no conjugation page for "${lemma}"` }));
 	} else {
 		const found = conj.text ? P.detectAuxiliary(conj.text) : null;
 		if (!found) {
@@ -277,7 +280,7 @@ function checkVerb(ctx: Context, e: Extract<Entry, { type: 'verb' }>, mk: Make):
 
 	for (const person of P.PERSONS) {
 		const form = e.present[person];
-		out.push(mk(`present.${person}`, form, reverseCheck(ctx, e.word, form, { kind: 'present', person }, `the present (${person})`)));
+		out.push(mk(`present.${person}`, form, reverseCheck(ctx, lemma, form, { kind: 'present', person }, `the present (${person})`)));
 	}
 	return out;
 }

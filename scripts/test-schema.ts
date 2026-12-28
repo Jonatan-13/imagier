@@ -1,3 +1,5 @@
+import { deepStrictEqual } from 'node:assert';
+import { present, passeCompose, futurProche } from '../src/lib/conjugation';
 import { readFileSync } from 'node:fs';
 import { entrySchema } from '../src/lib/schema/vocab';
 import { creditSchema, toolSchema } from '../src/lib/schema/credits';
@@ -84,6 +86,18 @@ const all: [string, Check, unknown, boolean][] = [
 	...creditCases.map(([n, v, p]): [string, Check, unknown, boolean] => [`credits: ${n}`, creditSchema, v, p]),
 	...toolCases.map(([n, v, p]): [string, Check, unknown, boolean] => [`tools: ${n}`, toolSchema, v, p])
 ];
+
+const actions = JSON.parse(readFileSync('content/vocab/actions.json', 'utf8')).entries;
+for (const [id, ...expected] of [
+	['avoir-besoin-de', 'ai besoin de', 'ai eu besoin de', 'vais avoir besoin de'],
+	['faire-du-velo', 'fais du vélo', 'ai fait du vélo', 'vais faire du vélo'],
+	['se-souvenir-de', 'me souviens de', 'me suis souvenu(e) de', 'vais me souvenir de'],
+	['se-lever', 'me lève', 'me suis levé(e)', 'vais me lever']
+]) {
+	const verb = entrySchema.parse(actions.find((e: { id: string }) => e.id === id));
+	if (verb.type !== 'verb') throw new Error(id);
+	deepStrictEqual([present, passeCompose, futurProche].map(fn => fn(verb)[0].form), expected, id);
+}
 
 let bad = 0;
 for (const [name, schema, value, shouldPass] of all) {

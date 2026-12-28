@@ -1,4 +1,4 @@
-import type { Verb } from '$lib/schema/vocab';
+import type { Verb } from './schema/vocab';
 
 export interface Row {
 	/** "je", "tu", "il / elle"… (with elision applied if needed) */
@@ -32,9 +32,20 @@ function withReflexive(v: Verb, i: number, form: string): string {
 		: pronoun + ' ' + form;
 }
 
+function bareInfinitive(v: Verb): string {
+	return v.reflexive ? v.word.replace(/^s(?:e |['’])/, '') : v.word;
+}
+
+// Keep the complement of expressions such as "faire du vélo" after the inflected verb.
+function complement(v: Verb): string {
+	const infinitive = bareInfinitive(v);
+	const space = infinitive.indexOf(' ');
+	return space < 0 ? '' : infinitive.slice(space);
+}
+
 /** Present tense: stored in the JSON. */
 export function present(v: Verb): Row[] {
-	return KEYS.map((k, i) => row(i, withReflexive(v, i, v.present[k])));
+	return KEYS.map((k, i) => row(i, withReflexive(v, i, v.present[k]) + complement(v)));
 }
 
 /** Passé composé: built from the auxiliary and the participle. With "être" the agreement is indicated. */
@@ -45,12 +56,12 @@ export function passeCompose(v: Verb): Row[] {
 		if (v.auxiliary === 'être') {
 			participle += i >= 3 && participle.endsWith('s') ? (' / ' + participle + (i === 4 ? 'e(s)' : 'es')) : i >= 3 ? (i === 4 ? '(e)(s)' : '(e)s') : '(e)';
 		}
-		return row(i, withReflexive(v, i, `${a} ${participle}`));
+		return row(i, withReflexive(v, i, `${a} ${participle}`) + complement(v));
 	});
 }
 
 /** Futur proche: built from "aller" in the present + infinitive. */
 export function futurProche(v: Verb): Row[] {
-	const infinitive = v.reflexive ? v.word.replace(/^s(?:e |['’])/, '') : v.word;
+	const infinitive = bareInfinitive(v);
 	return ALLER.map((a, i) => row(i, a + ' ' + withReflexive(v, i, infinitive)));
 }

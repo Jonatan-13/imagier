@@ -3524,14 +3524,11 @@
 		},
 		{
 			"id": "avoir-besoin-de",
-			"type": "phrase",
+			"type": "verb",
 			"level": "a1",
 			"theme": "actions",
 			"status": "draft",
 			"word": "avoir besoin de",
-			"grammar": {
-				"kind": "fixed"
-			},
 			"translations": {
 				"es": "necesitar",
 				"en": "to need"
@@ -3566,7 +3563,18 @@
 					"source": "ai",
 					"status": "draft"
 				}
-			]
+			],
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "eu",
+			"present": {
+				"je": "ai",
+				"tu": "as",
+				"il": "a",
+				"nous": "avons",
+				"vous": "avez",
+				"ils": "ont"
+			}
 		},
 		{
 			"id": "penser",
@@ -3840,14 +3848,11 @@
 		},
 		{
 			"id": "faire-du-velo",
-			"type": "phrase",
+			"type": "verb",
 			"level": "a1",
 			"theme": "actions",
 			"status": "draft",
 			"word": "faire du vélo",
-			"grammar": {
-				"kind": "fixed"
-			},
 			"translations": {
 				"es": "andar en bicicleta",
 				"en": "to ride a bicycle"
@@ -3882,7 +3887,18 @@
 					"source": "ai",
 					"status": "draft"
 				}
-			]
+			],
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "fait",
+			"present": {
+				"je": "fais",
+				"tu": "fais",
+				"il": "fait",
+				"nous": "faisons",
+				"vous": "faites",
+				"ils": "font"
+			}
 		},
 		{
 			"id": "envoyer",
@@ -5728,14 +5744,11 @@
 		},
 		{
 			"id": "se-souvenir-de",
-			"type": "phrase",
+			"type": "verb",
 			"level": "a2",
 			"theme": "actions",
 			"status": "draft",
 			"word": "se souvenir de",
-			"grammar": {
-				"kind": "fixed"
-			},
 			"translations": {
 				"es": "acordarse de",
 				"en": "to remember"
@@ -5770,7 +5783,19 @@
 					"source": "ai",
 					"status": "draft"
 				}
-			]
+			],
+			"group": 3,
+			"reflexive": true,
+			"auxiliary": "être",
+			"participle": "souvenu",
+			"present": {
+				"je": "souviens",
+				"tu": "souviens",
+				"il": "souvient",
+				"nous": "souvenons",
+				"vous": "souvenez",
+				"ils": "souviennent"
+			}
 		},
 		{
 			"id": "oublier",
