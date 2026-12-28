@@ -257,7 +257,7 @@
 		{
 			"id": "voisin",
 			"type": "noun",
-			"level": "a2",
+			"level": "a1",
 			"theme": "people",
 			"status": "draft",
 			"word": "voisin",
@@ -308,7 +308,7 @@
 		{
 			"id": "medecin",
 			"type": "noun",
-			"level": "a2",
+			"level": "a1",
 			"theme": "people",
 			"status": "draft",
 			"word": "médecin",

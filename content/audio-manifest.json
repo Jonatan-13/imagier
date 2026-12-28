@@ -612,6 +612,18 @@
 			"vetements.ex2": {
 				"text": "Ces vêtements sont propres.",
 				"hash": "0c94f05cd110ab7d"
+			},
+			"lunettes-de-soleil": {
+				"text": "les lunettes de soleil",
+				"hash": "779ad9f7509c70a8"
+			},
+			"lunettes-de-soleil.ex1": {
+				"text": "Je mets mes lunettes de soleil.",
+				"hash": "e6e502e68a579bf7"
+			},
+			"lunettes-de-soleil.ex2": {
+				"text": "Elle a perdu ses lunettes de soleil.",
+				"hash": "f2649010496c2952"
 			}
 		},
 		"colors": {
@@ -1129,18 +1141,6 @@
 				"text": "Il n'y a pas de lumière dans la chambre.",
 				"hash": "58896ec9d44238ff"
 			},
-			"lunettes-de-soleil": {
-				"text": "les lunettes de soleil",
-				"hash": "779ad9f7509c70a8"
-			},
-			"lunettes-de-soleil.ex1": {
-				"text": "Je mets mes lunettes de soleil.",
-				"hash": "e6e502e68a579bf7"
-			},
-			"lunettes-de-soleil.ex2": {
-				"text": "Elle a perdu ses lunettes de soleil.",
-				"hash": "f2649010496c2952"
-			},
 			"mur": {
 				"text": "le mur",
 				"hash": "dcf6bd066fef355f"
@@ -1425,18 +1425,6 @@
 				"text": "L'école commence à huit heures.",
 				"hash": "172db7dfaf2bce4d"
 			},
-			"gare": {
-				"text": "la gare",
-				"hash": "94b6a54f699463bd"
-			},
-			"gare.ex1": {
-				"text": "Le train arrive à la gare à midi.",
-				"hash": "c72cd885ca7a4688"
-			},
-			"gare.ex2": {
-				"text": "Je t'attends devant la gare.",
-				"hash": "4d6669bf818c4a92"
-			},
 			"hopital": {
 				"text": "l'hôpital",
 				"hash": "e6cd598d81e08600"
@@ -1582,6 +1570,20 @@
 			"vent.ex2": {
 				"text": "Le vent bouge les feuilles.",
 				"hash": "376d222615d1ffc9"
+			}
+		},
+		"transport": {
+			"gare": {
+				"text": "la gare",
+				"hash": "94b6a54f699463bd"
+			},
+			"gare.ex1": {
+				"text": "Le train arrive à la gare à midi.",
+				"hash": "c72cd885ca7a4688"
+			},
+			"gare.ex2": {
+				"text": "Je t'attends devant la gare.",
+				"hash": "4d6669bf818c4a92"
 			}
 		}
 	}

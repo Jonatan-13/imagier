@@ -233,52 +233,6 @@
 			]
 		},
 		{
-			"id": "gare",
-			"type": "noun",
-			"level": "a1",
-			"theme": "places",
-			"status": "draft",
-			"word": "gare",
-			"gender": "f",
-			"article": "la",
-			"plural": "gares",
-			"translations": {
-				"es": "estación de tren",
-				"en": "train station"
-			},
-			"definitions": {
-				"fr": "Lieu où on prend le train.",
-				"es": "Lugar donde se toma el tren.",
-				"en": "A place where you catch the train."
-			},
-			"synonyms": [],
-			"antonyms": [],
-			"images": [
-				{
-					"alt": {
-						"es": "Una estación de tren con un tren en el andén",
-						"en": "A train station with a train at the platform"
-					}
-				}
-			],
-			"examples": [
-				{
-					"fr": "Le train arrive à la gare à midi.",
-					"es": "El tren llega a la estación al mediodía.",
-					"en": "The train arrives at the station at noon.",
-					"source": "ai",
-					"status": "draft"
-				},
-				{
-					"fr": "Je t'attends devant la gare.",
-					"es": "Te espero delante de la estación.",
-					"en": "I'll wait for you in front of the station.",
-					"source": "ai",
-					"status": "draft"
-				}
-			]
-		},
-		{
 			"id": "boulangerie",
 			"type": "noun",
 			"level": "a1",
@@ -327,7 +281,7 @@
 		{
 			"id": "hopital",
 			"type": "noun",
-			"level": "a2",
+			"level": "a1",
 			"theme": "places",
 			"status": "draft",
 			"word": "hôpital",

@@ -3,7 +3,8 @@ import { entrySchema } from '../src/lib/schema/vocab';
 import { creditSchema, toolSchema } from '../src/lib/schema/credits';
 
 const base = JSON.parse(readFileSync('content/vocab/animals.json', 'utf8')).entries[0];
-const phraseBase = JSON.parse(readFileSync('content/vocab/objects.json', 'utf8')).entries[0];
+const phraseBase = JSON.parse(readFileSync('content/vocab/clothing.json', 'utf8')).entries
+	.find((entry: { id: string }) => entry.id === 'lunettes-de-soleil');
 
 const fixed = {
 	...phraseBase,

@@ -2255,6 +2255,104 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "prochain",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "prochain",
+			"forms": {
+				"m": "prochain",
+				"f": "prochaine",
+				"mp": "prochains",
+				"fp": "prochaines"
+			},
+			"translations": {
+				"es": "próximo",
+				"en": "next"
+			},
+			"definitions": {
+				"fr": "Qui vient juste après.",
+				"es": "Que viene inmediatamente después.",
+				"en": "Coming immediately after."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "próximo",
+						"en": "next"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je pars lundi prochain.",
+					"es": "Me voy el próximo lunes.",
+					"en": "I leave next Monday.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On se voit la semaine prochaine.",
+					"es": "Nos vemos la próxima semana.",
+					"en": "See you next week.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dernier",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "dernier",
+			"forms": {
+				"m": "dernier",
+				"f": "dernière",
+				"mp": "derniers",
+				"fp": "dernières"
+			},
+			"translations": {
+				"es": "pasado",
+				"en": "last"
+			},
+			"definitions": {
+				"fr": "Qui précède la période actuelle.",
+				"es": "Que precede al período actual.",
+				"en": "Immediately before the current period."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pasado",
+						"en": "last"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il a plu lundi dernier.",
+					"es": "Llovió el lunes pasado.",
+					"en": "It rained last Monday.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je suis arrivé la semaine dernière.",
+					"es": "Llegué la semana pasada.",
+					"en": "I arrived last week.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }

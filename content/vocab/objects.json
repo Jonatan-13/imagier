@@ -2,55 +2,6 @@
 	"theme": "objects",
 	"entries": [
 		{
-			"id": "lunettes-de-soleil",
-			"type": "phrase",
-			"level": "a2",
-			"theme": "objects",
-			"status": "draft",
-			"word": "lunettes de soleil",
-			"grammar": {
-				"kind": "nounPhrase",
-				"gender": "f",
-				"number": "plural",
-				"article": "les"
-			},
-			"translations": {
-				"es": "gafas de sol",
-				"en": "sunglasses"
-			},
-			"definitions": {
-				"fr": "Lunettes foncées qu'on porte quand il y a beaucoup de soleil.",
-				"es": "Gafas oscuras que se usan cuando hay mucho sol.",
-				"en": "Dark glasses worn when it is very sunny."
-			},
-			"synonyms": [],
-			"antonyms": [],
-			"images": [
-				{
-					"alt": {
-						"es": "Unas gafas de sol sobre una mesa",
-						"en": "Sunglasses on a table"
-					}
-				}
-			],
-			"examples": [
-				{
-					"fr": "Je mets mes lunettes de soleil.",
-					"es": "Me pongo las gafas de sol.",
-					"en": "I put on my sunglasses.",
-					"source": "ai",
-					"status": "draft"
-				},
-				{
-					"fr": "Elle a perdu ses lunettes de soleil.",
-					"es": "Ella perdió sus gafas de sol.",
-					"en": "She lost her sunglasses.",
-					"source": "ai",
-					"status": "draft"
-				}
-			]
-		},
-		{
 			"id": "table",
 			"type": "noun",
 			"level": "a1",
@@ -329,7 +280,7 @@
 		{
 			"id": "parapluie",
 			"type": "noun",
-			"level": "a2",
+			"level": "a1",
 			"theme": "objects",
 			"status": "draft",
 			"word": "parapluie",
@@ -467,7 +418,7 @@
 		{
 			"id": "lumiere",
 			"type": "noun",
-			"level": "a2",
+			"level": "a1",
 			"theme": "objects",
 			"status": "draft",
 			"word": "lumière",
@@ -1065,7 +1016,7 @@
 		{
 			"id": "argent",
 			"type": "noun",
-			"level": "a2",
+			"level": "a1",
 			"theme": "objects",
 			"status": "draft",
 			"word": "argent",
