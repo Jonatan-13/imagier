@@ -1981,6 +1981,1032 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "collier",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "collier",
+			"gender": "m",
+			"article": "le",
+			"plural": "colliers",
+			"translations": {
+				"es": "collar",
+				"en": "necklace"
+			},
+			"definitions": {
+				"fr": "Bijou que l'on porte autour du cou.",
+				"es": "Joya que se lleva alrededor del cuello.",
+				"en": "Piece of jewellery worn around the neck."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "collar",
+						"en": "necklace"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle porte un collier de perles.",
+					"es": "Lleva un collar de perlas.",
+					"en": "She's wearing a pearl necklace.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu peux m'aider à fermer mon collier ?",
+					"es": "¿Me ayudas a abrocharme el collar?",
+					"en": "Can you help me fasten my necklace?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bague",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "bague",
+			"gender": "f",
+			"article": "la",
+			"plural": "bagues",
+			"translations": {
+				"es": "anillo",
+				"en": "ring"
+			},
+			"definitions": {
+				"fr": "Bijou en forme d'anneau que l'on porte au doigt.",
+				"es": "Joya circular que se lleva en un dedo.",
+				"en": "Circular piece of jewellery worn on a finger."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "anillo",
+						"en": "ring"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cette bague est trop grande pour moi.",
+					"es": "Este anillo me queda grande.",
+					"en": "This ring is too big for me.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai retrouvé ma bague sous le lit.",
+					"es": "Encontré mi anillo debajo de la cama.",
+					"en": "I found my ring under the bed.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bracelet",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "bracelet",
+			"gender": "m",
+			"article": "le",
+			"plural": "bracelets",
+			"translations": {
+				"es": "pulsera",
+				"en": "bracelet"
+			},
+			"definitions": {
+				"fr": "Bijou que l'on porte autour du poignet.",
+				"es": "Joya que se lleva en la muñeca.",
+				"en": "Piece of jewellery worn around the wrist."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pulsera",
+						"en": "bracelet"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon frère m'a offert un bracelet en argent.",
+					"es": "Mi hermano me regaló una pulsera de plata.",
+					"en": "My brother gave me a silver bracelet.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je porte ce bracelet au poignet gauche.",
+					"es": "Llevo esta pulsera en la muñeca izquierda.",
+					"en": "I wear this bracelet on my left wrist.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "boucles-d-oreilles",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "boucles d'oreilles",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "pendientes",
+				"en": "earrings"
+			},
+			"definitions": {
+				"fr": "Bijoux que l'on porte aux oreilles.",
+				"es": "Joyas que se llevan en las orejas.",
+				"en": "Jewellery worn on the ears."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pendientes",
+						"en": "earrings"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'aime tes boucles d'oreilles.",
+					"es": "Me gustan tus pendientes.",
+					"en": "I like your earrings.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces boucles d'oreilles vont bien avec ta robe.",
+					"es": "Estos pendientes combinan bien con tu vestido.",
+					"en": "These earrings go well with your dress.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "impermeable",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "imperméable",
+			"gender": "m",
+			"article": "l'",
+			"plural": "imperméables",
+			"translations": {
+				"es": "impermeable",
+				"en": "raincoat"
+			},
+			"definitions": {
+				"fr": "Manteau qui protège de la pluie.",
+				"es": "Abrigo que protege de la lluvia.",
+				"en": "Coat that keeps rain out."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "impermeable",
+						"en": "raincoat"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets mon imperméable avant de sortir.",
+					"es": "Me pongo el impermeable antes de salir.",
+					"en": "I put on my raincoat before going out.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Son imperméable jaune a une capuche.",
+					"es": "Su impermeable amarillo tiene capucha.",
+					"en": "His yellow raincoat has a hood.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "peignoir",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "peignoir",
+			"gender": "m",
+			"article": "le",
+			"plural": "peignoirs",
+			"translations": {
+				"es": "bata de baño",
+				"en": "dressing gown"
+			},
+			"definitions": {
+				"fr": "Vêtement ample qui se ferme avec une ceinture et se porte souvent après le bain.",
+				"es": "Prenda holgada que se ata con un cinturón y suele usarse después del baño.",
+				"en": "Loose robe tied with a belt, often worn after a bath."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bata de baño",
+						"en": "dressing gown"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'enfile mon peignoir après la douche.",
+					"es": "Me pongo la bata después de la ducha.",
+					"en": "I put on my dressing gown after my shower.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un peignoir est accroché derrière la porte.",
+					"es": "Hay una bata colgada detrás de la puerta.",
+					"en": "A dressing gown hangs behind the door.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "gilet-de-costume",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "gilet de costume",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "gilets de costume"
+			},
+			"translations": {
+				"es": "chaleco de traje",
+				"en": "waistcoat"
+			},
+			"definitions": {
+				"fr": "Vêtement sans manches qui se porte sur une chemise sous la veste d'un costume.",
+				"es": "Prenda sin mangas que se lleva sobre la camisa y debajo de la chaqueta del traje.",
+				"en": "Sleeveless garment worn over a shirt under a suit jacket."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "chaleco de traje",
+						"en": "waistcoat"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il boutonne son gilet de costume.",
+					"es": "Se abrocha el chaleco del traje.",
+					"en": "He buttons up his waistcoat.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce gilet de costume est de la même couleur que la veste.",
+					"es": "Este chaleco de traje es del mismo color que la chaqueta.",
+					"en": "This waistcoat is the same colour as the jacket.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "collants",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "collants",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "medias",
+				"en": "tights"
+			},
+			"definitions": {
+				"fr": "Vêtement élastique qui couvre les jambes et les pieds jusqu'à la taille.",
+				"es": "Prenda elástica que cubre desde los pies hasta la cintura.",
+				"en": "Stretchy clothing covering the feet and legs up to the waist."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "medias",
+						"en": "tights"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle porte des collants noirs sous sa jupe.",
+					"es": "Lleva medias negras debajo de la falda.",
+					"en": "She wears black tights under her skirt.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes collants sont troués au genou.",
+					"es": "Mis medias tienen un agujero en la rodilla.",
+					"en": "My tights have a hole at the knee.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "legging",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "legging",
+			"gender": "m",
+			"article": "le",
+			"plural": "leggings",
+			"translations": {
+				"es": "mallas",
+				"en": "leggings"
+			},
+			"definitions": {
+				"fr": "Pantalon souple et très près du corps qui laisse les pieds libres.",
+				"es": "Pantalón elástico muy ajustado que deja los pies libres.",
+				"en": "Stretchy close-fitting trousers that leave the feet uncovered."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mallas",
+						"en": "leggings"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je porte un legging pour faire du sport.",
+					"es": "Llevo mallas para hacer deporte.",
+					"en": "I wear leggings to exercise.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce legging a une petite poche.",
+					"es": "Estas mallas tienen un bolsillo pequeño.",
+					"en": "These leggings have a small pocket.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "salopette",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "salopette",
+			"gender": "f",
+			"article": "la",
+			"plural": "salopettes",
+			"translations": {
+				"es": "peto",
+				"en": "overalls"
+			},
+			"definitions": {
+				"fr": "Pantalon avec une partie qui couvre la poitrine et deux bretelles.",
+				"es": "Pantalón con una pieza que cubre el pecho y dos tirantes.",
+				"en": "Trousers with a bib and two shoulder straps."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "peto",
+						"en": "overalls"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle porte une salopette en jean.",
+					"es": "Lleva un peto vaquero.",
+					"en": "She's wearing denim overalls.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je règle les bretelles de ma salopette.",
+					"es": "Ajusto los tirantes de mi peto.",
+					"en": "I adjust the straps of my overalls.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tablier",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "tablier",
+			"gender": "m",
+			"article": "le",
+			"plural": "tabliers",
+			"translations": {
+				"es": "delantal",
+				"en": "apron"
+			},
+			"definitions": {
+				"fr": "Vêtement que l'on met devant soi pour protéger ses habits.",
+				"es": "Prenda que se lleva por delante para proteger la ropa.",
+				"en": "Garment worn over the front of clothes to keep them clean."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "delantal",
+						"en": "apron"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets un tablier pour cuisiner.",
+					"es": "Me pongo un delantal para cocinar.",
+					"en": "I put on an apron to cook.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le tablier du boulanger est couvert de farine.",
+					"es": "El delantal del panadero está cubierto de harina.",
+					"en": "The baker's apron is covered in flour.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poche",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "poche",
+			"gender": "f",
+			"article": "la",
+			"plural": "poches",
+			"translations": {
+				"es": "bolsillo",
+				"en": "pocket"
+			},
+			"definitions": {
+				"fr": "Petite partie cousue dans un vêtement pour y ranger des objets.",
+				"es": "Parte cosida a una prenda para guardar objetos pequeños.",
+				"en": "Small compartment sewn into clothing to hold things."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bolsillo",
+						"en": "pocket"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes clés sont dans ma poche.",
+					"es": "Mis llaves están en mi bolsillo.",
+					"en": "My keys are in my pocket.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette robe a deux grandes poches.",
+					"es": "Este vestido tiene dos bolsillos grandes.",
+					"en": "This dress has two large pockets.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "manche",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "manche",
+			"gender": "f",
+			"article": "la",
+			"plural": "manches",
+			"translations": {
+				"es": "manga",
+				"en": "sleeve"
+			},
+			"definitions": {
+				"fr": "Partie d'un vêtement qui couvre le bras ou une partie du bras.",
+				"es": "Parte de una prenda que cubre todo el brazo o parte de él.",
+				"en": "Part of a garment that covers some or all of the arm."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "manga",
+						"en": "sleeve"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je remonte mes manches pour faire la vaisselle.",
+					"es": "Me subo las mangas para lavar los platos.",
+					"en": "I roll up my sleeves to wash the dishes.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La manche droite est trop longue.",
+					"es": "La manga derecha es demasiado larga.",
+					"en": "The right sleeve is too long.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "capuche",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "capuche",
+			"gender": "f",
+			"article": "la",
+			"plural": "capuches",
+			"translations": {
+				"es": "capucha",
+				"en": "hood"
+			},
+			"definitions": {
+				"fr": "Partie d'un vêtement que l'on peut rabattre sur la tête.",
+				"es": "Parte de una prenda que se coloca sobre la cabeza.",
+				"en": "Part of a garment that can be pulled over the head."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "capucha",
+						"en": "hood"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il pleut, je mets ma capuche.",
+					"es": "Llueve, me pongo la capucha.",
+					"en": "It's raining, so I put my hood up.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La capuche de cette veste est amovible.",
+					"es": "La capucha de esta chaqueta se puede quitar.",
+					"en": "The hood on this jacket is removable.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fermeture-eclair",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "fermeture éclair",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "la",
+				"plural": "fermetures éclair"
+			},
+			"translations": {
+				"es": "cremallera",
+				"en": "zip"
+			},
+			"definitions": {
+				"fr": "Système qui ferme un vêtement en réunissant deux rangées de dents.",
+				"es": "Cierre que une dos filas de dientes en una prenda.",
+				"en": "Fastener that joins two rows of teeth on a garment."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cremallera",
+						"en": "zip"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La fermeture éclair de mon pantalon est cassée.",
+					"es": "La cremallera de mi pantalón está rota.",
+					"en": "The zip on my trousers is broken.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je remonte la fermeture éclair de ma veste.",
+					"es": "Subo la cremallera de mi chaqueta.",
+					"en": "I pull up the zip on my jacket.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bouton",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "bouton",
+			"gender": "m",
+			"article": "le",
+			"plural": "boutons",
+			"translations": {
+				"es": "botón",
+				"en": "button"
+			},
+			"definitions": {
+				"fr": "Petite pièce qui passe dans une boutonnière pour fermer un vêtement.",
+				"es": "Pieza pequeña que se pasa por un ojal para cerrar una prenda.",
+				"en": "Small piece that fits through a buttonhole to fasten clothing."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "botón",
+						"en": "button"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il manque un bouton à ma chemise.",
+					"es": "A mi camisa le falta un botón.",
+					"en": "My shirt is missing a button.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je recouds un bouton sur mon manteau.",
+					"es": "Vuelvo a coser un botón en mi abrigo.",
+					"en": "I sew a button back onto my coat.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lacet",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "lacet",
+			"gender": "m",
+			"article": "le",
+			"plural": "lacets",
+			"translations": {
+				"es": "cordón de zapato",
+				"en": "shoelace"
+			},
+			"definitions": {
+				"fr": "Cordon que l'on noue pour serrer une chaussure.",
+				"es": "Cordón que se ata para ajustar un zapato.",
+				"en": "Cord tied to tighten a shoe."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cordón de zapato",
+						"en": "shoelace"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ton lacet est défait.",
+					"es": "Tienes el cordón desatado.",
+					"en": "Your shoelace is untied.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon fils apprend à faire ses lacets.",
+					"es": "Mi hijo aprende a atarse los cordones.",
+					"en": "My son is learning to tie his shoelaces.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tissu",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "tissu",
+			"gender": "m",
+			"article": "le",
+			"plural": "tissus",
+			"translations": {
+				"es": "tela",
+				"en": "fabric"
+			},
+			"definitions": {
+				"fr": "Matière textile faite de fils entrecroisés.",
+				"es": "Material textil formado por hilos entrecruzados.",
+				"en": "Textile material made of interwoven threads."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tela",
+						"en": "fabric"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je choisis un tissu pour ma jupe.",
+					"es": "Elijo una tela para mi falda.",
+					"en": "I choose a fabric for my skirt.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il faut deux mètres de tissu.",
+					"es": "Se necesitan dos metros de tela.",
+					"en": "We need two metres of fabric.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "coton",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "coton",
+			"gender": "m",
+			"article": "le",
+			"plural": "cotons",
+			"translations": {
+				"es": "algodón",
+				"en": "cotton"
+			},
+			"definitions": {
+				"fr": "Fibre végétale du cotonnier et tissu fait avec cette fibre.",
+				"es": "Fibra vegetal del algodonero y tela hecha con ella.",
+				"en": "Plant fibre from the cotton plant and fabric made from it."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "algodón",
+						"en": "cotton"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce tee-shirt est en coton.",
+					"es": "Esta camiseta es de algodón.",
+					"en": "This T-shirt is made of cotton.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je préfère le coton en été.",
+					"es": "Prefiero el algodón en verano.",
+					"en": "I prefer cotton in summer.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "laine",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "laine",
+			"gender": "f",
+			"article": "la",
+			"plural": "laines",
+			"translations": {
+				"es": "lana",
+				"en": "wool"
+			},
+			"definitions": {
+				"fr": "Fibre issue du pelage du mouton ou d'autres animaux.",
+				"es": "Fibra que se obtiene del pelo de la oveja u otros animales.",
+				"en": "Fibre from the coat of sheep or other animals."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lana",
+						"en": "wool"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma grand-mère tricote une écharpe en laine.",
+					"es": "Mi abuela teje una bufanda de lana.",
+					"en": "My grandmother is knitting a wool scarf.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce pull contient de la laine.",
+					"es": "Este suéter contiene lana.",
+					"en": "This sweater contains wool.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "soie",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "soie",
+			"gender": "f",
+			"article": "la",
+			"plural": "soies",
+			"translations": {
+				"es": "seda",
+				"en": "silk"
+			},
+			"definitions": {
+				"fr": "Fibre produite par le ver à soie et tissu fin que l'on en fait.",
+				"es": "Fibra producida por el gusano de seda y tela fina elaborada con ella.",
+				"en": "Fibre produced by silkworms and the fine fabric made from it."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "seda",
+						"en": "silk"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle porte un foulard en soie.",
+					"es": "Lleva un pañuelo de seda.",
+					"en": "She's wearing a silk scarf.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La soie est douce au toucher.",
+					"es": "La seda es suave al tacto.",
+					"en": "Silk feels soft to the touch.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cuir",
+			"type": "noun",
+			"level": "a2",
+			"theme": "clothing",
+			"status": "draft",
+			"word": "cuir",
+			"gender": "m",
+			"article": "le",
+			"plural": "cuirs",
+			"translations": {
+				"es": "cuero",
+				"en": "leather"
+			},
+			"definitions": {
+				"fr": "Matière obtenue en traitant la peau d'un animal pour fabriquer des objets ou des vêtements.",
+				"es": "Material obtenido al tratar la piel de un animal para fabricar objetos o prendas.",
+				"en": "Material made by treating animal skin to make goods or clothing."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuero",
+						"en": "leather"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ces bottes sont en cuir.",
+					"es": "Estas botas son de cuero.",
+					"en": "These boots are made of leather.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le cuir de ce sac est très souple.",
+					"es": "El cuero de este bolso es muy flexible.",
+					"en": "The leather on this bag is very soft.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
