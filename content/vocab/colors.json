@@ -540,6 +540,55 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "couleur-beige",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "beige",
+			"forms": {
+				"m": "beige",
+				"f": "beige",
+				"mp": "beiges",
+				"fp": "beiges"
+			},
+			"translations": {
+				"es": "beige",
+				"en": "beige"
+			},
+			"definitions": {
+				"fr": "D'une couleur claire entre le blanc et le brun.",
+				"es": "De un color claro entre el blanco y el marrón.",
+				"en": "Of a pale colour between white and brown."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "beige",
+						"en": "beige"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon manteau est beige.",
+					"es": "Mi abrigo es beige.",
+					"en": "My coat is beige.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle porte des chaussures beiges.",
+					"es": "Lleva zapatos beige.",
+					"en": "She's wearing beige shoes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
