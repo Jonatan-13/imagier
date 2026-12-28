@@ -34,14 +34,14 @@
 					"fr": "J'ai un frère.",
 					"es": "Tengo un hermano.",
 					"en": "I have one brother.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il y a un chat dans le jardin.",
 					"es": "Hay un gato en el jardín.",
 					"en": "There is one cat in the garden.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -78,14 +78,14 @@
 					"fr": "J'ai deux sœurs.",
 					"es": "Tengo dos hermanas.",
 					"en": "I have two sisters.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il est deux heures.",
 					"es": "Son las dos.",
 					"en": "It's two o'clock.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -122,14 +122,14 @@
 					"fr": "Nous sommes trois.",
 					"es": "Somos tres.",
 					"en": "There are three of us.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il y a trois pommes sur la table.",
 					"es": "Hay tres manzanas sobre la mesa.",
 					"en": "There are three apples on the table.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -166,14 +166,14 @@
 					"fr": "La voiture a quatre roues.",
 					"es": "El coche tiene cuatro ruedas.",
 					"en": "The car has four wheels.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Je viens à quatre heures.",
 					"es": "Vengo a las cuatro.",
 					"en": "I'm coming at four o'clock.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -210,14 +210,14 @@
 					"fr": "Il y a cinq élèves dans la classe.",
 					"es": "Hay cinco alumnos en la clase.",
 					"en": "There are five pupils in the class.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "J'ai cinq euros.",
 					"es": "Tengo cinco euros.",
 					"en": "I have five euros.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -254,14 +254,14 @@
 					"fr": "Il est six heures du matin.",
 					"es": "Son las seis de la mañana.",
 					"en": "It's six in the morning.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Elle a six ans.",
 					"es": "Ella tiene seis años.",
 					"en": "She is six years old.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -298,14 +298,14 @@
 					"fr": "La semaine a sept jours.",
 					"es": "La semana tiene siete días.",
 					"en": "There are seven days in a week.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Je me lève à sept heures.",
 					"es": "Me levanto a las siete.",
 					"en": "I get up at seven o'clock.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -342,14 +342,14 @@
 					"fr": "Nous partons à huit heures.",
 					"es": "Salimos a las ocho.",
 					"en": "We're leaving at eight o'clock.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Mon fils a huit ans.",
 					"es": "Mi hijo tiene ocho años.",
 					"en": "My son is eight years old.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -386,14 +386,14 @@
 					"fr": "Il a neuf ans.",
 					"es": "Él tiene nueve años.",
 					"en": "He is nine years old.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Le magasin ouvre à neuf heures.",
 					"es": "La tienda abre a las nueve.",
 					"en": "The shop opens at nine o'clock.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -430,14 +430,14 @@
 					"fr": "J'ai dix doigts.",
 					"es": "Tengo diez dedos.",
 					"en": "I have ten fingers.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il y a dix personnes à la fête.",
 					"es": "Hay diez personas en la fiesta.",
 					"en": "There are ten people at the party.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]

@@ -2244,14 +2244,14 @@
 					"fr": "Bonne nuit !",
 					"es": "¡Buenas noches!",
 					"en": "Good night!",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "La nuit, il fait froid.",
 					"es": "De noche hace frío.",
 					"en": "It's cold at night.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]

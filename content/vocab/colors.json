@@ -39,14 +39,14 @@
 					"fr": "La pomme est rouge.",
 					"es": "La manzana es roja.",
 					"en": "The apple is red.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "J'aime la voiture rouge.",
 					"es": "Me gusta el coche rojo.",
 					"en": "I like the red car.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -88,14 +88,14 @@
 					"fr": "Le chat est blanc.",
 					"es": "El gato es blanco.",
 					"en": "The cat is white.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "La neige est blanche.",
 					"es": "La nieve es blanca.",
 					"en": "The snow is white.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -137,14 +137,14 @@
 					"fr": "Mon café est noir.",
 					"es": "Mi café es negro.",
 					"en": "My coffee is black.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "J'ai une petite robe noire.",
 					"es": "Tengo un vestidito negro.",
 					"en": "I have a little black dress.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -186,14 +186,14 @@
 					"fr": "Le ciel est bleu.",
 					"es": "El cielo es azul.",
 					"en": "The sky is blue.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il a les yeux bleus.",
 					"es": "Tiene los ojos azules.",
 					"en": "He has blue eyes.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -235,14 +235,14 @@
 					"fr": "L'herbe est verte.",
 					"es": "El pasto es verde.",
 					"en": "The grass is green.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Je mange une pomme verte.",
 					"es": "Como una manzana verde.",
 					"en": "I'm eating a green apple.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -284,14 +284,14 @@
 					"fr": "Le soleil est jaune.",
 					"es": "El sol es amarillo.",
 					"en": "The sun is yellow.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Elle porte un imperméable jaune.",
 					"es": "Ella lleva un impermeable amarillo.",
 					"en": "She's wearing a yellow raincoat.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -333,14 +333,14 @@
 					"fr": "La fleur est rose.",
 					"es": "La flor es rosa.",
 					"en": "The flower is pink.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Elle a une robe rose.",
 					"es": "Ella tiene un vestido rosa.",
 					"en": "She has a pink dress.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -382,14 +382,14 @@
 					"fr": "Il porte une chemise violette.",
 					"es": "Lleva una camisa violeta.",
 					"en": "He's wearing a purple shirt.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Les raisins sont violets.",
 					"es": "Las uvas son moradas.",
 					"en": "The grapes are purple.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -431,14 +431,14 @@
 					"fr": "Mes chaussures sont marron.",
 					"es": "Mis zapatos son marrones.",
 					"en": "My shoes are brown.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il a les yeux marron.",
 					"es": "Tiene los ojos marrones.",
 					"en": "He has brown eyes.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -480,14 +480,14 @@
 					"fr": "Ma voiture est orange.",
 					"es": "Mi coche es naranja.",
 					"en": "My car is orange.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Elle porte une écharpe orange.",
 					"es": "Ella lleva una bufanda naranja.",
 					"en": "She's wearing an orange scarf.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -529,14 +529,14 @@
 					"fr": "Le ciel est gris aujourd'hui.",
 					"es": "El cielo está gris hoy.",
 					"en": "The sky is gray today.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il porte un costume gris.",
 					"es": "Lleva un traje gris.",
 					"en": "He's wearing a gray suit.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]

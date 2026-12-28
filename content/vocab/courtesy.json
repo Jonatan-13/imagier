@@ -36,14 +36,14 @@
 					"fr": "Merci beaucoup pour ton aide.",
 					"es": "Muchas gracias por tu ayuda.",
 					"en": "Thank you very much for your help.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Merci, c'est très gentil.",
 					"es": "Gracias, es muy amable.",
 					"en": "Thank you, that's very kind.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -82,14 +82,14 @@
 					"fr": "Un café, s'il vous plaît.",
 					"es": "Un café, por favor.",
 					"en": "A coffee, please.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Pouvez-vous m'aider, s'il vous plaît ?",
 					"es": "¿Puede ayudarme, por favor?",
 					"en": "Could you help me, please?",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -128,14 +128,14 @@
 					"fr": "Merci pour le livre ! — De rien.",
 					"es": "¡Gracias por el libro! — De nada.",
 					"en": "Thanks for the book! — You're welcome.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "De rien, c'est un plaisir.",
 					"es": "De nada, es un placer.",
 					"en": "You're welcome. It's a pleasure.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -174,14 +174,14 @@
 					"fr": "Bonjour, comment allez-vous ?",
 					"es": "Buenos días, ¿cómo está usted?",
 					"en": "Hello, how are you?",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Bonjour madame, je voudrais du pain.",
 					"es": "Buenas, señora, quisiera pan.",
 					"en": "Good morning, ma'am. I'd like some bread.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -220,14 +220,14 @@
 					"fr": "Tu peux m'aider ? — Avec plaisir !",
 					"es": "¿Puedes ayudarme? — ¡Con gusto!",
 					"en": "Can you help me? — Gladly!",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Je viendrai avec plaisir à ta fête.",
 					"es": "Iré con gusto a tu fiesta.",
 					"en": "I'll be happy to come to your party.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]

@@ -358,14 +358,14 @@
 					"fr": "Ma chambre est au premier étage.",
 					"es": "Mi habitación está en el primer piso.",
 					"en": "My bedroom is one floor up.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il range sa chambre.",
 					"es": "Él ordena su habitación.",
 					"en": "He tidies his bedroom.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]

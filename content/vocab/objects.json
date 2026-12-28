@@ -403,14 +403,14 @@
 					"fr": "As-tu un stylo, s'il te plaît ?",
 					"es": "¿Tienes un bolígrafo, por favor?",
 					"en": "Do you have a pen, please?",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Mon stylo est bleu.",
 					"es": "Mi bolígrafo es azul.",
 					"en": "My pen is blue.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -449,14 +449,14 @@
 					"fr": "Allume la lumière, s'il te plaît.",
 					"es": "Enciende la luz, por favor.",
 					"en": "Turn on the light, please.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il n'y a pas de lumière dans la chambre.",
 					"es": "No hay luz en la habitación.",
 					"en": "There's no light in the room.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -495,14 +495,14 @@
 					"fr": "Il y a une pomme dans l'assiette.",
 					"es": "Hay una manzana en el plato.",
 					"en": "There's an apple on the plate.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "L'assiette est sur la table.",
 					"es": "El plato está sobre la mesa.",
 					"en": "The plate is on the table.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -541,14 +541,14 @@
 					"fr": "Je voudrais un verre de jus.",
 					"es": "Quisiera un vaso de jugo.",
 					"en": "I'd like a glass of juice.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Le verre est plein.",
 					"es": "El vaso está lleno.",
 					"en": "The glass is full.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -587,14 +587,14 @@
 					"fr": "Nous regardons la télé sur le canapé.",
 					"es": "Vemos la tele en el sofá.",
 					"en": "We watch TV on the sofa.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Le canapé est très confortable.",
 					"es": "El sofá es muy cómodo.",
 					"en": "The sofa is very comfortable.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -633,14 +633,14 @@
 					"fr": "Le téléviseur est dans le salon.",
 					"es": "El televisor está en la sala.",
 					"en": "The TV is in the living room.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Éteins le téléviseur, s'il te plaît.",
 					"es": "Apaga el televisor, por favor.",
 					"en": "Turn off the TV, please.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -679,14 +679,14 @@
 					"fr": "Le sol est propre.",
 					"es": "El piso está limpio.",
 					"en": "The floor is clean.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il y a un tapis sur le sol.",
 					"es": "Hay una alfombra en el piso.",
 					"en": "There's a rug on the floor.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -725,14 +725,14 @@
 					"fr": "Il y a une lampe au plafond.",
 					"es": "Hay una lámpara en el techo.",
 					"en": "There's a light on the ceiling.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Le plafond est blanc.",
 					"es": "El techo es blanco.",
 					"en": "The ceiling is white.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -771,14 +771,14 @@
 					"fr": "Il y a un tableau sur le mur.",
 					"es": "Hay un cuadro en la pared.",
 					"en": "There's a picture on the wall.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Le mur est blanc.",
 					"es": "La pared es blanca.",
 					"en": "The wall is white.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -817,14 +817,14 @@
 					"fr": "Ouvre la fenêtre, s'il te plaît.",
 					"es": "Abre la ventana, por favor.",
 					"en": "Open the window, please.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Je regarde par la fenêtre.",
 					"es": "Miro por la ventana.",
 					"en": "I look out the window.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -863,14 +863,14 @@
 					"fr": "Je suis dans mon lit.",
 					"es": "Estoy en mi cama.",
 					"en": "I'm in my bed.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Le lit est très confortable.",
 					"es": "La cama es muy cómoda.",
 					"en": "The bed is very comfortable.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -909,14 +909,14 @@
 					"fr": "Écris avec un crayon.",
 					"es": "Escribe con un lápiz.",
 					"en": "Write with a pencil.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "J'ai besoin d'un crayon et d'une gomme.",
 					"es": "Necesito un lápiz y un borrador.",
 					"en": "I need a pencil and an eraser.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -955,14 +955,14 @@
 					"fr": "Peux-tu me prêter ta gomme ?",
 					"es": "¿Me prestas tu borrador?",
 					"en": "Can you lend me your eraser?",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "J'efface avec une gomme.",
 					"es": "Borro con un borrador.",
 					"en": "I erase it with an eraser.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -1001,14 +1001,14 @@
 					"fr": "Mon ordinateur est neuf.",
 					"es": "Mi computador es nuevo.",
 					"en": "My computer is new.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Elle travaille sur son ordinateur.",
 					"es": "Ella trabaja en su computador.",
 					"en": "She works on her computer.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -1047,7 +1047,7 @@
 					"fr": "Je n'ai pas d'argent.",
 					"es": "No tengo plata.",
 					"en": "I don't have any money.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
@@ -1093,14 +1093,14 @@
 					"fr": "Mon téléphone portable est sur la table.",
 					"es": "Mi celular está sobre la mesa.",
 					"en": "My mobile phone is on the table.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Elle utilise son téléphone portable.",
 					"es": "Ella usa su celular.",
 					"en": "She uses her mobile phone.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]

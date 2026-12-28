@@ -39,14 +39,14 @@
 					"fr": "Je ne trouve pas mes lunettes.",
 					"es": "No encuentro mis gafas.",
 					"en": "I can't find my glasses.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il porte des lunettes rondes.",
 					"es": "Lleva gafas redondas.",
 					"en": "He wears round glasses.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -88,14 +88,14 @@
 					"fr": "Je range mes vêtements dans l'armoire.",
 					"es": "Guardo mi ropa en el armario.",
 					"en": "I put my clothes away in the wardrobe.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Ces vêtements sont propres.",
 					"es": "Esta ropa está limpia.",
 					"en": "These clothes are clean.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -134,14 +134,14 @@
 					"fr": "Il porte un t-shirt blanc.",
 					"es": "Lleva una camiseta blanca.",
 					"en": "He's wearing a white T-shirt.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "J'aime ce t-shirt.",
 					"es": "Me gusta esta camiseta.",
 					"en": "I like this T-shirt.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -180,14 +180,14 @@
 					"fr": "Il met une chemise bleue.",
 					"es": "Se pone una camisa azul.",
 					"en": "He puts on a blue shirt.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Cette chemise est trop petite.",
 					"es": "Esta camisa es muy pequeña.",
 					"en": "This shirt is too small.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -226,14 +226,14 @@
 					"fr": "Mets ta veste, il fait froid.",
 					"es": "Ponte la chaqueta, hace frío.",
 					"en": "Put on your jacket; it's cold.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "J'ai oublié ma veste.",
 					"es": "Olvidé mi chaqueta.",
 					"en": "I forgot my jacket.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -272,14 +272,14 @@
 					"fr": "Elle porte une robe longue.",
 					"es": "Ella lleva un vestido largo.",
 					"en": "She's wearing a long dress.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Cette robe est très jolie.",
 					"es": "Este vestido es muy bonito.",
 					"en": "This dress is very pretty.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -318,14 +318,14 @@
 					"fr": "Elle porte une jupe courte.",
 					"es": "Ella lleva una falda corta.",
 					"en": "She's wearing a short skirt.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Cette jupe est bleue.",
 					"es": "Esta falda es azul.",
 					"en": "This skirt is blue.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -364,14 +364,14 @@
 					"fr": "Mon père porte un costume au travail.",
 					"es": "Mi papá usa traje en el trabajo.",
 					"en": "My father wears a suit to work.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Ce costume est élégant.",
 					"es": "Este traje es elegante.",
 					"en": "This suit is elegant.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -410,14 +410,14 @@
 					"fr": "Je mets mon pyjama le soir.",
 					"es": "Me pongo el pijama por la noche.",
 					"en": "I put on my pajamas in the evening.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Le pyjama est très doux.",
 					"es": "El pijama es muy suave.",
 					"en": "The pajamas are very soft.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -456,14 +456,14 @@
 					"fr": "Je porte un pantalon noir.",
 					"es": "Llevo un pantalón negro.",
 					"en": "I'm wearing black trousers.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Ce pantalon est trop long.",
 					"es": "Este pantalón es muy largo.",
 					"en": "These trousers are too long.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -505,14 +505,14 @@
 					"fr": "Je mets mes chaussettes.",
 					"es": "Me pongo los calcetines.",
 					"en": "I put on my socks.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Où sont mes chaussettes ?",
 					"es": "¿Dónde están mis calcetines?",
 					"en": "Where are my socks?",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -554,14 +554,14 @@
 					"fr": "Il met des bottes quand il pleut.",
 					"es": "Se pone botas cuando llueve.",
 					"en": "He puts on boots when it rains.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Mes bottes sont dans l'entrée.",
 					"es": "Mis botas están en la entrada.",
 					"en": "My boots are in the entryway.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -603,14 +603,14 @@
 					"fr": "J'ai besoin de nouvelles chaussures.",
 					"es": "Necesito zapatos nuevos.",
 					"en": "I need new shoes.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Enlève tes chaussures, s'il te plaît.",
 					"es": "Quítate los zapatos, por favor.",
 					"en": "Take off your shoes, please.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -649,14 +649,14 @@
 					"fr": "Il met un caleçon propre.",
 					"es": "Se pone un calzoncillo limpio.",
 					"en": "He puts on a clean pair of boxers.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Ce caleçon est trop petit.",
 					"es": "Este calzoncillo es muy pequeño.",
 					"en": "These boxers are too small.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -698,14 +698,14 @@
 					"fr": "Je range mes sous-vêtements dans le tiroir.",
 					"es": "Guardo mi ropa interior en el cajón.",
 					"en": "I put my underwear away in the drawer.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Elle achète des sous-vêtements en coton.",
 					"es": "Ella compra ropa interior de algodón.",
 					"en": "She buys cotton underwear.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -747,14 +747,14 @@
 					"fr": "Elle porte des talons hauts.",
 					"es": "Ella lleva tacones altos.",
 					"en": "She wears high heels.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Ces talons sont trop hauts.",
 					"es": "Estos tacones son muy altos.",
 					"en": "These heels are too high.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
@@ -800,14 +800,14 @@
 					"fr": "Il porte un bonnet en hiver.",
 					"es": "Usa gorro en invierno.",
 					"en": "He wears a beanie in winter.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Mon bonnet est gris.",
 					"es": "Mi gorro es gris.",
 					"en": "My beanie is gray.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -846,14 +846,14 @@
 					"fr": "Il porte un chapeau noir.",
 					"es": "Lleva un sombrero negro.",
 					"en": "He's wearing a black hat.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Le chapeau est sur la table.",
 					"es": "El sombrero está sobre la mesa.",
 					"en": "The hat is on the table.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -892,14 +892,14 @@
 					"fr": "Mets ton écharpe, il fait froid.",
 					"es": "Ponte la bufanda, hace frío.",
 					"en": "Put on your scarf; it's cold.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Cette écharpe est très douce.",
 					"es": "Esta bufanda es muy suave.",
 					"en": "This scarf is very soft.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -938,14 +938,14 @@
 					"fr": "Mon père porte une cravate.",
 					"es": "Mi papá lleva corbata.",
 					"en": "My father wears a tie.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Cette cravate est bleue.",
 					"es": "Esta corbata es azul.",
 					"en": "This tie is blue.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -984,14 +984,14 @@
 					"fr": "Elle achète un soutien-gorge.",
 					"es": "Ella compra un brasier.",
 					"en": "She's buying a bra.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Ce soutien-gorge est noir.",
 					"es": "Este brasier es negro.",
 					"en": "This bra is black.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -1033,14 +1033,14 @@
 					"fr": "Mets tes gants, il fait froid.",
 					"es": "Ponte los guantes, hace frío.",
 					"en": "Put on your gloves; it's cold.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "J'ai perdu mes gants.",
 					"es": "Perdí mis guantes.",
 					"en": "I lost my gloves.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -1079,14 +1079,14 @@
 					"fr": "Il met une ceinture noire.",
 					"es": "Se pone un cinturón negro.",
 					"en": "He puts on a black belt.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Cette ceinture est trop petite.",
 					"es": "Este cinturón es muy pequeño.",
 					"en": "This belt is too small.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -1125,14 +1125,14 @@
 					"fr": "Il porte une casquette rouge.",
 					"es": "Lleva una gorra roja.",
 					"en": "He's wearing a red cap.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Ma casquette est sur la chaise.",
 					"es": "Mi gorra está sobre la silla.",
 					"en": "My cap is on the chair.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
