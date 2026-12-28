@@ -789,6 +789,561 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "brouillard",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "brouillard",
+			"gender": "m",
+			"article": "le",
+			"plural": "brouillards",
+			"translations": {
+				"es": "niebla",
+				"en": "fog"
+			},
+			"definitions": {
+				"fr": "Ensemble de fines gouttes d'eau dans l'air près du sol qui limite la visibilité.",
+				"es": "Conjunto de gotas diminutas de agua en el aire cerca del suelo que reduce la visibilidad.",
+				"en": "Tiny water droplets in the air near the ground that make it hard to see."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "niebla",
+						"en": "fog"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a du brouillard ce matin.",
+					"es": "Hay niebla esta mañana.",
+					"en": "It's foggy this morning.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le brouillard cache le sommet de la colline.",
+					"es": "La niebla oculta la cima de la colina.",
+					"en": "The fog hides the top of the hill.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tempete",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "tempête",
+			"gender": "f",
+			"article": "la",
+			"plural": "tempêtes",
+			"translations": {
+				"es": "tormenta",
+				"en": "storm"
+			},
+			"definitions": {
+				"fr": "Épisode de mauvais temps avec des vents très forts.",
+				"es": "Episodio de mal tiempo con vientos muy fuertes.",
+				"en": "Period of bad weather with very strong winds."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tormenta",
+						"en": "storm"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La tempête a cassé des branches.",
+					"es": "La tormenta rompió varias ramas.",
+					"en": "The storm broke several branches.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Après la tempête, la mer est calme.",
+					"es": "Después de la tormenta el mar está tranquilo.",
+					"en": "The sea is calm after the storm.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tonnerre",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "tonnerre",
+			"gender": "m",
+			"article": "le",
+			"plural": "tonnerres",
+			"translations": {
+				"es": "trueno",
+				"en": "thunder"
+			},
+			"definitions": {
+				"fr": "Bruit produit par la foudre pendant un orage.",
+				"es": "Ruido que produce un rayo durante una tormenta.",
+				"en": "Sound made by lightning during a storm."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "trueno",
+						"en": "thunder"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tu entends le tonnerre ?",
+					"es": "¿Oyes los truenos?",
+					"en": "Can you hear the thunder?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un coup de tonnerre m'a réveillée.",
+					"es": "Me despertó un trueno.",
+					"en": "A clap of thunder woke me up.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "eclair",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "éclair",
+			"gender": "m",
+			"article": "l'",
+			"plural": "éclairs",
+			"translations": {
+				"es": "relámpago",
+				"en": "lightning"
+			},
+			"definitions": {
+				"fr": "Lumière vive et très brève qui traverse le ciel pendant un orage.",
+				"es": "Destello intenso y breve que cruza el cielo durante una tormenta.",
+				"en": "Bright flash of light in the sky during a storm."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "relámpago",
+						"en": "lightning"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un éclair illumine le jardin.",
+					"es": "Un relámpago ilumina el jardín.",
+					"en": "A flash of lightning lights up the garden.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On voit les éclairs avant d'entendre le tonnerre.",
+					"es": "Vemos los relámpagos antes de oír los truenos.",
+					"en": "We see lightning before we hear thunder.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "grele",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "grêle",
+			"gender": "f",
+			"article": "la",
+			"plural": "grêles",
+			"translations": {
+				"es": "granizo",
+				"en": "hail"
+			},
+			"definitions": {
+				"fr": "Petits morceaux de glace qui tombent des nuages.",
+				"es": "Pequeños trozos de hielo que caen de las nubes.",
+				"en": "Small pieces of ice falling from clouds."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "granizo",
+						"en": "hail"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La grêle frappe les fenêtres.",
+					"es": "El granizo golpea las ventanas.",
+					"en": "Hail is hitting the windows.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La grêle a abîmé les tomates.",
+					"es": "El granizo dañó los tomates.",
+					"en": "The hail damaged the tomatoes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "gel",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "gel",
+			"gender": "m",
+			"article": "le",
+			"plural": "gels",
+			"translations": {
+				"es": "helada",
+				"en": "frost"
+			},
+			"definitions": {
+				"fr": "Temps assez froid pour que l'eau gèle.",
+				"es": "Tiempo lo bastante frío para que se congele el agua.",
+				"en": "Weather cold enough for water to freeze."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "helada",
+						"en": "frost"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "On annonce du gel cette nuit.",
+					"es": "Se prevén heladas para esta noche.",
+					"en": "Frost is forecast tonight.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le gel a abîmé les fleurs.",
+					"es": "La helada dañó las flores.",
+					"en": "The frost damaged the flowers.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "arc-en-ciel",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "arc-en-ciel",
+			"gender": "m",
+			"article": "l'",
+			"plural": "arcs-en-ciel",
+			"translations": {
+				"es": "arcoíris",
+				"en": "rainbow"
+			},
+			"definitions": {
+				"fr": "Arc de couleurs que forme la lumière du soleil dans les gouttes d'eau.",
+				"es": "Arco de colores que forma la luz del sol en las gotas de agua.",
+				"en": "Arc of colours formed by sunlight in water droplets."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "arcoíris",
+						"en": "rainbow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un arc-en-ciel apparaît après la pluie.",
+					"es": "Aparece un arcoíris después de la lluvia.",
+					"en": "A rainbow appears after the rain.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons vu deux arcs-en-ciel.",
+					"es": "Vimos dos arcoíris.",
+					"en": "We saw two rainbows.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "canicule",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "canicule",
+			"gender": "f",
+			"article": "la",
+			"plural": "canicules",
+			"translations": {
+				"es": "ola de calor",
+				"en": "heatwave"
+			},
+			"definitions": {
+				"fr": "Période de plusieurs jours et nuits de très forte chaleur.",
+				"es": "Período de varios días y noches de calor intenso.",
+				"en": "Period of very hot weather lasting several days and nights."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ola de calor",
+						"en": "heatwave"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La canicule dure depuis lundi.",
+					"es": "La ola de calor dura desde el lunes.",
+					"en": "The heatwave has lasted since Monday.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Pendant la canicule, il faisait chaud même la nuit.",
+					"es": "Durante la ola de calor hacía calor incluso de noche.",
+					"en": "During the heatwave it was hot even at night.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "averse",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "averse",
+			"gender": "f",
+			"article": "l'",
+			"plural": "averses",
+			"translations": {
+				"es": "chaparrón",
+				"en": "rain shower"
+			},
+			"definitions": {
+				"fr": "Pluie soudaine qui dure peu de temps.",
+				"es": "Lluvia repentina de corta duración.",
+				"en": "Sudden short period of rain."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "chaparrón",
+						"en": "rain shower"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Une averse nous a surpris en chemin.",
+					"es": "Nos sorprendió un chaparrón por el camino.",
+					"en": "A shower caught us on the way.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le soleil revient après l'averse.",
+					"es": "El sol vuelve a salir después del chaparrón.",
+					"en": "The sun comes out again after the shower.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bruine",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "bruine",
+			"gender": "f",
+			"article": "la",
+			"plural": "bruines",
+			"translations": {
+				"es": "llovizna",
+				"en": "drizzle"
+			},
+			"definitions": {
+				"fr": "Pluie très fine qui tombe en petites gouttes.",
+				"es": "Lluvia muy fina de gotas diminutas.",
+				"en": "Very light rain made up of tiny drops."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "llovizna",
+						"en": "drizzle"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Une bruine légère tombe sur la ville.",
+					"es": "Cae una ligera llovizna sobre la ciudad.",
+					"en": "A light drizzle falls over the city.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La bruine a mouillé mes lunettes.",
+					"es": "La llovizna me mojó las gafas.",
+					"en": "The drizzle got my glasses wet.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "humidite",
+			"type": "noun",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "humidité",
+			"gender": "f",
+			"article": "l'",
+			"plural": "humidités",
+			"translations": {
+				"es": "humedad",
+				"en": "humidity"
+			},
+			"definitions": {
+				"fr": "Quantité de vapeur d'eau présente dans l'air.",
+				"es": "Cantidad de vapor de agua en el aire.",
+				"en": "Amount of water vapour in the air."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "humedad",
+						"en": "humidity"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le taux d'humidité est élevé aujourd'hui.",
+					"es": "El nivel de humedad es alto hoy.",
+					"en": "Humidity is high today.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Avec cette humidité, le linge sèche lentement.",
+					"es": "Con esta humedad la ropa tarda en secarse.",
+					"en": "With this humidity the laundry dries slowly.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "previsions-meteo",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "weather",
+			"status": "draft",
+			"word": "prévisions météo",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "pronóstico del tiempo",
+				"en": "weather forecast"
+			},
+			"definitions": {
+				"fr": "Informations sur le temps qu'il va probablement faire.",
+				"es": "Información sobre el tiempo que se espera.",
+				"en": "Information about the weather expected in the future."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pronóstico del tiempo",
+						"en": "weather forecast"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je consulte les prévisions météo avant de partir.",
+					"es": "Consulto el pronóstico del tiempo antes de salir.",
+					"en": "I check the weather forecast before leaving.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les prévisions météo annoncent de la pluie.",
+					"es": "El pronóstico del tiempo anuncia lluvia.",
+					"en": "The weather forecast predicts rain.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
