@@ -3008,6 +3008,1498 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "casserole",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "casserole",
+			"gender": "f",
+			"article": "la",
+			"plural": "casseroles",
+			"translations": {
+				"es": "cacerola",
+				"en": "saucepan"
+			},
+			"definitions": {
+				"fr": "Récipient à manche et à bords hauts pour cuire des aliments.",
+				"es": "Recipiente con mango y bordes altos para cocinar.",
+				"en": "Deep cooking vessel with a long handle."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cacerola",
+						"en": "saucepan"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je chauffe le lait dans une casserole.",
+					"es": "Caliento la leche en una cacerola.",
+					"en": "I heat the milk in a saucepan.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La casserole est sur le feu.",
+					"es": "La cacerola está al fuego.",
+					"en": "The saucepan is on the stove.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poele",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "poêle",
+			"gender": "f",
+			"article": "la",
+			"plural": "poêles",
+			"translations": {
+				"es": "sartén",
+				"en": "frying pan"
+			},
+			"definitions": {
+				"fr": "Ustensile de cuisson à fond plat et à bords bas.",
+				"es": "Utensilio de cocina de fondo plano y bordes bajos.",
+				"en": "Shallow flat pan used for cooking."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sartén",
+						"en": "frying pan"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je fais cuire un œuf dans la poêle.",
+					"es": "Cocino un huevo en la sartén.",
+					"en": "I cook an egg in the frying pan.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette poêle est trop petite pour quatre personnes.",
+					"es": "Esta sartén es demasiado pequeña para cuatro personas.",
+					"en": "This frying pan is too small for four people.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lave-vaisselle",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "lave-vaisselle",
+			"gender": "m",
+			"article": "le",
+			"plural": "lave-vaisselle",
+			"translations": {
+				"es": "lavavajillas",
+				"en": "dishwasher"
+			},
+			"definitions": {
+				"fr": "Machine qui lave la vaisselle.",
+				"es": "Máquina que lava la vajilla.",
+				"en": "Machine that washes dishes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lavavajillas",
+						"en": "dishwasher"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets les assiettes dans le lave-vaisselle.",
+					"es": "Pongo los platos en el lavavajillas.",
+					"en": "I put the plates in the dishwasher.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu peux vider le lave-vaisselle ?",
+					"es": "¿Puedes vaciar el lavavajillas?",
+					"en": "Can you empty the dishwasher?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lave-linge",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "lave-linge",
+			"gender": "m",
+			"article": "le",
+			"plural": "lave-linge",
+			"translations": {
+				"es": "lavadora",
+				"en": "washing machine"
+			},
+			"definitions": {
+				"fr": "Machine qui lave le linge.",
+				"es": "Máquina que lava la ropa.",
+				"en": "Machine that washes clothes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lavadora",
+						"en": "washing machine"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le lave-linge est dans la salle de bains.",
+					"es": "La lavadora está en el baño.",
+					"en": "The washing machine is in the bathroom.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai oublié une chaussette dans le lave-linge.",
+					"es": "Olvidé un calcetín en la lavadora.",
+					"en": "I left a sock in the washing machine.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "evier",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "évier",
+			"gender": "m",
+			"article": "l'",
+			"plural": "éviers",
+			"translations": {
+				"es": "fregadero",
+				"en": "sink"
+			},
+			"definitions": {
+				"fr": "Bac de cuisine où l'on lave la vaisselle et les aliments.",
+				"es": "Pila de cocina donde se lavan los platos y los alimentos.",
+				"en": "Kitchen basin for washing dishes and food."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "fregadero",
+						"en": "sink"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lave les légumes dans l'évier.",
+					"es": "Lavo las verduras en el fregadero.",
+					"en": "I wash the vegetables in the sink.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'évier est plein de vaisselle.",
+					"es": "El fregadero está lleno de platos.",
+					"en": "The sink is full of dishes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "robinet",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "robinet",
+			"gender": "m",
+			"article": "le",
+			"plural": "robinets",
+			"translations": {
+				"es": "grifo",
+				"en": "tap"
+			},
+			"definitions": {
+				"fr": "Dispositif qui permet de régler le débit de l'eau.",
+				"es": "Dispositivo que permite regular el paso del agua.",
+				"en": "Device that controls the flow of water."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "grifo",
+						"en": "tap"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ferme le robinet, s'il te plaît.",
+					"es": "Cierra el grifo, por favor.",
+					"en": "Turn off the tap, please.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le robinet de la cuisine fuit.",
+					"es": "El grifo de la cocina gotea.",
+					"en": "The kitchen tap is leaking.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tiroir",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "tiroir",
+			"gender": "m",
+			"article": "le",
+			"plural": "tiroirs",
+			"translations": {
+				"es": "cajón",
+				"en": "drawer"
+			},
+			"definitions": {
+				"fr": "Partie d'un meuble que l'on tire pour accéder à son contenu.",
+				"es": "Parte de un mueble que se desliza para acceder al contenido.",
+				"en": "Sliding compartment in a piece of furniture."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cajón",
+						"en": "drawer"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les cuillères sont dans le premier tiroir.",
+					"es": "Las cucharas están en el primer cajón.",
+					"en": "The spoons are in the first drawer.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce tiroir est difficile à ouvrir.",
+					"es": "Este cajón es difícil de abrir.",
+					"en": "This drawer is hard to open.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bouilloire",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "bouilloire",
+			"gender": "f",
+			"article": "la",
+			"plural": "bouilloires",
+			"translations": {
+				"es": "hervidor",
+				"en": "kettle"
+			},
+			"definitions": {
+				"fr": "Récipient qui sert à faire bouillir de l'eau.",
+				"es": "Recipiente para hervir agua.",
+				"en": "Container used to boil water."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hervidor",
+						"en": "kettle"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je remplis la bouilloire d'eau.",
+					"es": "Lleno el hervidor de agua.",
+					"en": "I fill the kettle with water.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La bouilloire électrique s'arrête toute seule.",
+					"es": "El hervidor eléctrico se apaga solo.",
+					"en": "The electric kettle switches off by itself.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "telecommande",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "télécommande",
+			"gender": "f",
+			"article": "la",
+			"plural": "télécommandes",
+			"translations": {
+				"es": "mando a distancia",
+				"en": "remote control"
+			},
+			"definitions": {
+				"fr": "Objet qui permet de commander un appareil à distance.",
+				"es": "Objeto que permite controlar un aparato a distancia.",
+				"en": "Device for controlling equipment from a distance."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mando a distancia",
+						"en": "remote control"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Où est la télécommande de la télé ?",
+					"es": "¿Dónde está el mando de la tele?",
+					"en": "Where's the TV remote control?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je change les piles de la télécommande.",
+					"es": "Cambio las pilas del mando a distancia.",
+					"en": "I change the batteries in the remote control.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "prise-electrique",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "prise électrique",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "la",
+				"plural": "prises électriques"
+			},
+			"translations": {
+				"es": "toma de corriente",
+				"en": "electrical socket"
+			},
+			"definitions": {
+				"fr": "Point où l'on branche un appareil pour l'alimenter en électricité.",
+				"es": "Punto donde se conecta un aparato para recibir electricidad.",
+				"en": "Outlet where an appliance plugs in for power."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "toma de corriente",
+						"en": "electrical socket"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a une prise électrique près du lit.",
+					"es": "Hay una toma de corriente cerca de la cama.",
+					"en": "There's an electrical socket near the bed.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette salle a quatre prises électriques.",
+					"es": "Esta sala tiene cuatro tomas de corriente.",
+					"en": "This room has four electrical sockets.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "etagere",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "étagère",
+			"gender": "f",
+			"article": "l'",
+			"plural": "étagères",
+			"translations": {
+				"es": "estante",
+				"en": "shelf"
+			},
+			"definitions": {
+				"fr": "Planche horizontale sur laquelle on pose des objets.",
+				"es": "Tabla horizontal donde se colocan objetos.",
+				"en": "Horizontal board for storing or displaying things."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "estante",
+						"en": "shelf"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je pose les livres sur l'étagère.",
+					"es": "Pongo los libros en el estante.",
+					"en": "I put the books on the shelf.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette étagère est trop haute pour moi.",
+					"es": "Este estante es demasiado alto para mí.",
+					"en": "This shelf is too high for me.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "placard",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "placard",
+			"gender": "m",
+			"article": "le",
+			"plural": "placards",
+			"translations": {
+				"es": "armario",
+				"en": "cupboard"
+			},
+			"definitions": {
+				"fr": "Espace de rangement fermé par une ou plusieurs portes.",
+				"es": "Espacio para guardar cosas cerrado por una o varias puertas.",
+				"en": "Storage space with one or more doors."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "armario",
+						"en": "cupboard"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je range les tasses dans le placard.",
+					"es": "Guardo las tazas en el armario.",
+					"en": "I put the cups away in the cupboard.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le placard est vide.",
+					"es": "El armario está vacío.",
+					"en": "The cupboard is empty.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "oreiller",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "oreiller",
+			"gender": "m",
+			"article": "l'",
+			"plural": "oreillers",
+			"translations": {
+				"es": "almohada",
+				"en": "pillow"
+			},
+			"definitions": {
+				"fr": "Coussin sur lequel on pose la tête pour dormir.",
+				"es": "Cojín donde se apoya la cabeza para dormir.",
+				"en": "Soft support for the head during sleep."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "almohada",
+						"en": "pillow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon oreiller est trop dur.",
+					"es": "Mi almohada es demasiado dura.",
+					"en": "My pillow is too hard.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je voudrais un deuxième oreiller.",
+					"es": "Quisiera otra almohada.",
+					"en": "I'd like a second pillow.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couverture",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "couverture",
+			"gender": "f",
+			"article": "la",
+			"plural": "couvertures",
+			"translations": {
+				"es": "manta",
+				"en": "blanket"
+			},
+			"definitions": {
+				"fr": "Pièce de tissu épais qui tient chaud au lit.",
+				"es": "Pieza de tela gruesa que abriga en la cama.",
+				"en": "Thick covering that keeps you warm in bed."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "manta",
+						"en": "blanket"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prends une couverture pour la nuit.",
+					"es": "Tomo una manta para la noche.",
+					"en": "I get a blanket for the night.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le chat dort sous la couverture.",
+					"es": "El gato duerme debajo de la manta.",
+					"en": "The cat sleeps under the blanket.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "rideau",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "rideau",
+			"gender": "m",
+			"article": "le",
+			"plural": "rideaux",
+			"translations": {
+				"es": "cortina",
+				"en": "curtain"
+			},
+			"definitions": {
+				"fr": "Tissu suspendu devant une fenêtre ou une ouverture.",
+				"es": "Tela colgada delante de una ventana o abertura.",
+				"en": "Fabric hung across a window or opening."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cortina",
+						"en": "curtain"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ouvre les rideaux le matin.",
+					"es": "Abro las cortinas por la mañana.",
+					"en": "I open the curtains in the morning.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le vent fait bouger le rideau.",
+					"es": "El viento mueve la cortina.",
+					"en": "The wind moves the curtain.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "moquette",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "moquette",
+			"gender": "f",
+			"article": "la",
+			"plural": "moquettes",
+			"translations": {
+				"es": "moqueta",
+				"en": "carpet"
+			},
+			"definitions": {
+				"fr": "Revêtement textile qui couvre le sol d'une pièce.",
+				"es": "Revestimiento textil que cubre el suelo de una habitación.",
+				"en": "Fitted fabric covering for the floor of a room."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "moqueta",
+						"en": "carpet"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La chambre a une moquette bleue.",
+					"es": "La habitación tiene moqueta azul.",
+					"en": "The bedroom has a blue carpet.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai renversé du café sur la moquette.",
+					"es": "Derramé café sobre la moqueta.",
+					"en": "I spilled coffee on the carpet.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "coussin",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "coussin",
+			"gender": "m",
+			"article": "le",
+			"plural": "coussins",
+			"translations": {
+				"es": "cojín",
+				"en": "cushion"
+			},
+			"definitions": {
+				"fr": "Objet souple et rembourré que l'on pose sur un siège.",
+				"es": "Objeto blando y acolchado que se coloca sobre un asiento.",
+				"en": "Soft padded support placed on a seat."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cojín",
+						"en": "cushion"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets un coussin derrière mon dos.",
+					"es": "Me pongo un cojín detrás de la espalda.",
+					"en": "I put a cushion behind my back.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le canapé a trois coussins.",
+					"es": "El sofá tiene tres cojines.",
+					"en": "The sofa has three cushions.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cintre",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "cintre",
+			"gender": "m",
+			"article": "le",
+			"plural": "cintres",
+			"translations": {
+				"es": "percha",
+				"en": "hanger"
+			},
+			"definitions": {
+				"fr": "Objet à crochet pour suspendre un vêtement.",
+				"es": "Objeto con gancho para colgar una prenda.",
+				"en": "Hooked frame for hanging clothes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "percha",
+						"en": "hanger"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets ma veste sur un cintre.",
+					"es": "Pongo mi chaqueta en una percha.",
+					"en": "I put my jacket on a hanger.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il manque deux cintres dans le placard.",
+					"es": "Faltan dos perchas en el armario.",
+					"en": "Two hangers are missing from the wardrobe.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fer-a-repasser",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "fer à repasser",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "fers à repasser"
+			},
+			"translations": {
+				"es": "plancha",
+				"en": "iron"
+			},
+			"definitions": {
+				"fr": "Appareil qui enlève les plis des vêtements grâce à la chaleur.",
+				"es": "Aparato que elimina las arrugas de la ropa con calor.",
+				"en": "Heated appliance that smooths wrinkles in clothes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "plancha",
+						"en": "iron"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'utilise le fer à repasser pour mes chemises.",
+					"es": "Uso la plancha para mis camisas.",
+					"en": "I use the iron for my shirts.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le fer à repasser est encore chaud.",
+					"es": "La plancha todavía está caliente.",
+					"en": "The iron is still hot.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "aspirateur",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "aspirateur",
+			"gender": "m",
+			"article": "l'",
+			"plural": "aspirateurs",
+			"translations": {
+				"es": "aspiradora",
+				"en": "vacuum cleaner"
+			},
+			"definitions": {
+				"fr": "Appareil qui aspire la poussière.",
+				"es": "Aparato que aspira el polvo.",
+				"en": "Appliance that sucks up dust."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "aspiradora",
+						"en": "vacuum cleaner"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je passe l'aspirateur dans le salon.",
+					"es": "Paso la aspiradora en la sala.",
+					"en": "I vacuum the living room.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cet aspirateur fait beaucoup de bruit.",
+					"es": "Esta aspiradora hace mucho ruido.",
+					"en": "This vacuum cleaner makes a lot of noise.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "balai",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "balai",
+			"gender": "m",
+			"article": "le",
+			"plural": "balais",
+			"translations": {
+				"es": "escoba",
+				"en": "broom"
+			},
+			"definitions": {
+				"fr": "Brosse à long manche pour nettoyer le sol.",
+				"es": "Cepillo de mango largo para barrer el suelo.",
+				"en": "Long-handled brush for sweeping floors."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "escoba",
+						"en": "broom"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je passe le balai dans la cuisine.",
+					"es": "Barro la cocina.",
+					"en": "I sweep the kitchen floor.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le balai est derrière la porte.",
+					"es": "La escoba está detrás de la puerta.",
+					"en": "The broom is behind the door.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pelle-a-poussiere",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "pelle à poussière",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "la",
+				"plural": "pelles à poussière"
+			},
+			"translations": {
+				"es": "recogedor",
+				"en": "dustpan"
+			},
+			"definitions": {
+				"fr": "Petite pelle qui recueille ce que l'on balaie.",
+				"es": "Pala pequeña que recoge lo que se barre.",
+				"en": "Small flat pan for collecting swept dirt."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "recogedor",
+						"en": "dustpan"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je pousse les miettes dans la pelle à poussière.",
+					"es": "Empujo las migas al recogedor.",
+					"en": "I sweep the crumbs into the dustpan.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu peux me passer la pelle à poussière ?",
+					"es": "¿Me pasas el recogedor?",
+					"en": "Can you pass me the dustpan?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "balai-a-franges",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "balai à franges",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "balais à franges"
+			},
+			"translations": {
+				"es": "fregona",
+				"en": "mop"
+			},
+			"definitions": {
+				"fr": "Outil à long manche avec des bandes de tissu pour laver le sol.",
+				"es": "Utensilio de mango largo con tiras de tela para lavar el suelo.",
+				"en": "Long-handled tool with strips of cloth for washing floors."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "fregona",
+						"en": "mop"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lave le sol avec un balai à franges.",
+					"es": "Lavo el suelo con una fregona.",
+					"en": "I wash the floor with a mop.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle rince le balai à franges dans le seau.",
+					"es": "Enjuaga la fregona en el cubo.",
+					"en": "She rinses the mop in the bucket.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poubelle",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "poubelle",
+			"gender": "f",
+			"article": "la",
+			"plural": "poubelles",
+			"translations": {
+				"es": "cubo de basura",
+				"en": "bin"
+			},
+			"definitions": {
+				"fr": "Récipient où l'on jette les déchets.",
+				"es": "Recipiente donde se tiran los residuos.",
+				"en": "Container for rubbish."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cubo de basura",
+						"en": "bin"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La poubelle est pleine.",
+					"es": "El cubo de basura está lleno.",
+					"en": "The bin is full.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je jette le papier dans la poubelle.",
+					"es": "Tiro el papel al cubo de basura.",
+					"en": "I throw the paper in the bin.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chargeur",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "chargeur",
+			"gender": "m",
+			"article": "le",
+			"plural": "chargeurs",
+			"translations": {
+				"es": "cargador",
+				"en": "charger"
+			},
+			"definitions": {
+				"fr": "Appareil qui recharge une batterie.",
+				"es": "Aparato que recarga una batería.",
+				"en": "Device for recharging a battery."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cargador",
+						"en": "charger"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai oublié mon chargeur à la maison.",
+					"es": "Olvidé mi cargador en casa.",
+					"en": "I left my charger at home.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce chargeur fonctionne avec mon téléphone.",
+					"es": "Este cargador funciona con mi teléfono.",
+					"en": "This charger works with my phone.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "clavier",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "clavier",
+			"gender": "m",
+			"article": "le",
+			"plural": "claviers",
+			"translations": {
+				"es": "teclado",
+				"en": "keyboard"
+			},
+			"definitions": {
+				"fr": "Ensemble de touches pour écrire sur un ordinateur.",
+				"es": "Conjunto de teclas para escribir en una computadora.",
+				"en": "Set of keys for typing on a computer."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "teclado",
+						"en": "keyboard"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je tape mon nom sur le clavier.",
+					"es": "Escribo mi nombre con el teclado.",
+					"en": "I type my name on the keyboard.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Une touche du clavier ne fonctionne plus.",
+					"es": "Una tecla del teclado ya no funciona.",
+					"en": "One key on the keyboard has stopped working.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "outil",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "outil",
+			"gender": "m",
+			"article": "l'",
+			"plural": "outils",
+			"translations": {
+				"es": "herramienta",
+				"en": "tool"
+			},
+			"definitions": {
+				"fr": "Objet que l'on utilise pour faire un travail manuel.",
+				"es": "Objeto que se usa para realizar un trabajo manual.",
+				"en": "Object used to do a manual job."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "herramienta",
+						"en": "tool"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "De quel outil as-tu besoin ?",
+					"es": "¿Qué herramienta necesitas?",
+					"en": "Which tool do you need?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je range mes outils dans le garage.",
+					"es": "Guardo mis herramientas en el garaje.",
+					"en": "I keep my tools in the garage.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "marteau",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "marteau",
+			"gender": "m",
+			"article": "le",
+			"plural": "marteaux",
+			"translations": {
+				"es": "martillo",
+				"en": "hammer"
+			},
+			"definitions": {
+				"fr": "Outil à manche et à tête dure pour frapper.",
+				"es": "Herramienta con mango y cabeza dura para golpear.",
+				"en": "Tool with a handle and a hard head for striking things."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "martillo",
+						"en": "hammer"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il enfonce un clou avec un marteau.",
+					"es": "Clava un clavo con un martillo.",
+					"en": "He drives in a nail with a hammer.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce marteau est lourd.",
+					"es": "Este martillo pesa mucho.",
+					"en": "This hammer is heavy.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "vis",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "vis",
+			"gender": "f",
+			"article": "la",
+			"plural": "vis",
+			"translations": {
+				"es": "tornillo",
+				"en": "screw"
+			},
+			"definitions": {
+				"fr": "Pièce à filet en spirale que l'on tourne pour fixer des objets.",
+				"es": "Pieza con rosca en espiral que se gira para sujetar objetos.",
+				"en": "Threaded fastener turned to hold objects together."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tornillo",
+						"en": "screw"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il manque une vis à cette chaise.",
+					"es": "A esta silla le falta un tornillo.",
+					"en": "This chair is missing a screw.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je serre les vis de la table.",
+					"es": "Aprieto los tornillos de la mesa.",
+					"en": "I tighten the screws on the table.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "clou",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "clou",
+			"gender": "m",
+			"article": "le",
+			"plural": "clous",
+			"translations": {
+				"es": "clavo",
+				"en": "nail"
+			},
+			"definitions": {
+				"fr": "Petite tige pointue que l'on enfonce avec un marteau.",
+				"es": "Varilla pequeña y puntiaguda que se introduce con un martillo.",
+				"en": "Small pointed metal pin driven in with a hammer."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "clavo",
+						"en": "nail"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le cadre est suspendu à un clou.",
+					"es": "El cuadro cuelga de un clavo.",
+					"en": "The picture hangs from a nail.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai besoin de trois clous.",
+					"es": "Necesito tres clavos.",
+					"en": "I need three nails.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "serrure",
+			"type": "noun",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "serrure",
+			"gender": "f",
+			"article": "la",
+			"plural": "serrures",
+			"translations": {
+				"es": "cerradura",
+				"en": "lock"
+			},
+			"definitions": {
+				"fr": "Mécanisme qui bloque une porte et s'ouvre souvent avec une clé.",
+				"es": "Mecanismo que bloquea una puerta y suele abrirse con una llave.",
+				"en": "Mechanism that secures a door and often opens with a key."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cerradura",
+						"en": "lock"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La clé tourne dans la serrure.",
+					"es": "La llave gira en la cerradura.",
+					"en": "The key turns in the lock.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons changé la serrure.",
+					"es": "Cambiamos la cerradura.",
+					"en": "We changed the lock.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lampe-de-poche",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "objects",
+			"status": "draft",
+			"word": "lampe de poche",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "la",
+				"plural": "lampes de poche"
+			},
+			"translations": {
+				"es": "linterna",
+				"en": "flashlight"
+			},
+			"definitions": {
+				"fr": "Petite lampe que l'on peut porter à la main.",
+				"es": "Lámpara pequeña que se puede llevar en la mano.",
+				"en": "Small portable light held in the hand."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "linterna",
+						"en": "flashlight"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'allume ma lampe de poche.",
+					"es": "Enciendo mi linterna.",
+					"en": "I turn on my flashlight.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les piles de la lampe de poche sont usées.",
+					"es": "Las pilas de la linterna están gastadas.",
+					"en": "The flashlight batteries are dead.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
