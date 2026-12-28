@@ -5617,6 +5617,1511 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "tomber",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "tomber",
+			"group": 1,
+			"auxiliary": "être",
+			"participle": "tombé",
+			"present": {
+				"je": "tombe",
+				"tu": "tombes",
+				"il": "tombe",
+				"nous": "tombons",
+				"vous": "tombez",
+				"ils": "tombent"
+			},
+			"translations": {
+				"es": "caer",
+				"en": "to fall"
+			},
+			"definitions": {
+				"fr": "Perdre l'équilibre ou descendre brusquement vers le sol.",
+				"es": "Perder el equilibrio o bajar de golpe hacia el suelo.",
+				"en": "Lose balance or drop towards the ground."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "caer",
+						"en": "to fall"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis tombée de mon vélo hier.",
+					"es": "Ayer me caí de la bicicleta.",
+					"en": "I fell off my bike yesterday.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les feuilles tombent en automne.",
+					"es": "Las hojas caen en otoño.",
+					"en": "Leaves fall in autumn.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "expliquer",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "expliquer",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "expliqué",
+			"present": {
+				"je": "explique",
+				"tu": "expliques",
+				"il": "explique",
+				"nous": "expliquons",
+				"vous": "expliquez",
+				"ils": "expliquent"
+			},
+			"translations": {
+				"es": "explicar",
+				"en": "to explain"
+			},
+			"definitions": {
+				"fr": "Faire comprendre quelque chose à quelqu'un.",
+				"es": "Ayudar a alguien a entender algo.",
+				"en": "Help someone understand something."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "explicar",
+						"en": "to explain"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tu peux m'expliquer la règle ?",
+					"es": "¿Puedes explicarme la regla?",
+					"en": "Can you explain the rule to me?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le professeur explique le problème aux élèves.",
+					"es": "El profesor explica el problema a los alumnos.",
+					"en": "The teacher explains the problem to the pupils.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "se-souvenir-de",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "se souvenir de",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "acordarse de",
+				"en": "to remember"
+			},
+			"definitions": {
+				"fr": "Retrouver dans sa mémoire une personne, un fait ou un moment.",
+				"es": "Recordar a una persona, un hecho o un momento.",
+				"en": "Recall a person, fact or moment from memory."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "acordarse de",
+						"en": "to remember"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je me souviens de mon premier voyage.",
+					"es": "Me acuerdo de mi primer viaje.",
+					"en": "I remember my first trip.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu te souviens de cette chanson ?",
+					"es": "¿Te acuerdas de esta canción?",
+					"en": "Do you remember this song?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "oublier",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "oublier",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "oublié",
+			"present": {
+				"je": "oublie",
+				"tu": "oublies",
+				"il": "oublie",
+				"nous": "oublions",
+				"vous": "oubliez",
+				"ils": "oublient"
+			},
+			"translations": {
+				"es": "olvidar",
+				"en": "to forget"
+			},
+			"definitions": {
+				"fr": "Ne plus avoir quelque chose en mémoire.",
+				"es": "Dejar de recordar algo.",
+				"en": "Fail to remember something."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "olvidar",
+						"en": "to forget"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai oublié son prénom.",
+					"es": "Olvidé su nombre.",
+					"en": "I forgot her first name.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "N'oublie pas de fermer la porte.",
+					"es": "No olvides cerrar la puerta.",
+					"en": "Don't forget to close the door.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "emprunter",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "emprunter",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "emprunté",
+			"present": {
+				"je": "emprunte",
+				"tu": "empruntes",
+				"il": "emprunte",
+				"nous": "empruntons",
+				"vous": "empruntez",
+				"ils": "empruntent"
+			},
+			"translations": {
+				"es": "pedir prestado",
+				"en": "to borrow"
+			},
+			"definitions": {
+				"fr": "Prendre quelque chose avec l'accord de son propriétaire pour le rendre plus tard.",
+				"es": "Tomar algo con permiso de su dueño para devolverlo después.",
+				"en": "Take something with permission and return it later."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pedir prestado",
+						"en": "to borrow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'emprunte un livre à la bibliothèque.",
+					"es": "Saco un libro de la biblioteca.",
+					"en": "I borrow a book from the library.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je peux emprunter ton vélo ?",
+					"es": "¿Me prestas tu bicicleta?",
+					"en": "Can I borrow your bike?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "preter",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "prêter",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "prêté",
+			"present": {
+				"je": "prête",
+				"tu": "prêtes",
+				"il": "prête",
+				"nous": "prêtons",
+				"vous": "prêtez",
+				"ils": "prêtent"
+			},
+			"translations": {
+				"es": "prestar",
+				"en": "to lend"
+			},
+			"definitions": {
+				"fr": "Laisser quelqu'un utiliser une chose qu'il rendra ensuite.",
+				"es": "Dejar que alguien use algo que devolverá después.",
+				"en": "Let someone use something and give it back later."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "prestar",
+						"en": "to lend"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tu peux me prêter un stylo ?",
+					"es": "¿Puedes prestarme un bolígrafo?",
+					"en": "Can you lend me a pen?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai prêté ma voiture à mon frère.",
+					"es": "Le presté mi coche a mi hermano.",
+					"en": "I lent my car to my brother.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "reparer",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "réparer",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "réparé",
+			"present": {
+				"je": "répare",
+				"tu": "répares",
+				"il": "répare",
+				"nous": "réparons",
+				"vous": "réparez",
+				"ils": "réparent"
+			},
+			"translations": {
+				"es": "reparar",
+				"en": "to repair"
+			},
+			"definitions": {
+				"fr": "Faire fonctionner de nouveau un objet cassé.",
+				"es": "Hacer que algo averiado vuelva a funcionar.",
+				"en": "Make a broken object work again."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "reparar",
+						"en": "to repair"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle répare son vélo.",
+					"es": "Repara su bicicleta.",
+					"en": "She's fixing her bike.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons réparé la machine à laver.",
+					"es": "Reparamos la lavadora.",
+					"en": "We repaired the washing machine.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "decider",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "décider",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "décidé",
+			"present": {
+				"je": "décide",
+				"tu": "décides",
+				"il": "décide",
+				"nous": "décidons",
+				"vous": "décidez",
+				"ils": "décident"
+			},
+			"translations": {
+				"es": "decidir",
+				"en": "to decide"
+			},
+			"definitions": {
+				"fr": "Choisir ce que l'on va faire.",
+				"es": "Elegir lo que se va a hacer.",
+				"en": "Choose what to do."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "decidir",
+						"en": "to decide"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous avons décidé de partir demain.",
+					"es": "Decidimos irnos mañana.",
+					"en": "We decided to leave tomorrow.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Qui décide du menu ?",
+					"es": "¿Quién decide el menú?",
+					"en": "Who decides what's on the menu?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "essayer",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "essayer",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "essayé",
+			"present": {
+				"je": "essaie",
+				"tu": "essaies",
+				"il": "essaie",
+				"nous": "essayons",
+				"vous": "essayez",
+				"ils": "essaient"
+			},
+			"translations": {
+				"es": "intentar",
+				"en": "to try"
+			},
+			"definitions": {
+				"fr": "Faire un effort pour réussir quelque chose.",
+				"es": "Hacer un esfuerzo por conseguir algo.",
+				"en": "Make an effort to do something."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "intentar",
+						"en": "to try"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'essaie de parler français chaque jour.",
+					"es": "Intento hablar francés cada día.",
+					"en": "I try to speak French every day.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous essayons de trouver la gare.",
+					"es": "Intentamos encontrar la estación.",
+					"en": "We're trying to find the station.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "reussir",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "réussir",
+			"group": 2,
+			"auxiliary": "avoir",
+			"participle": "réussi",
+			"present": {
+				"je": "réussis",
+				"tu": "réussis",
+				"il": "réussit",
+				"nous": "réussissons",
+				"vous": "réussissez",
+				"ils": "réussissent"
+			},
+			"translations": {
+				"es": "lograr",
+				"en": "to succeed"
+			},
+			"definitions": {
+				"fr": "Arriver à faire ce que l'on voulait.",
+				"es": "Conseguir hacer lo que uno quería.",
+				"en": "Manage to do what you intended."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lograr",
+						"en": "to succeed"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai réussi à ouvrir la porte.",
+					"es": "Logré abrir la puerta.",
+					"en": "I managed to open the door.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle réussit son examen.",
+					"es": "Aprueba el examen.",
+					"en": "She passes her exam.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "echouer",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "échouer",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "échoué",
+			"present": {
+				"je": "échoue",
+				"tu": "échoues",
+				"il": "échoue",
+				"nous": "échouons",
+				"vous": "échouez",
+				"ils": "échouent"
+			},
+			"translations": {
+				"es": "fracasar / suspender",
+				"en": "to fail"
+			},
+			"definitions": {
+				"fr": "Ne pas atteindre le résultat souhaité.",
+				"es": "No alcanzar el resultado deseado.",
+				"en": "Fail to get the result you wanted."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "fracasar / suspender",
+						"en": "to fail"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il a échoué à son examen.",
+					"es": "Suspendió el examen.",
+					"en": "He failed his exam.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Si tu échoues, tu peux essayer encore.",
+					"es": "Si fracasas, puedes intentarlo otra vez.",
+					"en": "If you fail, you can try again.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "croire",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "croire",
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "cru",
+			"present": {
+				"je": "crois",
+				"tu": "crois",
+				"il": "croit",
+				"nous": "croyons",
+				"vous": "croyez",
+				"ils": "croient"
+			},
+			"translations": {
+				"es": "creer",
+				"en": "to believe"
+			},
+			"definitions": {
+				"fr": "Penser que quelque chose est vrai.",
+				"es": "Pensar que algo es verdad.",
+				"en": "Think something is true."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "creer",
+						"en": "to believe"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je crois que le magasin est fermé.",
+					"es": "Creo que la tienda está cerrada.",
+					"en": "I think the shop is closed.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu me crois ?",
+					"es": "¿Me crees?",
+					"en": "Do you believe me?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "conduire",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "conduire",
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "conduit",
+			"present": {
+				"je": "conduis",
+				"tu": "conduis",
+				"il": "conduit",
+				"nous": "conduisons",
+				"vous": "conduisez",
+				"ils": "conduisent"
+			},
+			"translations": {
+				"es": "conducir",
+				"en": "to drive"
+			},
+			"definitions": {
+				"fr": "Diriger un véhicule en mouvement.",
+				"es": "Manejar un vehículo en marcha.",
+				"en": "Control a moving vehicle."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "conducir",
+						"en": "to drive"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma sœur conduit un camion.",
+					"es": "Mi hermana conduce un camión.",
+					"en": "My sister drives a truck.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons conduit pendant deux heures.",
+					"es": "Condujimos durante dos horas.",
+					"en": "We drove for two hours.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "voler",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "voler",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "volé",
+			"present": {
+				"je": "vole",
+				"tu": "voles",
+				"il": "vole",
+				"nous": "volons",
+				"vous": "volez",
+				"ils": "volent"
+			},
+			"translations": {
+				"es": "volar",
+				"en": "to fly"
+			},
+			"definitions": {
+				"fr": "Se déplacer dans l'air.",
+				"es": "Desplazarse por el aire.",
+				"en": "Move through the air."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "volar",
+						"en": "to fly"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un oiseau vole au-dessus du lac.",
+					"es": "Un pájaro vuela sobre el lago.",
+					"en": "A bird flies over the lake.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les avions volent très haut.",
+					"es": "Los aviones vuelan muy alto.",
+					"en": "Planes fly very high.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "transporter",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "transporter",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "transporté",
+			"present": {
+				"je": "transporte",
+				"tu": "transportes",
+				"il": "transporte",
+				"nous": "transportons",
+				"vous": "transportez",
+				"ils": "transportent"
+			},
+			"translations": {
+				"es": "transportar",
+				"en": "to carry"
+			},
+			"definitions": {
+				"fr": "Déplacer des personnes ou des choses d'un lieu à un autre.",
+				"es": "Llevar personas o cosas de un lugar a otro.",
+				"en": "Move people or things from one place to another."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "transportar",
+						"en": "to carry"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce bus transporte cinquante personnes.",
+					"es": "Este autobús transporta a cincuenta personas.",
+					"en": "This bus carries fifty people.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous transportons les cartons en voiture.",
+					"es": "Transportamos las cajas en coche.",
+					"en": "We carry the boxes by car.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "apporter",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "apporter",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "apporté",
+			"present": {
+				"je": "apporte",
+				"tu": "apportes",
+				"il": "apporte",
+				"nous": "apportons",
+				"vous": "apportez",
+				"ils": "apportent"
+			},
+			"translations": {
+				"es": "traer",
+				"en": "to bring"
+			},
+			"definitions": {
+				"fr": "Venir avec un objet pour le donner ou le déposer quelque part.",
+				"es": "Venir con algo para entregarlo o dejarlo en un lugar.",
+				"en": "Come with something to give it to someone or leave it somewhere."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "traer",
+						"en": "to bring"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tu peux apporter du pain ?",
+					"es": "¿Puedes traer pan?",
+					"en": "Can you bring some bread?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes amis ont apporté un gâteau.",
+					"es": "Mis amigos trajeron un pastel.",
+					"en": "My friends brought a cake.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "suivre",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "suivre",
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "suivi",
+			"present": {
+				"je": "suis",
+				"tu": "suis",
+				"il": "suit",
+				"nous": "suivons",
+				"vous": "suivez",
+				"ils": "suivent"
+			},
+			"translations": {
+				"es": "seguir",
+				"en": "to follow"
+			},
+			"definitions": {
+				"fr": "Aller derrière quelqu'un ou prendre un chemin indiqué.",
+				"es": "Ir detrás de alguien o tomar un camino indicado.",
+				"en": "Go behind someone or along a particular route."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "seguir",
+						"en": "to follow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Suivez cette rue jusqu'au pont.",
+					"es": "Siga esta calle hasta el puente.",
+					"en": "Follow this street to the bridge.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le chien suit son maître.",
+					"es": "El perro sigue a su dueño.",
+					"en": "The dog follows its owner.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tourner",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "tourner",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "tourné",
+			"present": {
+				"je": "tourne",
+				"tu": "tournes",
+				"il": "tourne",
+				"nous": "tournons",
+				"vous": "tournez",
+				"ils": "tournent"
+			},
+			"translations": {
+				"es": "girar",
+				"en": "to turn"
+			},
+			"definitions": {
+				"fr": "Changer de direction.",
+				"es": "Cambiar de dirección.",
+				"en": "Change direction."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "girar",
+						"en": "to turn"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tournez à droite après la banque.",
+					"es": "Gire a la derecha después del banco.",
+					"en": "Turn right after the bank.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons tourné à gauche trop tôt.",
+					"es": "Giramos a la izquierda demasiado pronto.",
+					"en": "We turned left too soon.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "s-arreter",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "s'arrêter",
+			"group": 1,
+			"auxiliary": "être",
+			"participle": "arrêté",
+			"reflexive": true,
+			"present": {
+				"je": "arrête",
+				"tu": "arrêtes",
+				"il": "arrête",
+				"nous": "arrêtons",
+				"vous": "arrêtez",
+				"ils": "arrêtent"
+			},
+			"translations": {
+				"es": "pararse",
+				"en": "to stop"
+			},
+			"definitions": {
+				"fr": "Cesser d'avancer.",
+				"es": "Dejar de avanzar.",
+				"en": "Stop moving forward."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pararse",
+						"en": "to stop"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bus s'arrête devant l'école.",
+					"es": "El autobús se para delante de la escuela.",
+					"en": "The bus stops in front of the school.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elles se sont arrêtées près du pont.",
+					"es": "Se pararon cerca del puente.",
+					"en": "They stopped near the bridge.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mourir",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "mourir",
+			"group": 3,
+			"auxiliary": "être",
+			"participle": "mort",
+			"present": {
+				"je": "meurs",
+				"tu": "meurs",
+				"il": "meurt",
+				"nous": "mourons",
+				"vous": "mourez",
+				"ils": "meurent"
+			},
+			"translations": {
+				"es": "morir",
+				"en": "to die"
+			},
+			"definitions": {
+				"fr": "Cesser de vivre.",
+				"es": "Dejar de vivir.",
+				"en": "Come to the end of life."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "morir",
+						"en": "to die"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cet écrivain est mort en 1900.",
+					"es": "Este escritor murió en 1900.",
+					"en": "This writer died in 1900.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Sans eau, ces plantes meurent.",
+					"es": "Sin agua, estas plantas mueren.",
+					"en": "Without water, these plants die.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "retourner",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "retourner",
+			"group": 1,
+			"auxiliary": "être",
+			"participle": "retourné",
+			"present": {
+				"je": "retourne",
+				"tu": "retournes",
+				"il": "retourne",
+				"nous": "retournons",
+				"vous": "retournez",
+				"ils": "retournent"
+			},
+			"translations": {
+				"es": "volver",
+				"en": "to go back"
+			},
+			"definitions": {
+				"fr": "Aller de nouveau dans un lieu où l'on a déjà été.",
+				"es": "Ir de nuevo a un lugar donde ya se estuvo.",
+				"en": "Go again to a place you have visited before."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "volver",
+						"en": "to go back"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je retourne à Lyon la semaine prochaine.",
+					"es": "Vuelvo a Lyon la semana que viene.",
+					"en": "I'm going back to Lyon next week.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elles sont retournées à la plage après le déjeuner.",
+					"es": "Volvieron a la playa después de almorzar.",
+					"en": "They went back to the beach after lunch.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "passer",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "passer",
+			"group": 1,
+			"auxiliary": "être",
+			"participle": "passé",
+			"present": {
+				"je": "passe",
+				"tu": "passes",
+				"il": "passe",
+				"nous": "passons",
+				"vous": "passez",
+				"ils": "passent"
+			},
+			"translations": {
+				"es": "pasar por",
+				"en": "to pass by"
+			},
+			"definitions": {
+				"fr": "Se déplacer près d'un lieu ou le traverser en chemin.",
+				"es": "Ir cerca de un lugar o atravesarlo de camino a otro.",
+				"en": "Go past or through a place on the way somewhere."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pasar por",
+						"en": "to pass by"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bus passe devant la mairie.",
+					"es": "El autobús pasa por delante del ayuntamiento.",
+					"en": "The bus goes past the town hall.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous sommes passés par le parc.",
+					"es": "Pasamos por el parque.",
+					"en": "We went through the park.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "revenir",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "revenir",
+			"group": 3,
+			"auxiliary": "être",
+			"participle": "revenu",
+			"present": {
+				"je": "reviens",
+				"tu": "reviens",
+				"il": "revient",
+				"nous": "revenons",
+				"vous": "revenez",
+				"ils": "reviennent"
+			},
+			"translations": {
+				"es": "regresar",
+				"en": "to come back"
+			},
+			"definitions": {
+				"fr": "Venir de nouveau au lieu où l'on était ou vers la personne qui parle.",
+				"es": "Volver al lugar donde se estaba o hacia la persona que habla.",
+				"en": "Come back to an earlier location or to the speaker."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "regresar",
+						"en": "to come back"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je reviens dans dix minutes.",
+					"es": "Vuelvo en diez minutos.",
+					"en": "I'll be back in ten minutes.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma sœur est revenue de vacances hier.",
+					"es": "Mi hermana volvió de vacaciones ayer.",
+					"en": "My sister came back from holiday yesterday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "devenir",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "devenir",
+			"group": 3,
+			"auxiliary": "être",
+			"participle": "devenu",
+			"present": {
+				"je": "deviens",
+				"tu": "deviens",
+				"il": "devient",
+				"nous": "devenons",
+				"vous": "devenez",
+				"ils": "deviennent"
+			},
+			"translations": {
+				"es": "convertirse en",
+				"en": "to become"
+			},
+			"definitions": {
+				"fr": "Commencer à être différent ou à avoir un nouveau rôle.",
+				"es": "Pasar a tener otra condición o un nuevo papel.",
+				"en": "Begin to have a different quality or role."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "convertirse en",
+						"en": "to become"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle est devenue médecin.",
+					"es": "Se hizo médica.",
+					"en": "She became a doctor.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les jours deviennent plus courts.",
+					"es": "Los días se hacen más cortos.",
+					"en": "The days are getting shorter.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "verifier",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "vérifier",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "vérifié",
+			"present": {
+				"je": "vérifie",
+				"tu": "vérifies",
+				"il": "vérifie",
+				"nous": "vérifions",
+				"vous": "vérifiez",
+				"ils": "vérifient"
+			},
+			"translations": {
+				"es": "comprobar",
+				"en": "to check"
+			},
+			"definitions": {
+				"fr": "Regarder avec attention pour savoir si une chose est correcte.",
+				"es": "Examinar algo para saber si es correcto.",
+				"en": "Look closely to make sure something is correct."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "comprobar",
+						"en": "to check"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vérifie l'heure du train.",
+					"es": "Compruebo la hora del tren.",
+					"en": "I check the train time.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu as vérifié ton adresse ?",
+					"es": "¿Has comprobado tu dirección?",
+					"en": "Did you check your address?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "vider",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "vider",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "vidé",
+			"present": {
+				"je": "vide",
+				"tu": "vides",
+				"il": "vide",
+				"nous": "vidons",
+				"vous": "videz",
+				"ils": "vident"
+			},
+			"translations": {
+				"es": "vaciar",
+				"en": "to empty"
+			},
+			"definitions": {
+				"fr": "Retirer tout le contenu d'un objet.",
+				"es": "Sacar todo el contenido de un objeto.",
+				"en": "Take everything out of a container."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "vaciar",
+						"en": "to empty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vide mon sac sur la table.",
+					"es": "Vacío mi bolso sobre la mesa.",
+					"en": "I empty my bag onto the table.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons vidé le placard.",
+					"es": "Vaciamos el armario.",
+					"en": "We emptied the cupboard.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "economiser",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "économiser",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "économisé",
+			"present": {
+				"je": "économise",
+				"tu": "économises",
+				"il": "économise",
+				"nous": "économisons",
+				"vous": "économisez",
+				"ils": "économisent"
+			},
+			"translations": {
+				"es": "ahorrar",
+				"en": "to save money"
+			},
+			"definitions": {
+				"fr": "Mettre de l'argent de côté pour plus tard.",
+				"es": "Guardar dinero para más adelante.",
+				"en": "Put money aside for later."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ahorrar",
+						"en": "to save money"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'économise pour acheter un vélo.",
+					"es": "Ahorro para comprar una bicicleta.",
+					"en": "I'm saving up to buy a bike.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous économisons vingt euros par mois.",
+					"es": "Ahorramos veinte euros al mes.",
+					"en": "We save twenty euros a month.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "depenser",
+			"type": "verb",
+			"level": "a2",
+			"theme": "actions",
+			"status": "draft",
+			"word": "dépenser",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "dépensé",
+			"present": {
+				"je": "dépense",
+				"tu": "dépenses",
+				"il": "dépense",
+				"nous": "dépensons",
+				"vous": "dépensez",
+				"ils": "dépensent"
+			},
+			"translations": {
+				"es": "gastar",
+				"en": "to spend"
+			},
+			"definitions": {
+				"fr": "Utiliser de l'argent pour payer quelque chose.",
+				"es": "Usar dinero para pagar algo.",
+				"en": "Use money to pay for something."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gastar",
+						"en": "to spend"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je dépense peu d'argent en vêtements.",
+					"es": "Gasto poco dinero en ropa.",
+					"en": "I spend little money on clothes.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Combien as-tu dépensé au marché ?",
+					"es": "¿Cuánto gastaste en el mercado?",
+					"en": "How much did you spend at the market?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
