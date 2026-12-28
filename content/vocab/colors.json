@@ -589,6 +589,153 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "couleur-turquoise",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "colors",
+			"status": "draft",
+			"word": "turquoise",
+			"forms": {
+				"m": "turquoise",
+				"f": "turquoise",
+				"mp": "turquoise",
+				"fp": "turquoise"
+			},
+			"translations": {
+				"es": "turquesa",
+				"en": "turquoise"
+			},
+			"definitions": {
+				"fr": "D'une couleur entre le bleu et le vert qui rappelle la pierre du même nom.",
+				"es": "De un color entre azul y verde como la piedra del mismo nombre.",
+				"en": "Of a colour between blue and green like the stone of the same name."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "turquesa",
+						"en": "turquoise"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La mer est turquoise près de la plage.",
+					"es": "El mar es turquesa cerca de la playa.",
+					"en": "The sea is turquoise near the beach.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle porte des boucles d'oreilles turquoise.",
+					"es": "Lleva pendientes de color turquesa.",
+					"en": "She's wearing turquoise earrings.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-dore",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "colors",
+			"status": "draft",
+			"word": "doré",
+			"forms": {
+				"m": "doré",
+				"f": "dorée",
+				"mp": "dorés",
+				"fp": "dorées"
+			},
+			"translations": {
+				"es": "dorado",
+				"en": "gold"
+			},
+			"definitions": {
+				"fr": "Dont la couleur rappelle celle de l'or.",
+				"es": "De un color parecido al del oro.",
+				"en": "Having the colour of gold."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dorado",
+						"en": "gold"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le cadre du miroir est doré.",
+					"es": "El marco del espejo es dorado.",
+					"en": "The mirror frame is gold in colour.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les feuilles deviennent dorées en automne.",
+					"es": "Las hojas se vuelven doradas en otoño.",
+					"en": "The leaves turn golden in autumn.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-argente",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "colors",
+			"status": "draft",
+			"word": "argenté",
+			"forms": {
+				"m": "argenté",
+				"f": "argentée",
+				"mp": "argentés",
+				"fp": "argentées"
+			},
+			"translations": {
+				"es": "plateado",
+				"en": "silver"
+			},
+			"definitions": {
+				"fr": "D'un gris brillant qui rappelle l'argent.",
+				"es": "De un gris brillante parecido a la plata.",
+				"en": "Shiny grey like silver."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "plateado",
+						"en": "silver"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le sac a un bouton argenté.",
+					"es": "El bolso tiene un botón plateado.",
+					"en": "The bag has a silver-coloured button.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a choisi des chaussures argentées.",
+					"es": "Eligió unos zapatos plateados.",
+					"en": "She chose silver shoes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
