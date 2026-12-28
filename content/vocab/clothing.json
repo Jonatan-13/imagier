@@ -716,19 +716,19 @@
 			"level": "a2",
 			"theme": "clothing",
 			"status": "draft",
-			"word": "talons",
+			"word": "chaussures à talons",
 			"grammar": {
 				"kind": "nounPhrase",
-				"gender": "m",
+				"gender": "f",
 				"number": "plural",
 				"article": "les"
 			},
 			"translations": {
-				"es": "tacones",
+				"es": "zapatos de tacón",
 				"en": "high heels"
 			},
 			"definitions": {
-				"fr": "Chaussures dont l'arrière du pied est surélevé.",
+				"fr": "Chaussures dont les talons surélèvent l’arrière du pied.",
 				"es": "Zapatos que elevan la parte trasera del pie.",
 				"en": "Shoes that raise the back of the foot."
 			},
@@ -755,6 +755,13 @@
 					"es": "Estos tacones son muy altos.",
 					"en": "These heels are too high.",
 					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle marche avec des chaussures à talons.",
+					"es": "Ella camina con zapatos de tacón.",
+					"en": "She walks in high heels.",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
