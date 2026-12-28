@@ -2282,6 +2282,566 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "mairie",
+			"type": "noun",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "mairie",
+			"gender": "f",
+			"article": "la",
+			"plural": "mairies",
+			"translations": {
+				"es": "ayuntamiento",
+				"en": "town hall"
+			},
+			"definitions": {
+				"fr": "Bâtiment où travaillent le maire et les services de la commune.",
+				"es": "Edificio donde trabajan el alcalde y los servicios municipales.",
+				"en": "Building where the mayor and local government staff work."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ayuntamiento",
+						"en": "town hall"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La mairie est sur la place centrale.",
+					"es": "El ayuntamiento está en la plaza central.",
+					"en": "The town hall is on the main square.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ils se marient à la mairie samedi.",
+					"es": "Se casan el sábado en el ayuntamiento.",
+					"en": "They're getting married at the town hall on Saturday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "commissariat",
+			"type": "noun",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "commissariat",
+			"gender": "m",
+			"article": "le",
+			"plural": "commissariats",
+			"translations": {
+				"es": "comisaría",
+				"en": "police station"
+			},
+			"definitions": {
+				"fr": "Bâtiment où travaillent des policiers et où le public peut les rencontrer.",
+				"es": "Edificio donde trabajan agentes de policía y atienden al público.",
+				"en": "Building where police officers work and meet the public."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "comisaría",
+						"en": "police station"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le commissariat est près de la gare.",
+					"es": "La comisaría está cerca de la estación.",
+					"en": "The police station is near the station.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je vais au commissariat pour signaler un vol.",
+					"es": "Voy a la comisaría para denunciar un robo.",
+					"en": "I'm going to the police station to report a theft.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "caserne-de-pompiers",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "caserne de pompiers",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "la",
+				"plural": "casernes de pompiers"
+			},
+			"translations": {
+				"es": "estación de bomberos",
+				"en": "fire station"
+			},
+			"definitions": {
+				"fr": "Bâtiment où les pompiers gardent leurs véhicules et leur matériel.",
+				"es": "Edificio donde los bomberos guardan sus vehículos y equipos.",
+				"en": "Building where firefighters keep their vehicles and equipment."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "estación de bomberos",
+						"en": "fire station"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un camion sort de la caserne de pompiers.",
+					"es": "Un camión sale de la estación de bomberos.",
+					"en": "A truck leaves the fire station.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Notre classe visite la caserne de pompiers.",
+					"es": "Nuestra clase visita la estación de bomberos.",
+					"en": "Our class is visiting the fire station.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "palais-de-justice",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "palais de justice",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "palais de justice"
+			},
+			"translations": {
+				"es": "palacio de justicia",
+				"en": "courthouse"
+			},
+			"definitions": {
+				"fr": "Bâtiment où les tribunaux tiennent leurs audiences.",
+				"es": "Edificio donde los tribunales celebran audiencias.",
+				"en": "Building where courts hold hearings."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "palacio de justicia",
+						"en": "courthouse"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'avocate entre dans le palais de justice.",
+					"es": "La abogada entra en el palacio de justicia.",
+					"en": "The lawyer enters the courthouse.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bus s'arrête devant le palais de justice.",
+					"es": "El autobús para frente al palacio de justicia.",
+					"en": "The bus stops outside the courthouse.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "usine",
+			"type": "noun",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "usine",
+			"gender": "f",
+			"article": "l'",
+			"plural": "usines",
+			"translations": {
+				"es": "fábrica",
+				"en": "factory"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on fabrique des produits à l'aide de machines.",
+				"es": "Lugar donde se elaboran productos con máquinas.",
+				"en": "Place where machines are used to make products."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "fábrica",
+						"en": "factory"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon oncle travaille dans une usine.",
+					"es": "Mi tío trabaja en una fábrica.",
+					"en": "My uncle works in a factory.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette usine fabrique des vélos.",
+					"es": "Esta fábrica produce bicicletas.",
+					"en": "This factory makes bicycles.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "carrefour",
+			"type": "noun",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "carrefour",
+			"gender": "m",
+			"article": "le",
+			"plural": "carrefours",
+			"translations": {
+				"es": "cruce",
+				"en": "crossroads"
+			},
+			"definitions": {
+				"fr": "Endroit où plusieurs routes se rencontrent.",
+				"es": "Lugar donde se encuentran varias calles o carreteras.",
+				"en": "Place where roads meet."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cruce",
+						"en": "crossroads"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tournez à gauche au prochain carrefour.",
+					"es": "Gire a la izquierda en el próximo cruce.",
+					"en": "Turn left at the next crossroads.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a un feu au carrefour.",
+					"es": "Hay un semáforo en el cruce.",
+					"en": "There's a traffic light at the crossroads.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "trottoir",
+			"type": "noun",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "trottoir",
+			"gender": "m",
+			"article": "le",
+			"plural": "trottoirs",
+			"translations": {
+				"es": "acera",
+				"en": "pavement"
+			},
+			"definitions": {
+				"fr": "Partie de la rue réservée aux piétons le long de la chaussée.",
+				"es": "Parte de la calle junto a la calzada destinada a los peatones.",
+				"en": "Path for pedestrians along the side of a road."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "acera",
+						"en": "pavement"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous marchons sur le trottoir.",
+					"es": "Caminamos por la acera.",
+					"en": "We walk along the pavement.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le trottoir est trop étroit pour la poussette.",
+					"es": "La acera es demasiado estrecha para el cochecito.",
+					"en": "The pavement is too narrow for the pushchair.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "campagne",
+			"type": "noun",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "campagne",
+			"gender": "f",
+			"article": "la",
+			"plural": "campagnes",
+			"translations": {
+				"es": "campo",
+				"en": "countryside"
+			},
+			"definitions": {
+				"fr": "Espace rural en dehors des villes.",
+				"es": "Zona rural fuera de las ciudades.",
+				"en": "Rural area outside towns and cities."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "campo",
+						"en": "countryside"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes parents vivent à la campagne.",
+					"es": "Mis padres viven en el campo.",
+					"en": "My parents live in the countryside.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous passons le week-end à la campagne.",
+					"es": "Pasamos el fin de semana en el campo.",
+					"en": "We're spending the weekend in the countryside.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "camping",
+			"type": "noun",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "camping",
+			"gender": "m",
+			"article": "le",
+			"plural": "campings",
+			"translations": {
+				"es": "campamento",
+				"en": "campsite"
+			},
+			"definitions": {
+				"fr": "Terrain aménagé pour les tentes et les caravanes.",
+				"es": "Terreno acondicionado para tiendas de campaña y caravanas.",
+				"en": "Site with facilities for tents and caravans."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "campamento",
+						"en": "campsite"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le camping est au bord du lac.",
+					"es": "El campamento está junto al lago.",
+					"en": "The campsite is by the lake.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons réservé une place au camping.",
+					"es": "Reservamos una parcela en el campamento.",
+					"en": "We booked a pitch at the campsite.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sous-sol",
+			"type": "noun",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "sous-sol",
+			"gender": "m",
+			"article": "le",
+			"plural": "sous-sols",
+			"translations": {
+				"es": "sótano",
+				"en": "basement"
+			},
+			"definitions": {
+				"fr": "Partie d'un bâtiment située sous le niveau du sol.",
+				"es": "Parte de un edificio situada por debajo del nivel del suelo.",
+				"en": "Part of a building below ground level."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sótano",
+						"en": "basement"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La buanderie est au sous-sol.",
+					"es": "El lavadero está en el sótano.",
+					"en": "The laundry room is in the basement.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je descends au sous-sol chercher mon vélo.",
+					"es": "Bajo al sótano a buscar mi bicicleta.",
+					"en": "I'm going down to the basement to get my bike.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "frontiere",
+			"type": "noun",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "frontière",
+			"gender": "f",
+			"article": "la",
+			"plural": "frontières",
+			"translations": {
+				"es": "frontera",
+				"en": "border"
+			},
+			"definitions": {
+				"fr": "Limite entre deux pays.",
+				"es": "Límite entre dos países.",
+				"en": "Boundary between two countries."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "frontera",
+						"en": "border"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous traversons la frontière en train.",
+					"es": "Cruzamos la frontera en tren.",
+					"en": "We cross the border by train.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le village est proche de la frontière.",
+					"es": "El pueblo está cerca de la frontera.",
+					"en": "The village is close to the border.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "capitale",
+			"type": "noun",
+			"level": "a2",
+			"theme": "places",
+			"status": "draft",
+			"word": "capitale",
+			"gender": "f",
+			"article": "la",
+			"plural": "capitales",
+			"translations": {
+				"es": "capital",
+				"en": "capital city"
+			},
+			"definitions": {
+				"fr": "Ville où se trouve généralement le gouvernement d'un pays.",
+				"es": "Ciudad donde suele estar el gobierno de un país.",
+				"en": "City where a country's government is usually based."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "capital",
+						"en": "capital city"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Paris est la capitale de la France.",
+					"es": "París es la capital de Francia.",
+					"en": "Paris is the capital of France.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Quelle est la capitale de ton pays ?",
+					"es": "¿Cuál es la capital de tu país?",
+					"en": "What's the capital of your country?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
