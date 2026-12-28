@@ -1,0 +1,2260 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "time",
+	"entries": [
+		{
+			"id": "jour",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "jour",
+			"gender": "m",
+			"article": "le",
+			"plural": "jours",
+			"translations": {
+				"es": "día",
+				"en": "day"
+			},
+			"definitions": {
+				"fr": "Période de vingt-quatre heures.",
+				"es": "Período de veinticuatro horas.",
+				"en": "Period of twenty-four hours."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "día",
+						"en": "day"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lis chaque jour.",
+					"es": "Leo cada día.",
+					"en": "I read every day.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le voyage dure trois jours.",
+					"es": "El viaje dura tres días.",
+					"en": "The trip lasts three days.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "semaine",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "semaine",
+			"gender": "f",
+			"article": "la",
+			"plural": "semaines",
+			"translations": {
+				"es": "semana",
+				"en": "week"
+			},
+			"definitions": {
+				"fr": "Période de sept jours.",
+				"es": "Período de siete días.",
+				"en": "Period of seven days."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "semana",
+						"en": "week"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La semaine commence lundi.",
+					"es": "La semana empieza el lunes.",
+					"en": "The week starts on Monday.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je reste deux semaines.",
+					"es": "Me quedo dos semanas.",
+					"en": "I'm staying for two weeks.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mois",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "mois",
+			"gender": "m",
+			"article": "le",
+			"plural": "mois",
+			"translations": {
+				"es": "mes",
+				"en": "month"
+			},
+			"definitions": {
+				"fr": "Une des douze parties de l'année.",
+				"es": "Una de las doce partes del año.",
+				"en": "One of the twelve parts of a year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mes",
+						"en": "month"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quel mois sommes-nous ?",
+					"es": "¿En qué mes estamos?",
+					"en": "What month is it?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je pars dans un mois.",
+					"es": "Me voy dentro de un mes.",
+					"en": "I'm leaving in a month.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "annee",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "année",
+			"gender": "f",
+			"article": "l'",
+			"plural": "années",
+			"translations": {
+				"es": "año",
+				"en": "year"
+			},
+			"definitions": {
+				"fr": "Période de douze mois.",
+				"es": "Período de doce meses.",
+				"en": "Period of twelve months."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "año",
+						"en": "year"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cette année, je commence le français.",
+					"es": "Este año empiezo a estudiar francés.",
+					"en": "I'm starting French this year.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Bonne année !",
+					"es": "¡Feliz año nuevo!",
+					"en": "Happy New Year!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "aujourd-hui",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "aujourd'hui",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hoy",
+				"en": "today"
+			},
+			"definitions": {
+				"fr": "Le jour où l'on parle.",
+				"es": "El día en que se habla.",
+				"en": "The current day."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hoy",
+						"en": "today"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Aujourd'hui, je travaille.",
+					"es": "Hoy trabajo.",
+					"en": "I'm working today.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On est quel jour aujourd'hui ?",
+					"es": "¿Qué día es hoy?",
+					"en": "What day is it today?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "demain",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "demain",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "mañana",
+				"en": "tomorrow"
+			},
+			"definitions": {
+				"fr": "Le jour après aujourd'hui.",
+				"es": "El día después de hoy.",
+				"en": "The day after today."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mañana",
+						"en": "tomorrow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Demain, je vais au marché.",
+					"es": "Mañana voy al mercado.",
+					"en": "I'm going to the market tomorrow.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu viens demain ?",
+					"es": "¿Vienes mañana?",
+					"en": "Are you coming tomorrow?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "hier",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "hier",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "ayer",
+				"en": "yesterday"
+			},
+			"definitions": {
+				"fr": "Le jour avant aujourd'hui.",
+				"es": "El día anterior a hoy.",
+				"en": "The day before today."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ayer",
+						"en": "yesterday"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Hier, il a plu.",
+					"es": "Ayer llovió.",
+					"en": "It rained yesterday.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai vu Léa hier.",
+					"es": "Vi a Léa ayer.",
+					"en": "I saw Léa yesterday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "matin",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "matin",
+			"gender": "m",
+			"article": "le",
+			"plural": "matins",
+			"translations": {
+				"es": "mañana",
+				"en": "morning"
+			},
+			"definitions": {
+				"fr": "Partie de la journée avant midi.",
+				"es": "Parte del día anterior al mediodía.",
+				"en": "Part of the day before noon."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mañana",
+						"en": "morning"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je cours le matin.",
+					"es": "Corro por la mañana.",
+					"en": "I run in the morning.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce matin, il fait froid.",
+					"es": "Esta mañana hace frío.",
+					"en": "It's cold this morning.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "apres-midi",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "après-midi",
+			"gender": "m",
+			"article": "l'",
+			"plural": "après-midis",
+			"translations": {
+				"es": "tarde",
+				"en": "afternoon"
+			},
+			"definitions": {
+				"fr": "Partie de la journée entre midi et le soir.",
+				"es": "Parte del día entre el mediodía y la noche.",
+				"en": "Part of the day between noon and evening."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tarde",
+						"en": "afternoon"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cet après-midi, je vais au parc.",
+					"es": "Esta tarde voy al parque.",
+					"en": "I'm going to the park this afternoon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le magasin ouvre l'après-midi.",
+					"es": "La tienda abre por la tarde.",
+					"en": "The shop opens in the afternoon.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "soir",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "soir",
+			"gender": "m",
+			"article": "le",
+			"plural": "soirs",
+			"translations": {
+				"es": "tarde / noche",
+				"en": "evening"
+			},
+			"definitions": {
+				"fr": "Fin de la journée avant la nuit.",
+				"es": "Última parte del día antes de la noche.",
+				"en": "End of the day before night."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tarde / noche",
+						"en": "evening"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lis le soir.",
+					"es": "Leo por la noche.",
+					"en": "I read in the evening.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On sort ce soir ?",
+					"es": "¿Salimos esta noche?",
+					"en": "Shall we go out this evening?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "heure",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "heure",
+			"gender": "f",
+			"article": "l'",
+			"plural": "heures",
+			"translations": {
+				"es": "hora",
+				"en": "hour"
+			},
+			"definitions": {
+				"fr": "Durée de soixante minutes ou indication du moment de la journée.",
+				"es": "Período de sesenta minutos o indicación del momento del día.",
+				"en": "Period of sixty minutes or a time of day."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hora",
+						"en": "hour"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quelle heure est-il ?",
+					"es": "¿Qué hora es?",
+					"en": "What time is it?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le cours dure une heure.",
+					"es": "La clase dura una hora.",
+					"en": "The lesson lasts an hour.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "minute",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "minute",
+			"gender": "f",
+			"article": "la",
+			"plural": "minutes",
+			"translations": {
+				"es": "minuto",
+				"en": "minute"
+			},
+			"definitions": {
+				"fr": "Durée de soixante secondes.",
+				"es": "Período de sesenta segundos.",
+				"en": "Period of sixty seconds."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "minuto",
+						"en": "minute"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Attends une minute.",
+					"es": "Espera un minuto.",
+					"en": "Wait a minute.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bus arrive dans cinq minutes.",
+					"es": "El autobús llega en cinco minutos.",
+					"en": "The bus arrives in five minutes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "seconde",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "seconde",
+			"gender": "f",
+			"article": "la",
+			"plural": "secondes",
+			"translations": {
+				"es": "segundo",
+				"en": "second"
+			},
+			"definitions": {
+				"fr": "Un soixantième de minute.",
+				"es": "Una de las sesenta partes iguales de un minuto.",
+				"en": "One sixtieth of a minute."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "segundo",
+						"en": "second"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Une minute dure soixante secondes.",
+					"es": "Un minuto dura sesenta segundos.",
+					"en": "A minute lasts sixty seconds.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Attends une seconde !",
+					"es": "¡Espera un segundo!",
+					"en": "Wait a second!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lundi",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "lundi",
+			"gender": "m",
+			"article": "le",
+			"plural": "lundis",
+			"translations": {
+				"es": "lunes",
+				"en": "Monday"
+			},
+			"definitions": {
+				"fr": "Premier jour de la semaine quand elle commence le lundi.",
+				"es": "Primer día de la semana cuando empieza el lunes.",
+				"en": "The first day of a week starting on Monday."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lunes",
+						"en": "Monday"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le lundi, je travaille.",
+					"es": "Los lunes trabajo.",
+					"en": "I work on Mondays.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "À lundi !",
+					"es": "¡Hasta el lunes!",
+					"en": "See you on Monday!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mardi",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "mardi",
+			"gender": "m",
+			"article": "le",
+			"plural": "mardis",
+			"translations": {
+				"es": "martes",
+				"en": "Tuesday"
+			},
+			"definitions": {
+				"fr": "Deuxième jour de la semaine quand elle commence le lundi.",
+				"es": "Segundo día de la semana cuando empieza el lunes.",
+				"en": "The second day of a week starting on Monday."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "martes",
+						"en": "Tuesday"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mardi, je vais chez le dentiste.",
+					"es": "El martes voy al dentista.",
+					"en": "I'm going to the dentist on Tuesday.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons cours le mardi.",
+					"es": "Tenemos clase los martes.",
+					"en": "We have class on Tuesdays.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mercredi",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "mercredi",
+			"gender": "m",
+			"article": "le",
+			"plural": "mercredis",
+			"translations": {
+				"es": "miércoles",
+				"en": "Wednesday"
+			},
+			"definitions": {
+				"fr": "Troisième jour de la semaine quand elle commence le lundi.",
+				"es": "Tercer día de la semana cuando empieza el lunes.",
+				"en": "The third day of a week starting on Monday."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "miércoles",
+						"en": "Wednesday"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le mercredi, je nage.",
+					"es": "Los miércoles nado.",
+					"en": "I swim on Wednesdays.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu es libre mercredi ?",
+					"es": "¿Estás libre el miércoles?",
+					"en": "Are you free on Wednesday?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "jeudi",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "jeudi",
+			"gender": "m",
+			"article": "le",
+			"plural": "jeudis",
+			"translations": {
+				"es": "jueves",
+				"en": "Thursday"
+			},
+			"definitions": {
+				"fr": "Quatrième jour de la semaine quand elle commence le lundi.",
+				"es": "Cuarto día de la semana cuando empieza el lunes.",
+				"en": "The fourth day of a week starting on Monday."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "jueves",
+						"en": "Thursday"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le musée ferme le jeudi.",
+					"es": "El museo cierra los jueves.",
+					"en": "The museum closes on Thursdays.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je pars jeudi matin.",
+					"es": "Me voy el jueves por la mañana.",
+					"en": "I'm leaving on Thursday morning.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "vendredi",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "vendredi",
+			"gender": "m",
+			"article": "le",
+			"plural": "vendredis",
+			"translations": {
+				"es": "viernes",
+				"en": "Friday"
+			},
+			"definitions": {
+				"fr": "Cinquième jour de la semaine quand elle commence le lundi.",
+				"es": "Quinto día de la semana cuando empieza el lunes.",
+				"en": "The fifth day of a week starting on Monday."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "viernes",
+						"en": "Friday"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous dînons ensemble vendredi.",
+					"es": "Cenamos juntos el viernes.",
+					"en": "We're having dinner together on Friday.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le vendredi, je finis tôt.",
+					"es": "Los viernes termino temprano.",
+					"en": "I finish early on Fridays.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "samedi",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "samedi",
+			"gender": "m",
+			"article": "le",
+			"plural": "samedis",
+			"translations": {
+				"es": "sábado",
+				"en": "Saturday"
+			},
+			"definitions": {
+				"fr": "Sixième jour de la semaine quand elle commence le lundi.",
+				"es": "Sexto día de la semana cuando empieza el lunes.",
+				"en": "The sixth day of a week starting on Monday."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sábado",
+						"en": "Saturday"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "On se voit samedi ?",
+					"es": "¿Nos vemos el sábado?",
+					"en": "Shall we meet on Saturday?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le samedi, je fais les courses.",
+					"es": "Los sábados hago la compra.",
+					"en": "I do my shopping on Saturdays.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dimanche",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "dimanche",
+			"gender": "m",
+			"article": "le",
+			"plural": "dimanches",
+			"translations": {
+				"es": "domingo",
+				"en": "Sunday"
+			},
+			"definitions": {
+				"fr": "Septième jour de la semaine quand elle commence le lundi.",
+				"es": "Séptimo día de la semana cuando empieza el lunes.",
+				"en": "The seventh day of a week starting on Monday."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "domingo",
+						"en": "Sunday"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je me repose le dimanche.",
+					"es": "Descanso los domingos.",
+					"en": "I rest on Sundays.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Dimanche, nous allons à la plage.",
+					"es": "El domingo vamos a la playa.",
+					"en": "We're going to the beach on Sunday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "janvier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "janvier",
+			"gender": "m",
+			"article": "le",
+			"plural": "janviers",
+			"translations": {
+				"es": "enero",
+				"en": "January"
+			},
+			"definitions": {
+				"fr": "Premier mois de l'année.",
+				"es": "Primer mes del año.",
+				"en": "The first month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "enero",
+						"en": "January"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'année commence en janvier.",
+					"es": "El año empieza en enero.",
+					"en": "The year starts in January.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je rentre le trois janvier.",
+					"es": "Regreso el tres de enero.",
+					"en": "I return on January third.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fevrier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "février",
+			"gender": "m",
+			"article": "le",
+			"plural": "févriers",
+			"translations": {
+				"es": "febrero",
+				"en": "February"
+			},
+			"definitions": {
+				"fr": "Deuxième mois de l'année.",
+				"es": "Segundo mes del año.",
+				"en": "The second month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "febrero",
+						"en": "February"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Février est le mois le plus court.",
+					"es": "Febrero es el mes más corto.",
+					"en": "February is the shortest month.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma sœur est née en février.",
+					"es": "Mi hermana nació en febrero.",
+					"en": "My sister was born in February.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mars",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "mars",
+			"gender": "m",
+			"article": "le",
+			"plural": "mars",
+			"translations": {
+				"es": "marzo",
+				"en": "March"
+			},
+			"definitions": {
+				"fr": "Troisième mois de l'année.",
+				"es": "Tercer mes del año.",
+				"en": "The third month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "marzo",
+						"en": "March"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon anniversaire est en mars.",
+					"es": "Mi cumpleaños es en marzo.",
+					"en": "My birthday is in March.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le cours commence le premier mars.",
+					"es": "El curso empieza el primero de marzo.",
+					"en": "The course starts on March first.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "avril",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "avril",
+			"gender": "m",
+			"article": "l'",
+			"plural": "avrils",
+			"translations": {
+				"es": "abril",
+				"en": "April"
+			},
+			"definitions": {
+				"fr": "Quatrième mois de l'année.",
+				"es": "Cuarto mes del año.",
+				"en": "The fourth month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "abril",
+						"en": "April"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "En avril, les fleurs sont belles.",
+					"es": "En abril las flores están bonitas.",
+					"en": "The flowers are beautiful in April.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le mois d'avril a trente jours.",
+					"es": "Abril tiene treinta días.",
+					"en": "April has thirty days.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mai",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "mai",
+			"gender": "m",
+			"article": "le",
+			"plural": "mais",
+			"translations": {
+				"es": "mayo",
+				"en": "May"
+			},
+			"definitions": {
+				"fr": "Cinquième mois de l'année.",
+				"es": "Quinto mes del año.",
+				"en": "The fifth month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mayo",
+						"en": "May"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vais à Paris en mai.",
+					"es": "Voy a París en mayo.",
+					"en": "I'm going to Paris in May.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le magasin ferme le premier mai.",
+					"es": "La tienda cierra el primero de mayo.",
+					"en": "The shop closes on May first.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "juin",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "juin",
+			"gender": "m",
+			"article": "le",
+			"plural": "juins",
+			"translations": {
+				"es": "junio",
+				"en": "June"
+			},
+			"definitions": {
+				"fr": "Sixième mois de l'année.",
+				"es": "Sexto mes del año.",
+				"en": "The sixth month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "junio",
+						"en": "June"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les examens sont en juin.",
+					"es": "Los exámenes son en junio.",
+					"en": "The exams are in June.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il arrive le dix juin.",
+					"es": "Llega el diez de junio.",
+					"en": "He arrives on June tenth.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "juillet",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "juillet",
+			"gender": "m",
+			"article": "le",
+			"plural": "juillets",
+			"translations": {
+				"es": "julio",
+				"en": "July"
+			},
+			"definitions": {
+				"fr": "Septième mois de l'année.",
+				"es": "Séptimo mes del año.",
+				"en": "The seventh month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "julio",
+						"en": "July"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous partons en juillet.",
+					"es": "Nos vamos en julio.",
+					"en": "We're leaving in July.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le quatorze juillet, il y a une fête.",
+					"es": "El catorce de julio hay una fiesta.",
+					"en": "There's a celebration on July fourteenth.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "aout",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "août",
+			"gender": "m",
+			"article": "l'",
+			"plural": "aoûts",
+			"translations": {
+				"es": "agosto",
+				"en": "August"
+			},
+			"definitions": {
+				"fr": "Huitième mois de l'année.",
+				"es": "Octavo mes del año.",
+				"en": "The eighth month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "agosto",
+						"en": "August"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis en vacances en août.",
+					"es": "Estoy de vacaciones en agosto.",
+					"en": "I'm on holiday in August.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le mois d'août a trente et un jours.",
+					"es": "Agosto tiene treinta y un días.",
+					"en": "August has thirty-one days.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "septembre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "septembre",
+			"gender": "m",
+			"article": "le",
+			"plural": "septembres",
+			"translations": {
+				"es": "septiembre",
+				"en": "September"
+			},
+			"definitions": {
+				"fr": "Neuvième mois de l'année.",
+				"es": "Noveno mes del año.",
+				"en": "The ninth month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "septiembre",
+						"en": "September"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'école commence en septembre.",
+					"es": "La escuela empieza en septiembre.",
+					"en": "School starts in September.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous déménageons le cinq septembre.",
+					"es": "Nos mudamos el cinco de septiembre.",
+					"en": "We're moving on September fifth.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "octobre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "octobre",
+			"gender": "m",
+			"article": "l'",
+			"plural": "octobres",
+			"translations": {
+				"es": "octubre",
+				"en": "October"
+			},
+			"definitions": {
+				"fr": "Dixième mois de l'année.",
+				"es": "Décimo mes del año.",
+				"en": "The tenth month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "octubre",
+						"en": "October"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "En octobre, les feuilles changent de couleur.",
+					"es": "En octubre las hojas cambian de color.",
+					"en": "The leaves change colour in October.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon frère est né en octobre.",
+					"es": "Mi hermano nació en octubre.",
+					"en": "My brother was born in October.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "novembre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "novembre",
+			"gender": "m",
+			"article": "le",
+			"plural": "novembres",
+			"translations": {
+				"es": "noviembre",
+				"en": "November"
+			},
+			"definitions": {
+				"fr": "Onzième mois de l'année.",
+				"es": "Undécimo mes del año.",
+				"en": "The eleventh month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "noviembre",
+						"en": "November"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il pleut souvent ici en novembre.",
+					"es": "Aquí llueve a menudo en noviembre.",
+					"en": "It often rains here in November.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le concert est le vingt novembre.",
+					"es": "El concierto es el veinte de noviembre.",
+					"en": "The concert is on November twentieth.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "decembre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "décembre",
+			"gender": "m",
+			"article": "le",
+			"plural": "décembres",
+			"translations": {
+				"es": "diciembre",
+				"en": "December"
+			},
+			"definitions": {
+				"fr": "Douzième mois de l'année.",
+				"es": "Duodécimo mes del año.",
+				"en": "The twelfth month of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "diciembre",
+						"en": "December"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "En décembre, je rends visite à ma famille.",
+					"es": "En diciembre visito a mi familia.",
+					"en": "I visit my family in December.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'année finit le trente et un décembre.",
+					"es": "El año termina el treinta y uno de diciembre.",
+					"en": "The year ends on December thirty-first.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "saison",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "saison",
+			"gender": "f",
+			"article": "la",
+			"plural": "saisons",
+			"translations": {
+				"es": "estación",
+				"en": "season"
+			},
+			"definitions": {
+				"fr": "Une des quatre grandes périodes de l'année dans les régions tempérées.",
+				"es": "Uno de los cuatro grandes períodos del año en las regiones templadas.",
+				"en": "One of four main parts of the year in temperate regions."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "estación",
+						"en": "season"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quelle est ta saison préférée ?",
+					"es": "¿Cuál es tu estación favorita?",
+					"en": "What's your favourite season?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les saisons changent.",
+					"es": "Las estaciones cambian.",
+					"en": "The seasons change.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "printemps",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "printemps",
+			"gender": "m",
+			"article": "le",
+			"plural": "printemps",
+			"translations": {
+				"es": "primavera",
+				"en": "spring"
+			},
+			"definitions": {
+				"fr": "Saison entre l'hiver et l'été.",
+				"es": "Estación entre el invierno y el verano.",
+				"en": "Season between winter and summer."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "primavera",
+						"en": "spring"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Au printemps, les fleurs poussent.",
+					"es": "En primavera crecen las flores.",
+					"en": "Flowers grow in spring.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'aime le printemps.",
+					"es": "Me gusta la primavera.",
+					"en": "I like spring.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ete",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "été",
+			"gender": "m",
+			"article": "l'",
+			"plural": "étés",
+			"translations": {
+				"es": "verano",
+				"en": "summer"
+			},
+			"definitions": {
+				"fr": "Saison entre le printemps et l'automne.",
+				"es": "Estación entre la primavera y el otoño.",
+				"en": "Season between spring and autumn."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "verano",
+						"en": "summer"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "En été, je nage souvent.",
+					"es": "En verano nado a menudo.",
+					"en": "I swim often in summer.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cet été, nous restons ici.",
+					"es": "Este verano nos quedamos aquí.",
+					"en": "We're staying here this summer.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "automne",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "automne",
+			"gender": "m",
+			"article": "l'",
+			"plural": "automnes",
+			"translations": {
+				"es": "otoño",
+				"en": "autumn"
+			},
+			"definitions": {
+				"fr": "Saison entre l'été et l'hiver.",
+				"es": "Estación entre el verano y el invierno.",
+				"en": "Season between summer and winter."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "otoño",
+						"en": "autumn"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "En automne, les feuilles tombent.",
+					"es": "En otoño caen las hojas.",
+					"en": "The leaves fall in autumn.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'automne commence bientôt.",
+					"es": "El otoño empieza pronto.",
+					"en": "Autumn starts soon.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "hiver",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "hiver",
+			"gender": "m",
+			"article": "l'",
+			"plural": "hivers",
+			"translations": {
+				"es": "invierno",
+				"en": "winter"
+			},
+			"definitions": {
+				"fr": "Saison entre l'automne et le printemps.",
+				"es": "Estación entre el otoño y la primavera.",
+				"en": "Season between autumn and spring."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "invierno",
+						"en": "winter"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "En hiver, il fait froid ici.",
+					"es": "En invierno hace frío aquí.",
+					"en": "It's cold here in winter.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cet hiver, je vais à la montagne.",
+					"es": "Este invierno voy a la montaña.",
+					"en": "I'm going to the mountains this winter.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "midi",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "midi",
+			"gender": "m",
+			"article": "le",
+			"plural": "midis",
+			"translations": {
+				"es": "mediodía",
+				"en": "noon"
+			},
+			"definitions": {
+				"fr": "Douze heures au milieu de la journée.",
+				"es": "Las doce del día.",
+				"en": "Twelve o'clock in the middle of the day."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mediodía",
+						"en": "noon"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il est midi.",
+					"es": "Es mediodía.",
+					"en": "It's noon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je déjeune à midi.",
+					"es": "Almuerzo al mediodía.",
+					"en": "I have lunch at noon.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "minuit",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "minuit",
+			"gender": "m",
+			"article": "le",
+			"plural": "minuits",
+			"translations": {
+				"es": "medianoche",
+				"en": "midnight"
+			},
+			"definitions": {
+				"fr": "Douze heures la nuit, au passage d'un jour au suivant.",
+				"es": "Las doce de la noche, al cambiar de día.",
+				"en": "Twelve at night when one day ends and the next begins."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "medianoche",
+						"en": "midnight"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il est minuit.",
+					"es": "Es medianoche.",
+					"en": "It's midnight.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le train arrive à minuit.",
+					"es": "El tren llega a medianoche.",
+					"en": "The train arrives at midnight.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tot",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "tôt",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "temprano",
+				"en": "early"
+			},
+			"definitions": {
+				"fr": "Au début d'une période ou avant l'heure habituelle.",
+				"es": "Al principio de un período o antes de la hora habitual.",
+				"en": "Near the beginning of a period or before the usual time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "temprano",
+						"en": "early"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je me lève tôt.",
+					"es": "Me levanto temprano.",
+					"en": "I get up early.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu arrives trop tôt.",
+					"es": "Llegas demasiado temprano.",
+					"en": "You're arriving too early.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tard",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "tard",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "tarde",
+				"en": "late"
+			},
+			"definitions": {
+				"fr": "Vers la fin d'une période ou après l'heure habituelle.",
+				"es": "Al final de un período o después de la hora habitual.",
+				"en": "Near the end of a period or after the usual time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tarde",
+						"en": "late"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il est tard.",
+					"es": "Es tarde.",
+					"en": "It's late.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle se couche tard.",
+					"es": "Se acuesta tarde.",
+					"en": "She goes to bed late.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "maintenant",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "maintenant",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "ahora",
+				"en": "now"
+			},
+			"definitions": {
+				"fr": "Au moment où l'on parle.",
+				"es": "En el momento en que se habla.",
+				"en": "At the present moment."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ahora",
+						"en": "now"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "On part maintenant ?",
+					"es": "¿Nos vamos ahora?",
+					"en": "Shall we leave now?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je suis prêt maintenant.",
+					"es": "Ahora estoy listo.",
+					"en": "I'm ready now.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bientot",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "bientôt",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "pronto",
+				"en": "soon"
+			},
+			"definitions": {
+				"fr": "Dans peu de temps.",
+				"es": "Dentro de poco tiempo.",
+				"en": "In a short time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pronto",
+						"en": "soon"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bus arrive bientôt.",
+					"es": "El autobús llega pronto.",
+					"en": "The bus will be here soon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On se voit bientôt.",
+					"es": "Nos vemos pronto.",
+					"en": "We'll see each other soon.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "toujours",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "toujours",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "siempre",
+				"en": "always"
+			},
+			"definitions": {
+				"fr": "À chaque fois.",
+				"es": "En todas las ocasiones.",
+				"en": "Every time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "siempre",
+						"en": "always"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prends toujours le bus.",
+					"es": "Siempre tomo el autobús.",
+					"en": "I always take the bus.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est toujours à l'heure.",
+					"es": "Siempre llega a tiempo.",
+					"en": "She's always on time.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "jamais",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "jamais",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "nunca",
+				"en": "never"
+			},
+			"definitions": {
+				"fr": "À aucun moment, souvent avec « ne ».",
+				"es": "En ningún momento.",
+				"en": "At no time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "nunca",
+						"en": "never"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je ne bois jamais de café.",
+					"es": "Nunca tomo café.",
+					"en": "I never drink coffee.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous ne travaillons jamais le dimanche.",
+					"es": "Nunca trabajamos los domingos.",
+					"en": "We never work on Sundays.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "souvent",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "souvent",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "a menudo",
+				"en": "often"
+			},
+			"definitions": {
+				"fr": "De nombreuses fois.",
+				"es": "Muchas veces.",
+				"en": "Many times."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "a menudo",
+						"en": "often"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tu viens souvent ici ?",
+					"es": "¿Vienes aquí a menudo?",
+					"en": "Do you come here often?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je lis souvent le soir.",
+					"es": "Leo a menudo por la noche.",
+					"en": "I often read in the evening.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "parfois",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "parfois",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "a veces",
+				"en": "sometimes"
+			},
+			"definitions": {
+				"fr": "De temps en temps.",
+				"es": "De vez en cuando.",
+				"en": "From time to time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "a veces",
+						"en": "sometimes"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Parfois, je vais à pied au travail.",
+					"es": "A veces voy al trabajo a pie.",
+					"en": "Sometimes I walk to work.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il neige parfois en mars.",
+					"es": "A veces nieva en marzo.",
+					"en": "It sometimes snows in March.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "calendrier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "calendrier",
+			"gender": "m",
+			"article": "le",
+			"plural": "calendriers",
+			"translations": {
+				"es": "calendario",
+				"en": "calendar"
+			},
+			"definitions": {
+				"fr": "Tableau qui présente les jours, les semaines et les mois.",
+				"es": "Tabla que muestra los días, las semanas y los meses.",
+				"en": "Chart showing days, weeks and months."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "calendario",
+						"en": "calendar"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je regarde le calendrier.",
+					"es": "Miro el calendario.",
+					"en": "I look at the calendar.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je note la date sur mon calendrier.",
+					"es": "Anoto la fecha en mi calendario.",
+					"en": "I mark the date on my calendar.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nuit",
+			"type": "noun",
+			"level": "a1",
+			"theme": "time",
+			"status": "draft",
+			"word": "nuit",
+			"gender": "f",
+			"article": "la",
+			"plural": "nuits",
+			"translations": {
+				"es": "noche",
+				"en": "night"
+			},
+			"definitions": {
+				"fr": "Partie de la journée entre le coucher et le lever du soleil.",
+				"es": "Parte del día entre la puesta y la salida del sol.",
+				"en": "The time between sunset and sunrise."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "noche",
+						"en": "night"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bonne nuit !",
+					"es": "¡Buenas noches!",
+					"en": "Good night!",
+					"source": "manual",
+					"status": "draft"
+				},
+				{
+					"fr": "La nuit, il fait froid.",
+					"es": "De noche hace frío.",
+					"en": "It's cold at night.",
+					"source": "manual",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}
