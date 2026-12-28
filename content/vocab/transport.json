@@ -1404,6 +1404,149 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "station-service",
+			"type": "noun",
+			"level": "a2",
+			"theme": "transport",
+			"status": "draft",
+			"word": "station-service",
+			"gender": "f",
+			"article": "la",
+			"plural": "stations-service",
+			"translations": {
+				"es": "gasolinera",
+				"en": "petrol station"
+			},
+			"definitions": {
+				"fr": "Lieu où les conducteurs peuvent acheter du carburant.",
+				"es": "Lugar donde los conductores pueden comprar combustible.",
+				"en": "Place where drivers can buy fuel."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gasolinera",
+						"en": "petrol station"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "On s'arrête à la prochaine station-service.",
+					"es": "Paramos en la próxima gasolinera.",
+					"en": "We'll stop at the next petrol station.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a deux stations-service sur cette route.",
+					"es": "Hay dos gasolineras en esta carretera.",
+					"en": "There are two petrol stations on this road.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "port",
+			"type": "noun",
+			"level": "a2",
+			"theme": "transport",
+			"status": "draft",
+			"word": "port",
+			"gender": "m",
+			"article": "le",
+			"plural": "ports",
+			"translations": {
+				"es": "puerto",
+				"en": "harbour"
+			},
+			"definitions": {
+				"fr": "Lieu aménagé au bord de l'eau où les bateaux peuvent s'arrêter à l'abri.",
+				"es": "Lugar acondicionado junto al agua donde los barcos pueden resguardarse.",
+				"en": "Sheltered place by the water where boats can dock."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "puerto",
+						"en": "harbour"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les bateaux rentrent au port.",
+					"es": "Los barcos vuelven al puerto.",
+					"en": "The boats return to the harbour.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous nous promenons le long du port.",
+					"es": "Paseamos por el puerto.",
+					"en": "We walk along the harbour.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "passager",
+			"type": "noun",
+			"level": "a2",
+			"theme": "transport",
+			"status": "draft",
+			"word": "passager",
+			"gender": "m",
+			"article": "le",
+			"plural": "passagers",
+			"feminine": {
+				"word": "passagère",
+				"article": "la",
+				"plural": "passagères"
+			},
+			"translations": {
+				"es": "pasajero / pasajera",
+				"en": "passenger"
+			},
+			"definitions": {
+				"fr": "Personne qui voyage dans un véhicule sans le conduire.",
+				"es": "Persona que viaja en un vehículo sin conducirlo.",
+				"en": "Person travelling in a vehicle without driving it."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pasajero / pasajera",
+						"en": "passenger"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les passagers montent dans le train.",
+					"es": "Los pasajeros suben al tren.",
+					"en": "The passengers board the train.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Une passagère a oublié son sac dans le taxi.",
+					"es": "Una pasajera olvidó su bolso en el taxi.",
+					"en": "A passenger left her bag in the taxi.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
