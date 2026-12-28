@@ -323,6 +323,518 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "ensoleille",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "ensoleillé",
+			"forms": {
+				"m": "ensoleillé",
+				"f": "ensoleillée",
+				"mp": "ensoleillés",
+				"fp": "ensoleillées"
+			},
+			"translations": {
+				"es": "soleado",
+				"en": "sunny"
+			},
+			"definitions": {
+				"fr": "Qui reçoit beaucoup de soleil.",
+				"es": "Que recibe mucho sol.",
+				"en": "Getting plenty of sunshine."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "soleado",
+						"en": "sunny"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le jardin est ensoleillé.",
+					"es": "El jardín está soleado.",
+					"en": "The garden is sunny.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La journée est ensoleillée.",
+					"es": "El día está soleado.",
+					"en": "It's a sunny day.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nuageux",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "nuageux",
+			"forms": {
+				"m": "nuageux",
+				"f": "nuageuse",
+				"mp": "nuageux",
+				"fp": "nuageuses"
+			},
+			"translations": {
+				"es": "nublado",
+				"en": "cloudy"
+			},
+			"definitions": {
+				"fr": "Avec beaucoup de nuages.",
+				"es": "Con muchas nubes.",
+				"en": "With many clouds."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "nublado",
+						"en": "cloudy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le ciel est nuageux.",
+					"es": "El cielo está nublado.",
+					"en": "The sky is cloudy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La matinée est nuageuse.",
+					"es": "La mañana está nublada.",
+					"en": "It's a cloudy morning.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "il-fait-chaud",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "il fait chaud",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hace calor",
+				"en": "it is hot"
+			},
+			"definitions": {
+				"fr": "Expression pour une température élevée.",
+				"es": "Expresión para una temperatura alta.",
+				"en": "Expression for hot weather."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hace calor",
+						"en": "it is hot"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il fait chaud aujourd'hui.",
+					"es": "Hoy hace calor.",
+					"en": "It's hot today.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "En été, il fait chaud ici.",
+					"es": "En verano hace calor aquí.",
+					"en": "It's hot here in summer.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "il-fait-froid",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "il fait froid",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hace frío",
+				"en": "it is cold"
+			},
+			"definitions": {
+				"fr": "Expression pour une température basse.",
+				"es": "Expresión para una temperatura baja.",
+				"en": "Expression for cold weather."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hace frío",
+						"en": "it is cold"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il fait froid ce matin.",
+					"es": "Esta mañana hace frío.",
+					"en": "It's cold this morning.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Quand il fait froid, je mets un manteau.",
+					"es": "Cuando hace frío, me pongo un abrigo.",
+					"en": "When it's cold, I put on a coat.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "il-y-a-du-vent",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "il y a du vent",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hace viento",
+				"en": "it is windy"
+			},
+			"definitions": {
+				"fr": "Expression pour dire que le vent souffle.",
+				"es": "Expresión para decir que sopla el viento.",
+				"en": "Expression for windy weather."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hace viento",
+						"en": "it is windy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a du vent sur la plage.",
+					"es": "Hace viento en la playa.",
+					"en": "It's windy on the beach.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Aujourd'hui, il y a du vent.",
+					"es": "Hoy hace viento.",
+					"en": "It's windy today.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "temperature",
+			"type": "noun",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "température",
+			"gender": "f",
+			"article": "la",
+			"plural": "températures",
+			"translations": {
+				"es": "temperatura",
+				"en": "temperature"
+			},
+			"definitions": {
+				"fr": "Mesure de la chaleur ou du froid en degrés.",
+				"es": "Medida del calor o del frío en grados.",
+				"en": "Measure of how hot or cold it is in degrees."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "temperatura",
+						"en": "temperature"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La température baisse.",
+					"es": "La temperatura baja.",
+					"en": "The temperature is falling.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Quelle est la température dehors ?",
+					"es": "¿Qué temperatura hace fuera?",
+					"en": "What's the temperature outside?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "temps",
+			"type": "noun",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "temps",
+			"gender": "m",
+			"article": "le",
+			"plural": "temps",
+			"translations": {
+				"es": "tiempo",
+				"en": "weather"
+			},
+			"definitions": {
+				"fr": "État de l'atmosphère en un lieu et à un moment donnés.",
+				"es": "Estado de la atmósfera en un lugar y un momento dados.",
+				"en": "Conditions outside at a particular place and time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tiempo",
+						"en": "weather"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quel temps fait-il ?",
+					"es": "¿Qué tiempo hace?",
+					"en": "What's the weather like?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le temps change vite.",
+					"es": "El tiempo cambia rápido.",
+					"en": "The weather changes quickly.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "il-neige",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "il neige",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "está nevando",
+				"en": "it is snowing"
+			},
+			"definitions": {
+				"fr": "Des flocons de neige tombent du ciel.",
+				"es": "Caen copos de nieve del cielo.",
+				"en": "Snowflakes are falling from the sky."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "está nevando",
+						"en": "it is snowing"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Regarde, il neige !",
+					"es": "¡Mira, está nevando!",
+					"en": "Look, it's snowing!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il neige depuis midi.",
+					"es": "Nieva desde el mediodía.",
+					"en": "It's been snowing since noon.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "il-fait-beau",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "il fait beau",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hace buen tiempo",
+				"en": "the weather is nice"
+			},
+			"definitions": {
+				"fr": "Expression pour un temps agréable.",
+				"es": "Expresión para un tiempo agradable.",
+				"en": "Expression for pleasant weather."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hace buen tiempo",
+						"en": "the weather is nice"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il fait beau ce matin.",
+					"es": "Esta mañana hace buen tiempo.",
+					"en": "The weather is nice this morning.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Quand il fait beau, on marche.",
+					"es": "Cuando hace buen tiempo, caminamos.",
+					"en": "When the weather is nice, we walk.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "il-fait-mauvais",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "il fait mauvais",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hace mal tiempo",
+				"en": "the weather is bad"
+			},
+			"definitions": {
+				"fr": "Expression pour un temps désagréable.",
+				"es": "Expresión para un tiempo desagradable.",
+				"en": "Expression for unpleasant weather."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hace mal tiempo",
+						"en": "the weather is bad"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il fait mauvais dehors.",
+					"es": "Hace mal tiempo fuera.",
+					"en": "The weather is bad outside.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On reste ici quand il fait mauvais.",
+					"es": "Nos quedamos aquí cuando hace mal tiempo.",
+					"en": "We stay here when the weather is bad.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "il-fait-frais",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "weather",
+			"status": "draft",
+			"word": "il fait frais",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hace fresco",
+				"en": "it is cool"
+			},
+			"definitions": {
+				"fr": "Expression pour un temps un peu froid.",
+				"es": "Expresión para un tiempo algo frío.",
+				"en": "Expression for slightly cold weather."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hace fresco",
+						"en": "it is cool"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il fait frais ce soir.",
+					"es": "Esta noche hace fresco.",
+					"en": "It's cool this evening.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il fait frais à l'ombre.",
+					"es": "Hace fresco a la sombra.",
+					"en": "It's cool in the shade.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
