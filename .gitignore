@@ -9,3 +9,6 @@ assets-src/
 .DS_Store
 # Local cache of Wiktionnaire pages and the check report (see docs/wiktionary.md)
 .cache/
+
+# Local planning and review notes
+/notes/

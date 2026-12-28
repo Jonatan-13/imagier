@@ -16,7 +16,12 @@ export const THEMES = [
 	'colors',
 	'food',
 	'nature',
-	'clothing'
+	'clothing',
+	'body',
+	'emotions',
+	'time',
+	'transport',
+	'space'
 ] as const;
 export const REVIEW_STATUS = ['draft', 'reviewed'] as const;
 export const EXAMPLE_SOURCES = ['ai', 'tatoeba', 'manual'] as const;

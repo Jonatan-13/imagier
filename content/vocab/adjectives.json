@@ -105,59 +105,6 @@
 			]
 		},
 		{
-			"id": "content",
-			"type": "adjective",
-			"level": "a1",
-			"theme": "adjectives",
-			"status": "draft",
-			"word": "content",
-			"forms": {
-				"m": "content",
-				"f": "contente",
-				"mp": "contents",
-				"fp": "contentes"
-			},
-			"translations": {
-				"es": "contento",
-				"en": "happy, pleased"
-			},
-			"definitions": {
-				"fr": "Qui est satisfait et qui se sent bien.",
-				"es": "Que está satisfecho y se siente bien.",
-				"en": "Satisfied and feeling good."
-			},
-			"synonyms": [
-				"heureux"
-			],
-			"antonyms": [
-				"triste"
-			],
-			"images": [
-				{
-					"alt": {
-						"es": "Una persona sonriendo con un regalo",
-						"en": "A smiling person holding a gift"
-					}
-				}
-			],
-			"examples": [
-				{
-					"fr": "Je suis content de te voir.",
-					"es": "Estoy contento de verte.",
-					"en": "I am happy to see you.",
-					"source": "ai",
-					"status": "draft"
-				},
-				{
-					"fr": "Elle est contente de son cadeau.",
-					"es": "Ella está contenta con su regalo.",
-					"en": "She is pleased with her gift.",
-					"source": "ai",
-					"status": "draft"
-				}
-			]
-		},
-		{
 			"id": "froid",
 			"type": "adjective",
 			"level": "a1",
@@ -260,53 +207,3892 @@
 			]
 		},
 		{
-			"id": "heureux",
+			"id": "bon",
 			"type": "adjective",
-			"level": "a2",
+			"level": "a1",
 			"theme": "adjectives",
 			"status": "draft",
-			"word": "heureux",
+			"word": "bon",
 			"forms": {
-				"m": "heureux",
-				"f": "heureuse",
-				"mp": "heureux",
-				"fp": "heureuses"
+				"m": "bon",
+				"f": "bonne",
+				"mp": "bons",
+				"fp": "bonnes"
 			},
 			"translations": {
-				"es": "feliz",
-				"en": "happy"
+				"es": "bueno",
+				"en": "good"
 			},
 			"definitions": {
-				"fr": "Qui est très content et se sent bien dans sa vie.",
-				"es": "Que está muy contento y se siente bien en su vida.",
-				"en": "Very pleased and feeling good about life."
+				"fr": "De qualité satisfaisante.",
+				"es": "De calidad satisfactoria.",
+				"en": "Of pleasing quality."
 			},
-			"synonyms": [
-				"content"
-			],
-			"antonyms": [
-				"triste"
-			],
+			"synonyms": [],
+			"antonyms": [],
 			"images": [
 				{
 					"alt": {
-						"es": "Una familia sonriendo",
-						"en": "A smiling family"
+						"es": "bueno",
+						"en": "good"
 					}
 				}
 			],
 			"examples": [
 				{
-					"fr": "Ils sont heureux ensemble.",
-					"es": "Ellos son felices juntos.",
-					"en": "They are happy together.",
+					"fr": "Ce pain est bon.",
+					"es": "Este pan está bueno.",
+					"en": "This bread is good.",
 					"source": "ai",
 					"status": "draft"
 				},
 				{
-					"fr": "Elle est heureuse à Paris.",
-					"es": "Ella es feliz en París.",
-					"en": "She is happy in Paris.",
+					"fr": "C'est une bonne idée.",
+					"es": "Es una buena idea.",
+					"en": "That's a good idea.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mauvais",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "mauvais",
+			"forms": {
+				"m": "mauvais",
+				"f": "mauvaise",
+				"mp": "mauvais",
+				"fp": "mauvaises"
+			},
+			"translations": {
+				"es": "malo",
+				"en": "bad"
+			},
+			"definitions": {
+				"fr": "De qualité insuffisante.",
+				"es": "De poca calidad.",
+				"en": "Of poor quality."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "malo",
+						"en": "bad"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce café est mauvais.",
+					"es": "Este café está malo.",
+					"en": "This coffee is bad.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La connexion est mauvaise.",
+					"es": "La conexión es mala.",
+					"en": "The connection is bad.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nouveau",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "nouveau",
+			"forms": {
+				"m": "nouveau",
+				"f": "nouvelle",
+				"mp": "nouveaux",
+				"fp": "nouvelles"
+			},
+			"translations": {
+				"es": "nuevo",
+				"en": "new"
+			},
+			"definitions": {
+				"fr": "Qui vient d'apparaître ou d'arriver.",
+				"es": "Que acaba de aparecer o llegar.",
+				"en": "Recently introduced or acquired."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "nuevo",
+						"en": "new"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai un nouveau vélo.",
+					"es": "Tengo una bicicleta nueva.",
+					"en": "I have a new bike.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Voici ma nouvelle adresse.",
+					"es": "Esta es mi nueva dirección.",
+					"en": "Here's my new address.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai un nouvel ordinateur.",
+					"es": "Tengo una computadora nueva.",
+					"en": "I have a new computer.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "vieux",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "vieux",
+			"forms": {
+				"m": "vieux",
+				"f": "vieille",
+				"mp": "vieux",
+				"fp": "vieilles"
+			},
+			"translations": {
+				"es": "viejo",
+				"en": "old"
+			},
+			"definitions": {
+				"fr": "Qui existe depuis longtemps.",
+				"es": "Que existe desde hace mucho tiempo.",
+				"en": "Having existed for a long time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "viejo",
+						"en": "old"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon vélo est vieux.",
+					"es": "Mi bicicleta es vieja.",
+					"en": "My bike is old.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "C'est une vieille maison.",
+					"es": "Es una casa vieja.",
+					"en": "It's an old house.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a un vieil arbre ici.",
+					"es": "Aquí hay un árbol viejo.",
+					"en": "There's an old tree here.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "beau",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "beau",
+			"forms": {
+				"m": "beau",
+				"f": "belle",
+				"mp": "beaux",
+				"fp": "belles"
+			},
+			"translations": {
+				"es": "hermoso",
+				"en": "beautiful"
+			},
+			"definitions": {
+				"fr": "Qui plaît à voir.",
+				"es": "Que agrada a la vista.",
+				"en": "Pleasing to look at."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hermoso",
+						"en": "beautiful"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quel beau jardin !",
+					"es": "¡Qué jardín tan hermoso!",
+					"en": "What a beautiful garden!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces fleurs sont belles.",
+					"es": "Estas flores son hermosas.",
+					"en": "These flowers are beautiful.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "C'est un bel hôtel.",
+					"es": "Es un hotel hermoso.",
+					"en": "It's a beautiful hotel.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "facile",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "facile",
+			"forms": {
+				"m": "facile",
+				"f": "facile",
+				"mp": "faciles",
+				"fp": "faciles"
+			},
+			"translations": {
+				"es": "fácil",
+				"en": "easy"
+			},
+			"definitions": {
+				"fr": "Qui demande peu d'efforts.",
+				"es": "Que requiere poco esfuerzo.",
+				"en": "Requiring little effort."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "fácil",
+						"en": "easy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le jeu est facile.",
+					"es": "El juego es fácil.",
+					"en": "The game is easy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces questions sont faciles.",
+					"es": "Estas preguntas son fáciles.",
+					"en": "These questions are easy.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "difficile",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "difficile",
+			"forms": {
+				"m": "difficile",
+				"f": "difficile",
+				"mp": "difficiles",
+				"fp": "difficiles"
+			},
+			"translations": {
+				"es": "difícil",
+				"en": "difficult"
+			},
+			"definitions": {
+				"fr": "Qui demande beaucoup d'efforts.",
+				"es": "Que requiere mucho esfuerzo.",
+				"en": "Requiring a lot of effort."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "difícil",
+						"en": "difficult"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cet exercice est difficile.",
+					"es": "Este ejercicio es difícil.",
+					"en": "This exercise is difficult.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces mots sont difficiles à lire.",
+					"es": "Estas palabras son difíciles de leer.",
+					"en": "These words are difficult to read.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cher",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "cher",
+			"forms": {
+				"m": "cher",
+				"f": "chère",
+				"mp": "chers",
+				"fp": "chères"
+			},
+			"translations": {
+				"es": "caro",
+				"en": "expensive"
+			},
+			"definitions": {
+				"fr": "Qui coûte beaucoup d'argent.",
+				"es": "Que cuesta mucho dinero.",
+				"en": "Costing a lot of money."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "caro",
+						"en": "expensive"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce manteau est cher.",
+					"es": "Este abrigo es caro.",
+					"en": "This coat is expensive.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les places sont chères.",
+					"es": "Las entradas son caras.",
+					"en": "The tickets are expensive.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bon-marche",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "bon marché",
+			"forms": {
+				"m": "bon marché",
+				"f": "bon marché",
+				"mp": "bon marché",
+				"fp": "bon marché"
+			},
+			"translations": {
+				"es": "barato",
+				"en": "cheap"
+			},
+			"definitions": {
+				"fr": "Qui coûte peu d'argent.",
+				"es": "Que cuesta poco dinero.",
+				"en": "Costing little money."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "barato",
+						"en": "cheap"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cet hôtel est bon marché.",
+					"es": "Este hotel es barato.",
+					"en": "This hotel is cheap.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces chaussures sont bon marché.",
+					"es": "Estos zapatos son baratos.",
+					"en": "These shoes are cheap.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "long",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "long",
+			"forms": {
+				"m": "long",
+				"f": "longue",
+				"mp": "longs",
+				"fp": "longues"
+			},
+			"translations": {
+				"es": "largo",
+				"en": "long"
+			},
+			"definitions": {
+				"fr": "Qui mesure beaucoup d'un bout à l'autre.",
+				"es": "Que mide mucho de un extremo al otro.",
+				"en": "Measuring a great distance from end to end."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "largo",
+						"en": "long"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le couloir est long.",
+					"es": "El pasillo es largo.",
+					"en": "The corridor is long.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle porte une longue robe.",
+					"es": "Lleva un vestido largo.",
+					"en": "She's wearing a long dress.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "court",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "court",
+			"forms": {
+				"m": "court",
+				"f": "courte",
+				"mp": "courts",
+				"fp": "courtes"
+			},
+			"translations": {
+				"es": "corto",
+				"en": "short"
+			},
+			"definitions": {
+				"fr": "De petite longueur.",
+				"es": "De poca longitud.",
+				"en": "Small in length."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "corto",
+						"en": "short"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes cheveux sont courts.",
+					"es": "Tengo el pelo corto.",
+					"en": "My hair is short.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La jupe est trop courte.",
+					"es": "La falda es demasiado corta.",
+					"en": "The skirt is too short.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "jeune",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "jeune",
+			"forms": {
+				"m": "jeune",
+				"f": "jeune",
+				"mp": "jeunes",
+				"fp": "jeunes"
+			},
+			"translations": {
+				"es": "joven",
+				"en": "young"
+			},
+			"definitions": {
+				"fr": "Qui a peu d'années.",
+				"es": "Que tiene pocos años.",
+				"en": "Having lived only a short time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "joven",
+						"en": "young"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon chien est jeune.",
+					"es": "Mi perro es joven.",
+					"en": "My dog is young.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les enfants sont encore jeunes.",
+					"es": "Los niños todavía son pequeños.",
+					"en": "The children are still young.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "propre",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "propre",
+			"forms": {
+				"m": "propre",
+				"f": "propre",
+				"mp": "propres",
+				"fp": "propres"
+			},
+			"translations": {
+				"es": "limpio",
+				"en": "clean"
+			},
+			"definitions": {
+				"fr": "Sans saleté.",
+				"es": "Sin suciedad.",
+				"en": "Free of dirt."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "limpio",
+						"en": "clean"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le sol est propre.",
+					"es": "El piso está limpio.",
+					"en": "The floor is clean.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes mains sont propres.",
+					"es": "Mis manos están limpias.",
+					"en": "My hands are clean.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sale",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "sale",
+			"forms": {
+				"m": "sale",
+				"f": "sale",
+				"mp": "sales",
+				"fp": "sales"
+			},
+			"translations": {
+				"es": "sucio",
+				"en": "dirty"
+			},
+			"definitions": {
+				"fr": "Couvert de saleté ou de taches.",
+				"es": "Con suciedad o manchas.",
+				"en": "Covered in dirt or stains."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sucio",
+						"en": "dirty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ton pantalon est sale.",
+					"es": "Tu pantalón está sucio.",
+					"en": "Your trousers are dirty.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les assiettes sont sales.",
+					"es": "Los platos están sucios.",
+					"en": "The plates are dirty.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "plein",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "plein",
+			"forms": {
+				"m": "plein",
+				"f": "pleine",
+				"mp": "pleins",
+				"fp": "pleines"
+			},
+			"translations": {
+				"es": "lleno",
+				"en": "full"
+			},
+			"definitions": {
+				"fr": "Qui ne peut plus rien contenir.",
+				"es": "Que ya no tiene espacio libre.",
+				"en": "Having no space left inside."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lleno",
+						"en": "full"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le verre est plein.",
+					"es": "El vaso está lleno.",
+					"en": "The glass is full.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma valise est pleine.",
+					"es": "Mi maleta está llena.",
+					"en": "My suitcase is full.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "vide",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "vide",
+			"forms": {
+				"m": "vide",
+				"f": "vide",
+				"mp": "vides",
+				"fp": "vides"
+			},
+			"translations": {
+				"es": "vacío",
+				"en": "empty"
+			},
+			"definitions": {
+				"fr": "Qui ne contient rien.",
+				"es": "Que no contiene nada.",
+				"en": "Containing nothing."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "vacío",
+						"en": "empty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le sac est vide.",
+					"es": "La bolsa está vacía.",
+					"en": "The bag is empty.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les bouteilles sont vides.",
+					"es": "Las botellas están vacías.",
+					"en": "The bottles are empty.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "rapide",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "rapide",
+			"forms": {
+				"m": "rapide",
+				"f": "rapide",
+				"mp": "rapides",
+				"fp": "rapides"
+			},
+			"translations": {
+				"es": "rápido",
+				"en": "fast"
+			},
+			"definitions": {
+				"fr": "Qui se déplace à grande vitesse.",
+				"es": "Que se mueve a gran velocidad.",
+				"en": "Moving at high speed."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "rápido",
+						"en": "fast"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce train est rapide.",
+					"es": "Este tren es rápido.",
+					"en": "This train is fast.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les chevaux sont rapides.",
+					"es": "Los caballos son rápidos.",
+					"en": "Horses are fast.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lent",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "lent",
+			"forms": {
+				"m": "lent",
+				"f": "lente",
+				"mp": "lents",
+				"fp": "lentes"
+			},
+			"translations": {
+				"es": "lento",
+				"en": "slow"
+			},
+			"definitions": {
+				"fr": "Qui avance à petite vitesse.",
+				"es": "Que avanza a poca velocidad.",
+				"en": "Moving at low speed."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lento",
+						"en": "slow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bus est lent.",
+					"es": "El autobús es lento.",
+					"en": "The bus is slow.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La tortue est lente.",
+					"es": "La tortuga es lenta.",
+					"en": "The turtle is slow.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fort",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "fort",
+			"forms": {
+				"m": "fort",
+				"f": "forte",
+				"mp": "forts",
+				"fp": "fortes"
+			},
+			"translations": {
+				"es": "fuerte",
+				"en": "strong"
+			},
+			"definitions": {
+				"fr": "Qui a beaucoup de force physique.",
+				"es": "Que tiene mucha fuerza física.",
+				"en": "Having great physical strength."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "fuerte",
+						"en": "strong"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il est très fort.",
+					"es": "Es muy fuerte.",
+					"en": "He's very strong.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma sœur est forte.",
+					"es": "Mi hermana es fuerte.",
+					"en": "My sister is strong.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "leger",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "léger",
+			"forms": {
+				"m": "léger",
+				"f": "légère",
+				"mp": "légers",
+				"fp": "légères"
+			},
+			"translations": {
+				"es": "ligero",
+				"en": "light"
+			},
+			"definitions": {
+				"fr": "Qui pèse peu.",
+				"es": "Que pesa poco.",
+				"en": "Weighing very little."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ligero",
+						"en": "light"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon sac est léger.",
+					"es": "Mi bolso es ligero.",
+					"en": "My bag is light.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces chaussures sont légères.",
+					"es": "Estos zapatos son ligeros.",
+					"en": "These shoes are light.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lourd",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "lourd",
+			"forms": {
+				"m": "lourd",
+				"f": "lourde",
+				"mp": "lourds",
+				"fp": "lourdes"
+			},
+			"translations": {
+				"es": "pesado",
+				"en": "heavy"
+			},
+			"definitions": {
+				"fr": "Qui pèse beaucoup.",
+				"es": "Que pesa mucho.",
+				"en": "Weighing a lot."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pesado",
+						"en": "heavy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce carton est lourd.",
+					"es": "Esta caja es pesada.",
+					"en": "This box is heavy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma valise est lourde.",
+					"es": "Mi maleta es pesada.",
+					"en": "My suitcase is heavy.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "riche",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "riche",
+			"forms": {
+				"m": "riche",
+				"f": "riche",
+				"mp": "riches",
+				"fp": "riches"
+			},
+			"translations": {
+				"es": "rico",
+				"en": "rich"
+			},
+			"definitions": {
+				"fr": "Qui possède beaucoup d'argent ou de biens.",
+				"es": "Que tiene mucho dinero o bienes.",
+				"en": "Having a lot of money or property."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "rico",
+						"en": "rich"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Son oncle est riche.",
+					"es": "Su tío es rico.",
+					"en": "His uncle is rich.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "C'est une famille riche.",
+					"es": "Es una familia rica.",
+					"en": "It's a rich family.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pauvre",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "pauvre",
+			"forms": {
+				"m": "pauvre",
+				"f": "pauvre",
+				"mp": "pauvres",
+				"fp": "pauvres"
+			},
+			"translations": {
+				"es": "pobre",
+				"en": "poor"
+			},
+			"definitions": {
+				"fr": "Qui a peu d'argent pour vivre.",
+				"es": "Que tiene poco dinero para vivir.",
+				"en": "Having little money to live on."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pobre",
+						"en": "poor"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cette famille est pauvre.",
+					"es": "Esta familia es pobre.",
+					"en": "This family is poor.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'association aide les familles pauvres.",
+					"es": "La asociación ayuda a las familias pobres.",
+					"en": "The association helps poor families.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "agreable",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "agréable",
+			"forms": {
+				"m": "agréable",
+				"f": "agréable",
+				"mp": "agréables",
+				"fp": "agréables"
+			},
+			"translations": {
+				"es": "agradable",
+				"en": "nice"
+			},
+			"definitions": {
+				"fr": "Qui donne du plaisir.",
+				"es": "Que produce una sensación de bienestar.",
+				"en": "Giving a pleasant feeling."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "agradable",
+						"en": "nice"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La promenade est agréable.",
+					"es": "El paseo es agradable.",
+					"en": "The walk is nice.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous passons une soirée agréable.",
+					"es": "Pasamos una velada agradable.",
+					"en": "We're having a nice evening.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "gentil",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "gentil",
+			"forms": {
+				"m": "gentil",
+				"f": "gentille",
+				"mp": "gentils",
+				"fp": "gentilles"
+			},
+			"translations": {
+				"es": "amable",
+				"en": "kind"
+			},
+			"definitions": {
+				"fr": "Qui traite les autres avec attention.",
+				"es": "Que trata a los demás con consideración.",
+				"en": "Treating others with care."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "amable",
+						"en": "kind"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon voisin est gentil.",
+					"es": "Mi vecino es amable.",
+					"en": "My neighbour is kind.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est gentille avec moi.",
+					"es": "Es amable conmigo.",
+					"en": "She's kind to me.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "drole",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "drôle",
+			"forms": {
+				"m": "drôle",
+				"f": "drôle",
+				"mp": "drôles",
+				"fp": "drôles"
+			},
+			"translations": {
+				"es": "gracioso",
+				"en": "funny"
+			},
+			"definitions": {
+				"fr": "Qui fait rire.",
+				"es": "Que hace reír.",
+				"en": "Making people laugh."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gracioso",
+						"en": "funny"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce film est drôle.",
+					"es": "Esta película es graciosa.",
+					"en": "This film is funny.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tes histoires sont drôles.",
+					"es": "Tus historias son graciosas.",
+					"en": "Your stories are funny.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "important",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "important",
+			"forms": {
+				"m": "important",
+				"f": "importante",
+				"mp": "importants",
+				"fp": "importantes"
+			},
+			"translations": {
+				"es": "importante",
+				"en": "important"
+			},
+			"definitions": {
+				"fr": "Qui compte beaucoup.",
+				"es": "Que tiene mucho valor o interés.",
+				"en": "Mattering a great deal."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "importante",
+						"en": "important"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma famille est importante pour moi.",
+					"es": "Mi familia es importante para mí.",
+					"en": "My family is important to me.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai un rendez-vous important.",
+					"es": "Tengo una cita importante.",
+					"en": "I have an important appointment.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pret",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "prêt",
+			"forms": {
+				"m": "prêt",
+				"f": "prête",
+				"mp": "prêts",
+				"fp": "prêtes"
+			},
+			"translations": {
+				"es": "listo",
+				"en": "ready"
+			},
+			"definitions": {
+				"fr": "En état de commencer ou de servir.",
+				"es": "En condiciones de empezar o usarse.",
+				"en": "Prepared to start or be used."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "listo",
+						"en": "ready"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le dîner est prêt.",
+					"es": "La cena está lista.",
+					"en": "Dinner is ready.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elles sont prêtes à partir.",
+					"es": "Están listas para salir.",
+					"en": "They're ready to leave.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "possible",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "possible",
+			"forms": {
+				"m": "possible",
+				"f": "possible",
+				"mp": "possibles",
+				"fp": "possibles"
+			},
+			"translations": {
+				"es": "posible",
+				"en": "possible"
+			},
+			"definitions": {
+				"fr": "Qui peut se faire ou arriver.",
+				"es": "Que puede hacerse o suceder.",
+				"en": "Able to happen or be done."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "posible",
+						"en": "possible"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "C'est possible demain ?",
+					"es": "¿Es posible mañana?",
+					"en": "Is it possible tomorrow?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Deux réponses sont possibles.",
+					"es": "Hay dos respuestas posibles.",
+					"en": "Two answers are possible.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "impossible",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "impossible",
+			"forms": {
+				"m": "impossible",
+				"f": "impossible",
+				"mp": "impossibles",
+				"fp": "impossibles"
+			},
+			"translations": {
+				"es": "imposible",
+				"en": "impossible"
+			},
+			"definitions": {
+				"fr": "Qui ne peut pas se faire ou arriver.",
+				"es": "Que no puede hacerse ni suceder.",
+				"en": "Unable to happen or be done."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "imposible",
+						"en": "impossible"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "C'est impossible aujourd'hui.",
+					"es": "Hoy es imposible.",
+					"en": "It's impossible today.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette porte est impossible à ouvrir.",
+					"es": "Es imposible abrir esta puerta.",
+					"en": "This door is impossible to open.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "different",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "différent",
+			"forms": {
+				"m": "différent",
+				"f": "différente",
+				"mp": "différents",
+				"fp": "différentes"
+			},
+			"translations": {
+				"es": "diferente",
+				"en": "different"
+			},
+			"definitions": {
+				"fr": "Qui n'est pas pareil.",
+				"es": "Que no es igual.",
+				"en": "Unlike something else."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "diferente",
+						"en": "different"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nos sacs sont différents.",
+					"es": "Nuestros bolsos son diferentes.",
+					"en": "Our bags are different.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Chaque maison est différente.",
+					"es": "Cada casa es diferente.",
+					"en": "Each house is different.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "meme",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "même",
+			"forms": {
+				"m": "même",
+				"f": "même",
+				"mp": "mêmes",
+				"fp": "mêmes"
+			},
+			"translations": {
+				"es": "mismo",
+				"en": "same"
+			},
+			"definitions": {
+				"fr": "Qui est identique.",
+				"es": "Que es idéntico.",
+				"en": "Identical or shared."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mismo",
+						"en": "same"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous avons le même âge.",
+					"es": "Tenemos la misma edad.",
+					"en": "We're the same age.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elles habitent dans la même rue.",
+					"es": "Viven en la misma calle.",
+					"en": "They live on the same street.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "correct",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "correct",
+			"forms": {
+				"m": "correct",
+				"f": "correcte",
+				"mp": "corrects",
+				"fp": "correctes"
+			},
+			"translations": {
+				"es": "correcto",
+				"en": "correct"
+			},
+			"definitions": {
+				"fr": "Sans erreur.",
+				"es": "Sin errores.",
+				"en": "Free from mistakes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "correcto",
+						"en": "correct"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le résultat est correct.",
+					"es": "El resultado es correcto.",
+					"en": "The result is correct.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tes réponses sont correctes.",
+					"es": "Tus respuestas son correctas.",
+					"en": "Your answers are correct.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "incorrect",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "incorrect",
+			"forms": {
+				"m": "incorrect",
+				"f": "incorrecte",
+				"mp": "incorrects",
+				"fp": "incorrectes"
+			},
+			"translations": {
+				"es": "incorrecto",
+				"en": "wrong"
+			},
+			"definitions": {
+				"fr": "Qui contient une erreur.",
+				"es": "Que contiene un error.",
+				"en": "Containing a mistake."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "incorrecto",
+						"en": "wrong"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le numéro est incorrect.",
+					"es": "El número es incorrecto.",
+					"en": "The number is wrong.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette adresse est incorrecte.",
+					"es": "Esta dirección es incorrecta.",
+					"en": "This address is wrong.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "timide",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "timide",
+			"forms": {
+				"m": "timide",
+				"f": "timide",
+				"mp": "timides",
+				"fp": "timides"
+			},
+			"translations": {
+				"es": "tímido",
+				"en": "shy"
+			},
+			"definitions": {
+				"fr": "Qui a du mal à parler aux autres par manque de confiance.",
+				"es": "Que tiene dificultad para hablar con otros por falta de confianza.",
+				"en": "Lacking confidence when talking to others."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tímido",
+						"en": "shy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis timide en classe.",
+					"es": "Soy tímida en clase.",
+					"en": "I'm shy in class.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes cousins sont timides.",
+					"es": "Mis primos son tímidos.",
+					"en": "My cousins are shy.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "serieux",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "sérieux",
+			"forms": {
+				"m": "sérieux",
+				"f": "sérieuse",
+				"mp": "sérieux",
+				"fp": "sérieuses"
+			},
+			"translations": {
+				"es": "serio",
+				"en": "serious"
+			},
+			"definitions": {
+				"fr": "Qui agit avec attention et responsabilité.",
+				"es": "Que actúa con atención y responsabilidad.",
+				"en": "Acting carefully and responsibly."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "serio",
+						"en": "serious"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Paul est un élève sérieux.",
+					"es": "Paul es un alumno serio.",
+					"en": "Paul is a serious student.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est sérieuse au travail.",
+					"es": "Es seria en el trabajo.",
+					"en": "She takes her work seriously.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "rond",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "rond",
+			"forms": {
+				"m": "rond",
+				"f": "ronde",
+				"mp": "ronds",
+				"fp": "rondes"
+			},
+			"translations": {
+				"es": "redondo",
+				"en": "round"
+			},
+			"definitions": {
+				"fr": "Qui a la forme d'un cercle ou d'une boule.",
+				"es": "Que tiene forma de círculo o de bola.",
+				"en": "Shaped like a circle or a ball."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "redondo",
+						"en": "round"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le ballon est rond.",
+					"es": "El balón es redondo.",
+					"en": "The ball is round.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La table est ronde.",
+					"es": "La mesa es redonda.",
+					"en": "The table is round.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "carre",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "carré",
+			"forms": {
+				"m": "carré",
+				"f": "carrée",
+				"mp": "carrés",
+				"fp": "carrées"
+			},
+			"translations": {
+				"es": "cuadrado",
+				"en": "square"
+			},
+			"definitions": {
+				"fr": "Qui a quatre côtés égaux et quatre angles droits.",
+				"es": "Que tiene cuatro lados iguales y cuatro ángulos rectos.",
+				"en": "Having four equal sides and four right angles."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuadrado",
+						"en": "square"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le tapis est carré.",
+					"es": "La alfombra es cuadrada.",
+					"en": "The rug is square.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les fenêtres sont carrées.",
+					"es": "Las ventanas son cuadradas.",
+					"en": "The windows are square.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mouille",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "mouillé",
+			"forms": {
+				"m": "mouillé",
+				"f": "mouillée",
+				"mp": "mouillés",
+				"fp": "mouillées"
+			},
+			"translations": {
+				"es": "mojado",
+				"en": "wet"
+			},
+			"definitions": {
+				"fr": "Couvert ou imbibé d'eau.",
+				"es": "Cubierto o empapado de agua.",
+				"en": "Covered or soaked with water."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mojado",
+						"en": "wet"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le sol est mouillé.",
+					"es": "El piso está mojado.",
+					"en": "The floor is wet.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes chaussettes sont mouillées.",
+					"es": "Mis calcetines están mojados.",
+					"en": "My socks are wet.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sec",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "sec",
+			"forms": {
+				"m": "sec",
+				"f": "sèche",
+				"mp": "secs",
+				"fp": "sèches"
+			},
+			"translations": {
+				"es": "seco",
+				"en": "dry"
+			},
+			"definitions": {
+				"fr": "Sans humidité.",
+				"es": "Sin humedad.",
+				"en": "Free of moisture."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "seco",
+						"en": "dry"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le linge est sec.",
+					"es": "La ropa está seca.",
+					"en": "The laundry is dry.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes mains sont sèches.",
+					"es": "Mis manos están secas.",
+					"en": "My hands are dry.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "frais",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "frais",
+			"forms": {
+				"m": "frais",
+				"f": "fraîche",
+				"mp": "frais",
+				"fp": "fraîches"
+			},
+			"translations": {
+				"es": "fresco",
+				"en": "fresh"
+			},
+			"definitions": {
+				"fr": "Qui vient d'être produit ou récolté.",
+				"es": "Recién producido o cosechado.",
+				"en": "Recently made or harvested."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "fresco",
+						"en": "fresh"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce pain est frais.",
+					"es": "Este pan está fresco.",
+					"en": "This bread is fresh.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les fraises sont fraîches.",
+					"es": "Las fresas están frescas.",
+					"en": "The strawberries are fresh.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "francais",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "français",
+			"forms": {
+				"m": "français",
+				"f": "française",
+				"mp": "français",
+				"fp": "françaises"
+			},
+			"translations": {
+				"es": "francés",
+				"en": "French"
+			},
+			"definitions": {
+				"fr": "Qui vient de France.",
+				"es": "Que procede de Francia.",
+				"en": "From France."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "francés",
+						"en": "French"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon voisin est français.",
+					"es": "Mi vecino es francés.",
+					"en": "My neighbour is French.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est française.",
+					"es": "Es francesa.",
+					"en": "She's French.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "espagnol",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "espagnol",
+			"forms": {
+				"m": "espagnol",
+				"f": "espagnole",
+				"mp": "espagnols",
+				"fp": "espagnoles"
+			},
+			"translations": {
+				"es": "español",
+				"en": "Spanish"
+			},
+			"definitions": {
+				"fr": "Qui vient d'Espagne.",
+				"es": "Que procede de España.",
+				"en": "From Spain."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "español",
+						"en": "Spanish"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon ami est espagnol.",
+					"es": "Mi amigo es español.",
+					"en": "My friend is Spanish.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes voisines sont espagnoles.",
+					"es": "Mis vecinas son españolas.",
+					"en": "My neighbours are Spanish.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "anglais",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "anglais",
+			"forms": {
+				"m": "anglais",
+				"f": "anglaise",
+				"mp": "anglais",
+				"fp": "anglaises"
+			},
+			"translations": {
+				"es": "inglés",
+				"en": "English"
+			},
+			"definitions": {
+				"fr": "Qui vient d'Angleterre.",
+				"es": "Que procede de Inglaterra.",
+				"en": "From England."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "inglés",
+						"en": "English"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma mère est anglaise.",
+					"es": "Mi madre es inglesa.",
+					"en": "My mother is English.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ses cousins sont anglais.",
+					"es": "Sus primos son ingleses.",
+					"en": "His cousins are English.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "blond",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "blond",
+			"forms": {
+				"m": "blond",
+				"f": "blonde",
+				"mp": "blonds",
+				"fp": "blondes"
+			},
+			"translations": {
+				"es": "rubio",
+				"en": "blond"
+			},
+			"definitions": {
+				"fr": "Qui a les cheveux jaune clair ou dorés.",
+				"es": "Que tiene el pelo amarillo claro o dorado.",
+				"en": "Having pale yellow or golden hair."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "rubio",
+						"en": "blond"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Paul est blond.",
+					"es": "Paul es rubio.",
+					"en": "Paul is blond.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ses filles sont blondes.",
+					"es": "Sus hijas son rubias.",
+					"en": "His daughters are blonde.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "brun",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "brun",
+			"forms": {
+				"m": "brun",
+				"f": "brune",
+				"mp": "bruns",
+				"fp": "brunes"
+			},
+			"translations": {
+				"es": "de pelo oscuro",
+				"en": "dark-haired"
+			},
+			"definitions": {
+				"fr": "Qui a les cheveux foncés.",
+				"es": "Que tiene el cabello oscuro.",
+				"en": "Having dark hair."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "de pelo oscuro",
+						"en": "dark-haired"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon frère est brun.",
+					"es": "Mi hermano tiene el pelo oscuro.",
+					"en": "My brother has dark hair.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Léa est brune.",
+					"es": "Léa tiene el pelo oscuro.",
+					"en": "Léa has dark hair.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "roux",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "roux",
+			"forms": {
+				"m": "roux",
+				"f": "rousse",
+				"mp": "roux",
+				"fp": "rousses"
+			},
+			"translations": {
+				"es": "pelirrojo",
+				"en": "red-haired"
+			},
+			"definitions": {
+				"fr": "Qui a les cheveux de couleur cuivre.",
+				"es": "Que tiene el pelo de color cobre.",
+				"en": "Having copper-coloured hair."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pelirrojo",
+						"en": "red-haired"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon père est roux.",
+					"es": "Mi padre es pelirrojo.",
+					"en": "My father has red hair.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elles sont rousses.",
+					"es": "Son pelirrojas.",
+					"en": "They have red hair.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "joli",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "joli",
+			"forms": {
+				"m": "joli",
+				"f": "jolie",
+				"mp": "jolis",
+				"fp": "jolies"
+			},
+			"translations": {
+				"es": "bonito",
+				"en": "pretty"
+			},
+			"definitions": {
+				"fr": "Qui plaît par son aspect.",
+				"es": "Que resulta agradable a la vista.",
+				"en": "Attractive to look at."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bonito",
+						"en": "pretty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quel joli village !",
+					"es": "¡Qué pueblo tan bonito!",
+					"en": "What a pretty village!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces fleurs sont jolies.",
+					"es": "Estas flores son bonitas.",
+					"en": "These flowers are pretty.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "delicieux",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "délicieux",
+			"forms": {
+				"m": "délicieux",
+				"f": "délicieuse",
+				"mp": "délicieux",
+				"fp": "délicieuses"
+			},
+			"translations": {
+				"es": "delicioso",
+				"en": "delicious"
+			},
+			"definitions": {
+				"fr": "Qui a très bon goût.",
+				"es": "Que tiene muy buen sabor.",
+				"en": "Tasting very good."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "delicioso",
+						"en": "delicious"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce gâteau est délicieux.",
+					"es": "Este pastel está delicioso.",
+					"en": "This cake is delicious.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La soupe est délicieuse.",
+					"es": "La sopa está deliciosa.",
+					"en": "The soup is delicious.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "prefere",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "préféré",
+			"forms": {
+				"m": "préféré",
+				"f": "préférée",
+				"mp": "préférés",
+				"fp": "préférées"
+			},
+			"translations": {
+				"es": "favorito",
+				"en": "favourite"
+			},
+			"definitions": {
+				"fr": "Que l'on aime le plus.",
+				"es": "Que más gusta.",
+				"en": "Liked more than all others."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "favorito",
+						"en": "favourite"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quel est ton plat préféré ?",
+					"es": "¿Cuál es tu plato favorito?",
+					"en": "What's your favourite dish?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Voici ma chanson préférée.",
+					"es": "Esta es mi canción favorita.",
+					"en": "Here's my favourite song.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sucre-adj",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "sucré",
+			"forms": {
+				"m": "sucré",
+				"f": "sucrée",
+				"mp": "sucrés",
+				"fp": "sucrées"
+			},
+			"translations": {
+				"es": "dulce",
+				"en": "sweet"
+			},
+			"definitions": {
+				"fr": "Qui a le goût du sucre.",
+				"es": "Que sabe a azúcar.",
+				"en": "Tasting of sugar."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dulce",
+						"en": "sweet"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le thé est trop sucré.",
+					"es": "El té está demasiado dulce.",
+					"en": "The tea is too sweet.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces pommes sont sucrées.",
+					"es": "Estas manzanas son dulces.",
+					"en": "These apples are sweet.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sale-adj",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "salé",
+			"forms": {
+				"m": "salé",
+				"f": "salée",
+				"mp": "salés",
+				"fp": "salées"
+			},
+			"translations": {
+				"es": "salado",
+				"en": "salty"
+			},
+			"definitions": {
+				"fr": "Qui a le goût du sel.",
+				"es": "Que sabe a sal.",
+				"en": "Tasting of salt."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "salado",
+						"en": "salty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le beurre est salé.",
+					"es": "La mantequilla es salada.",
+					"en": "The butter is salty.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La soupe est trop salée.",
+					"es": "La sopa está demasiado salada.",
+					"en": "The soup is too salty.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "faible",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "faible",
+			"forms": {
+				"m": "faible",
+				"f": "faible",
+				"mp": "faibles",
+				"fp": "faibles"
+			},
+			"translations": {
+				"es": "débil",
+				"en": "weak"
+			},
+			"definitions": {
+				"fr": "Qui a peu de force.",
+				"es": "Que tiene poca fuerza.",
+				"en": "Having little strength."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "débil",
+						"en": "weak"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Après la course, je me sens faible.",
+					"es": "Después de la carrera me siento débil.",
+					"en": "I feel weak after the race.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ses jambes sont encore faibles.",
+					"es": "Todavía tiene las piernas débiles.",
+					"en": "Her legs are still weak.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "utile",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "utile",
+			"forms": {
+				"m": "utile",
+				"f": "utile",
+				"mp": "utiles",
+				"fp": "utiles"
+			},
+			"translations": {
+				"es": "útil",
+				"en": "useful"
+			},
+			"definitions": {
+				"fr": "Qui aide à faire quelque chose.",
+				"es": "Que ayuda a hacer algo.",
+				"en": "Helpful for doing something."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "útil",
+						"en": "useful"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce plan est utile pour visiter la ville.",
+					"es": "Este mapa es útil para visitar la ciudad.",
+					"en": "This map is useful for exploring the city.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Merci pour ces informations utiles.",
+					"es": "Gracias por esta información útil.",
+					"en": "Thanks for this useful information.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "confortable",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "confortable",
+			"forms": {
+				"m": "confortable",
+				"f": "confortable",
+				"mp": "confortables",
+				"fp": "confortables"
+			},
+			"translations": {
+				"es": "cómodo",
+				"en": "comfortable"
+			},
+			"definitions": {
+				"fr": "Qui permet de se sentir à l'aise.",
+				"es": "Que permite sentirse a gusto.",
+				"en": "Making someone feel physically at ease."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cómodo",
+						"en": "comfortable"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le lit de l'hôtel est confortable.",
+					"es": "La cama del hotel es cómoda.",
+					"en": "The hotel bed is comfortable.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces chaussures sont confortables pour marcher.",
+					"es": "Estos zapatos son cómodos para caminar.",
+					"en": "These shoes are comfortable for walking.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dangereux",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "dangereux",
+			"forms": {
+				"m": "dangereux",
+				"f": "dangereuse",
+				"mp": "dangereux",
+				"fp": "dangereuses"
+			},
+			"translations": {
+				"es": "peligroso",
+				"en": "dangerous"
+			},
+			"definitions": {
+				"fr": "Qui présente un risque.",
+				"es": "Que supone un riesgo.",
+				"en": "Likely to cause harm."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "peligroso",
+						"en": "dangerous"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce virage est dangereux.",
+					"es": "Esta curva es peligrosa.",
+					"en": "This bend is dangerous.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La route est dangereuse quand il neige.",
+					"es": "La carretera es peligrosa cuando nieva.",
+					"en": "The road is dangerous when it snows.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bruyant",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "bruyant",
+			"forms": {
+				"m": "bruyant",
+				"f": "bruyante",
+				"mp": "bruyants",
+				"fp": "bruyantes"
+			},
+			"translations": {
+				"es": "ruidoso",
+				"en": "noisy"
+			},
+			"definitions": {
+				"fr": "Qui fait beaucoup de bruit ou où il y a beaucoup de bruit.",
+				"es": "Que produce mucho ruido o donde hay mucho ruido.",
+				"en": "Making a lot of noise or filled with noise."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ruidoso",
+						"en": "noisy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le moteur est bruyant.",
+					"es": "El motor es ruidoso.",
+					"en": "The engine is noisy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Notre rue est bruyante le soir.",
+					"es": "Nuestra calle es ruidosa por la noche.",
+					"en": "Our street is noisy in the evening.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "disponible",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "disponible",
+			"forms": {
+				"m": "disponible",
+				"f": "disponible",
+				"mp": "disponibles",
+				"fp": "disponibles"
+			},
+			"translations": {
+				"es": "disponible",
+				"en": "available"
+			},
+			"definitions": {
+				"fr": "Que l'on peut utiliser ou qui a du temps libre.",
+				"es": "Que se puede utilizar o que tiene tiempo libre.",
+				"en": "Free for use or able to make time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "disponible",
+						"en": "available"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Avez-vous une chambre disponible ?",
+					"es": "¿Tienen una habitación disponible?",
+					"en": "Do you have a room available?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je suis disponible demain matin.",
+					"es": "Estoy disponible mañana por la mañana.",
+					"en": "I'm available tomorrow morning.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bonde",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "bondé",
+			"forms": {
+				"m": "bondé",
+				"f": "bondée",
+				"mp": "bondés",
+				"fp": "bondées"
+			},
+			"translations": {
+				"es": "abarrotado",
+				"en": "crowded"
+			},
+			"definitions": {
+				"fr": "Rempli de monde au point de laisser peu de place.",
+				"es": "Lleno de gente hasta dejar poco espacio.",
+				"en": "So full of people that little room remains."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "abarrotado",
+						"en": "crowded"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le métro est bondé à huit heures.",
+					"es": "El metro está abarrotado a las ocho.",
+					"en": "The subway is crowded at eight.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La plage était bondée dimanche.",
+					"es": "La playa estaba abarrotada el domingo.",
+					"en": "The beach was packed on Sunday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sur-adj",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "sûr",
+			"forms": {
+				"m": "sûr",
+				"f": "sûre",
+				"mp": "sûrs",
+				"fp": "sûres"
+			},
+			"translations": {
+				"es": "seguro",
+				"en": "safe"
+			},
+			"definitions": {
+				"fr": "Où le risque de danger est faible.",
+				"es": "Donde hay poco peligro.",
+				"en": "Offering little risk of harm."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "seguro",
+						"en": "safe"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce quartier est sûr.",
+					"es": "Este barrio es seguro.",
+					"en": "This neighbourhood is safe.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette piste cyclable est plus sûre que la route.",
+					"es": "Este carril bici es más seguro que la carretera.",
+					"en": "This cycle path is safer than the road.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "necessaire",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "nécessaire",
+			"forms": {
+				"m": "nécessaire",
+				"f": "nécessaire",
+				"mp": "nécessaires",
+				"fp": "nécessaires"
+			},
+			"translations": {
+				"es": "necesario",
+				"en": "necessary"
+			},
+			"definitions": {
+				"fr": "Dont on a besoin.",
+				"es": "Que hace falta.",
+				"en": "Needed for a purpose."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "necesario",
+						"en": "necessary"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un billet est nécessaire pour entrer.",
+					"es": "Se necesita una entrada para entrar.",
+					"en": "A ticket is necessary to get in.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Quels documents sont nécessaires ?",
+					"es": "¿Qué documentos son necesarios?",
+					"en": "Which documents are needed?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "semblable",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "semblable",
+			"forms": {
+				"m": "semblable",
+				"f": "semblable",
+				"mp": "semblables",
+				"fp": "semblables"
+			},
+			"translations": {
+				"es": "parecido",
+				"en": "similar"
+			},
+			"definitions": {
+				"fr": "Qui ressemble à autre chose.",
+				"es": "Que se parece a otra cosa.",
+				"en": "Like something else in appearance or character."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "parecido",
+						"en": "similar"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ton sac est semblable au mien.",
+					"es": "Tu bolso se parece al mío.",
+					"en": "Your bag is similar to mine.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les deux maisons sont très semblables.",
+					"es": "Las dos casas son muy parecidas.",
+					"en": "The two houses are very similar.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "habituel",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "habituel",
+			"forms": {
+				"m": "habituel",
+				"f": "habituelle",
+				"mp": "habituels",
+				"fp": "habituelles"
+			},
+			"translations": {
+				"es": "habitual",
+				"en": "usual"
+			},
+			"definitions": {
+				"fr": "Qui se fait ou se produit régulièrement.",
+				"es": "Que se hace o sucede con frecuencia.",
+				"en": "Happening or done regularly."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "habitual",
+						"en": "usual"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prends mon bus habituel.",
+					"es": "Tomo mi autobús habitual.",
+					"en": "I take my usual bus.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On se retrouve à l'heure habituelle ?",
+					"es": "¿Nos vemos a la hora habitual?",
+					"en": "Shall we meet at the usual time?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "inhabituel",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "inhabituel",
+			"forms": {
+				"m": "inhabituel",
+				"f": "inhabituelle",
+				"mp": "inhabituels",
+				"fp": "inhabituelles"
+			},
+			"translations": {
+				"es": "inusual",
+				"en": "unusual"
+			},
+			"definitions": {
+				"fr": "Qui arrive rarement ou change des habitudes.",
+				"es": "Que ocurre pocas veces o se sale de lo habitual.",
+				"en": "Rare or different from what normally happens."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "inusual",
+						"en": "unusual"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'entends un bruit inhabituel.",
+					"es": "Oigo un ruido inusual.",
+					"en": "I hear an unusual noise.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette chaleur est inhabituelle en avril.",
+					"es": "Este calor es inusual en abril.",
+					"en": "This heat is unusual in April.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poli",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "poli",
+			"forms": {
+				"m": "poli",
+				"f": "polie",
+				"mp": "polis",
+				"fp": "polies"
+			},
+			"translations": {
+				"es": "educado",
+				"en": "polite"
+			},
+			"definitions": {
+				"fr": "Qui respecte les règles de courtoisie.",
+				"es": "Que respeta las normas de cortesía.",
+				"en": "Showing good manners."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "educado",
+						"en": "polite"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce garçon est poli avec ses voisins.",
+					"es": "Este niño es educado con sus vecinos.",
+					"en": "This boy is polite to his neighbours.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle donne une réponse polie.",
+					"es": "Da una respuesta educada.",
+					"en": "She gives a polite answer.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "impoli",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "impoli",
+			"forms": {
+				"m": "impoli",
+				"f": "impolie",
+				"mp": "impolis",
+				"fp": "impolies"
+			},
+			"translations": {
+				"es": "maleducado",
+				"en": "rude"
+			},
+			"definitions": {
+				"fr": "Qui manque de courtoisie.",
+				"es": "Que falta a las normas de cortesía.",
+				"en": "Showing bad manners."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "maleducado",
+						"en": "rude"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "C'est impoli de couper la parole.",
+					"es": "Es de mala educación interrumpir.",
+					"en": "It's rude to interrupt.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette remarque est impolie.",
+					"es": "Ese comentario es de mala educación.",
+					"en": "That comment is rude.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "honnete",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "honnête",
+			"forms": {
+				"m": "honnête",
+				"f": "honnête",
+				"mp": "honnêtes",
+				"fp": "honnêtes"
+			},
+			"translations": {
+				"es": "honesto",
+				"en": "honest"
+			},
+			"definitions": {
+				"fr": "Qui dit la vérité et ne trompe pas les autres.",
+				"es": "Que dice la verdad y no engaña a los demás.",
+				"en": "Truthful and fair in dealing with others."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "honesto",
+						"en": "honest"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon collègue est honnête.",
+					"es": "Mi colega es honesto.",
+					"en": "My colleague is honest.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Merci pour ta réponse honnête.",
+					"es": "Gracias por tu respuesta honesta.",
+					"en": "Thank you for your honest answer.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "patient",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "patient",
+			"forms": {
+				"m": "patient",
+				"f": "patiente",
+				"mp": "patients",
+				"fp": "patientes"
+			},
+			"translations": {
+				"es": "paciente",
+				"en": "patient"
+			},
+			"definitions": {
+				"fr": "Qui sait attendre sans se fâcher.",
+				"es": "Que sabe esperar sin enfadarse.",
+				"en": "Able to wait without getting upset."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "paciente",
+						"en": "patient"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon père est très patient.",
+					"es": "Mi padre es muy paciente.",
+					"en": "My father is very patient.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est patiente avec les enfants.",
+					"es": "Es paciente con los niños.",
+					"en": "She's patient with the children.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "impatient",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "impatient",
+			"forms": {
+				"m": "impatient",
+				"f": "impatiente",
+				"mp": "impatients",
+				"fp": "impatientes"
+			},
+			"translations": {
+				"es": "impaciente",
+				"en": "impatient"
+			},
+			"definitions": {
+				"fr": "Qui a du mal à attendre calmement.",
+				"es": "A quien le cuesta esperar con calma.",
+				"en": "Finding it hard to wait calmly."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "impaciente",
+						"en": "impatient"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les voyageurs deviennent impatients.",
+					"es": "Los viajeros se impacientan.",
+					"en": "The travellers are getting impatient.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est impatiente de voir ses amis.",
+					"es": "Está impaciente por ver a sus amigos.",
+					"en": "She can't wait to see her friends.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "doux",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "doux",
+			"forms": {
+				"m": "doux",
+				"f": "douce",
+				"mp": "doux",
+				"fp": "douces"
+			},
+			"translations": {
+				"es": "suave",
+				"en": "soft"
+			},
+			"definitions": {
+				"fr": "Agréable au toucher.",
+				"es": "Agradable al tacto.",
+				"en": "Pleasant to touch."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "suave",
+						"en": "soft"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce pull est très doux.",
+					"es": "Este suéter es muy suave.",
+					"en": "This sweater is very soft.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La couverture est douce.",
+					"es": "La manta es suave.",
+					"en": "The blanket is soft.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dur",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "dur",
+			"forms": {
+				"m": "dur",
+				"f": "dure",
+				"mp": "durs",
+				"fp": "dures"
+			},
+			"translations": {
+				"es": "duro",
+				"en": "hard"
+			},
+			"definitions": {
+				"fr": "Qui résiste à la pression.",
+				"es": "Que resiste la presión.",
+				"en": "Firm and difficult to press into."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "duro",
+						"en": "hard"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce pain est trop dur.",
+					"es": "Este pan está demasiado duro.",
+					"en": "This bread is too hard.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ces poires sont encore dures.",
+					"es": "Estas peras todavía están duras.",
+					"en": "These pears are still hard.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ancien",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "ancien",
+			"forms": {
+				"m": "ancien",
+				"f": "ancienne",
+				"mp": "anciens",
+				"fp": "anciennes"
+			},
+			"translations": {
+				"es": "antiguo",
+				"en": "ancient"
+			},
+			"definitions": {
+				"fr": "Qui date d'une époque lointaine.",
+				"es": "Que data de una época lejana.",
+				"en": "Dating from long ago."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "antiguo",
+						"en": "ancient"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous visitons un village ancien.",
+					"es": "Visitamos un pueblo antiguo.",
+					"en": "We're visiting an ancient village.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette ville conserve des portes anciennes.",
+					"es": "Esta ciudad conserva puertas antiguas.",
+					"en": "This city still has ancient gates.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "profond",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "profond",
+			"forms": {
+				"m": "profond",
+				"f": "profonde",
+				"mp": "profonds",
+				"fp": "profondes"
+			},
+			"translations": {
+				"es": "profundo",
+				"en": "deep"
+			},
+			"definitions": {
+				"fr": "Qui descend loin sous la surface.",
+				"es": "Que se extiende mucho por debajo de la superficie.",
+				"en": "Extending far below the surface."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "profundo",
+						"en": "deep"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le lac est très profond.",
+					"es": "El lago es muy profundo.",
+					"en": "The lake is very deep.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La piscine est moins profonde ici.",
+					"es": "La piscina es menos profunda aquí.",
+					"en": "The pool is shallower here.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "epais",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "épais",
+			"forms": {
+				"m": "épais",
+				"f": "épaisse",
+				"mp": "épais",
+				"fp": "épaisses"
+			},
+			"translations": {
+				"es": "grueso",
+				"en": "thick"
+			},
+			"definitions": {
+				"fr": "Qui a une grande épaisseur entre deux faces.",
+				"es": "Que tiene mucha distancia entre dos caras.",
+				"en": "Having a large distance between opposite surfaces."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "grueso",
+						"en": "thick"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les murs sont épais.",
+					"es": "Las paredes son gruesas.",
+					"en": "The walls are thick.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle coupe une tranche épaisse de pain.",
+					"es": "Corta una rebanada gruesa de pan.",
+					"en": "She cuts a thick slice of bread.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fin",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "fin",
+			"forms": {
+				"m": "fin",
+				"f": "fine",
+				"mp": "fins",
+				"fp": "fines"
+			},
+			"translations": {
+				"es": "fino",
+				"en": "thin"
+			},
+			"definitions": {
+				"fr": "De faible épaisseur.",
+				"es": "De poco grosor.",
+				"en": "Having little thickness."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "fino",
+						"en": "thin"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le papier est très fin.",
+					"es": "El papel es muy fino.",
+					"en": "The paper is very thin.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je coupe les tomates en tranches fines.",
+					"es": "Corto los tomates en rodajas finas.",
+					"en": "I cut the tomatoes into thin slices.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "lisse",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "lisse",
+			"forms": {
+				"m": "lisse",
+				"f": "lisse",
+				"mp": "lisses",
+				"fp": "lisses"
+			},
+			"translations": {
+				"es": "liso",
+				"en": "smooth"
+			},
+			"definitions": {
+				"fr": "Dont la surface ne présente pas de bosses.",
+				"es": "Cuya superficie no tiene irregularidades.",
+				"en": "Having an even surface without bumps."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "liso",
+						"en": "smooth"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce galet est lisse.",
+					"es": "Esta piedra es lisa.",
+					"en": "This pebble is smooth.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La table a une surface lisse.",
+					"es": "La mesa tiene una superficie lisa.",
+					"en": "The table has a smooth surface.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "rugueux",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "rugueux",
+			"forms": {
+				"m": "rugueux",
+				"f": "rugueuse",
+				"mp": "rugueux",
+				"fp": "rugueuses"
+			},
+			"translations": {
+				"es": "áspero",
+				"en": "rough"
+			},
+			"definitions": {
+				"fr": "Dont la surface présente de petites irrégularités au toucher.",
+				"es": "Con una superficie que se siente irregular al tocarla.",
+				"en": "Having a surface that feels uneven to the touch."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "áspero",
+						"en": "rough"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce mur est rugueux.",
+					"es": "Esta pared es áspera.",
+					"en": "This wall feels rough.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'écorce de cet arbre est rugueuse.",
+					"es": "La corteza de este árbol es áspera.",
+					"en": "The bark of this tree is rough.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "serre",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "serré",
+			"forms": {
+				"m": "serré",
+				"f": "serrée",
+				"mp": "serrés",
+				"fp": "serrées"
+			},
+			"translations": {
+				"es": "ajustado",
+				"en": "tight"
+			},
+			"definitions": {
+				"fr": "Qui laisse peu de place entre le vêtement et le corps.",
+				"es": "Que deja poco espacio entre la prenda y el cuerpo.",
+				"en": "Fitting closely against the body."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ajustado",
+						"en": "tight"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce pantalon est trop serré à la taille.",
+					"es": "Este pantalón me queda demasiado ajustado en la cintura.",
+					"en": "These trousers are too tight around the waist.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes chaussures sont un peu serrées.",
+					"es": "Los zapatos me aprietan un poco.",
+					"en": "My shoes are a little tight.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ample",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "adjectives",
+			"status": "draft",
+			"word": "ample",
+			"forms": {
+				"m": "ample",
+				"f": "ample",
+				"mp": "amples",
+				"fp": "amples"
+			},
+			"translations": {
+				"es": "holgado",
+				"en": "loose"
+			},
+			"definitions": {
+				"fr": "Qui laisse de l'espace entre le vêtement et le corps.",
+				"es": "Que deja espacio entre la prenda y el cuerpo.",
+				"en": "Leaving room between the clothing and the body."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "holgado",
+						"en": "loose"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "En été, je porte des vêtements amples.",
+					"es": "En verano llevo ropa holgada.",
+					"en": "I wear loose clothes in summer.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je préfère une chemise ample.",
+					"es": "Prefiero una camisa holgada.",
+					"en": "I prefer a loose shirt.",
 					"source": "ai",
 					"status": "draft"
 				}

@@ -20,7 +20,12 @@
 				"colors",
 				"food",
 				"nature",
-				"clothing"
+				"clothing",
+				"body",
+				"emotions",
+				"time",
+				"transport",
+				"space"
 			]
 		},
 		"entries": {
@@ -56,7 +61,12 @@
 									"colors",
 									"food",
 									"nature",
-									"clothing"
+									"clothing",
+									"body",
+									"emotions",
+									"time",
+									"transport",
+									"space"
 								]
 							},
 							"status": {
@@ -328,7 +338,12 @@
 									"colors",
 									"food",
 									"nature",
-									"clothing"
+									"clothing",
+									"body",
+									"emotions",
+									"time",
+									"transport",
+									"space"
 								]
 							},
 							"status": {
@@ -601,7 +616,12 @@
 									"colors",
 									"food",
 									"nature",
-									"clothing"
+									"clothing",
+									"body",
+									"emotions",
+									"time",
+									"transport",
+									"space"
 								]
 							},
 							"status": {
@@ -831,7 +851,12 @@
 									"colors",
 									"food",
 									"nature",
-									"clothing"
+									"clothing",
+									"body",
+									"emotions",
+									"time",
+									"transport",
+									"space"
 								]
 							},
 							"status": {
@@ -1038,7 +1063,12 @@
 									"colors",
 									"food",
 									"nature",
-									"clothing"
+									"clothing",
+									"body",
+									"emotions",
+									"time",
+									"transport",
+									"space"
 								]
 							},
 							"status": {

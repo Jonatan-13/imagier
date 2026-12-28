@@ -20,7 +20,7 @@
 				"en": "red"
 			},
 			"definitions": {
-				"fr": "De la couleur de une fraise mûre.",
+				"fr": "De la couleur d'une fraise mûre.",
 				"es": "Del color de una fresa madura.",
 				"en": "The color of a ripe strawberry."
 			},
@@ -39,14 +39,14 @@
 					"fr": "La pomme est rouge.",
 					"es": "La manzana es roja.",
 					"en": "The apple is red.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "J'aime la voiture rouge.",
 					"es": "Me gusta el coche rojo.",
 					"en": "I like the red car.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -88,14 +88,14 @@
 					"fr": "Le chat est blanc.",
 					"es": "El gato es blanco.",
 					"en": "The cat is white.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "La neige est blanche.",
 					"es": "La nieve es blanca.",
 					"en": "The snow is white.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -137,14 +137,14 @@
 					"fr": "Mon café est noir.",
 					"es": "Mi café es negro.",
 					"en": "My coffee is black.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "J'ai une petite robe noire.",
 					"es": "Tengo un vestidito negro.",
 					"en": "I have a little black dress.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -186,14 +186,14 @@
 					"fr": "Le ciel est bleu.",
 					"es": "El cielo es azul.",
 					"en": "The sky is blue.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il a les yeux bleus.",
 					"es": "Tiene los ojos azules.",
 					"en": "He has blue eyes.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -235,14 +235,14 @@
 					"fr": "L'herbe est verte.",
 					"es": "El pasto es verde.",
 					"en": "The grass is green.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Je mange une pomme verte.",
 					"es": "Como una manzana verde.",
 					"en": "I'm eating a green apple.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -265,7 +265,7 @@
 				"en": "yellow"
 			},
 			"definitions": {
-				"fr": "De la couleur de un citron mûr.",
+				"fr": "De la couleur d'un citron mûr.",
 				"es": "Del color de un limón maduro.",
 				"en": "The color of a ripe lemon."
 			},
@@ -284,14 +284,14 @@
 					"fr": "Le soleil est jaune.",
 					"es": "El sol es amarillo.",
 					"en": "The sun is yellow.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Elle porte un imperméable jaune.",
 					"es": "Ella lleva un impermeable amarillo.",
 					"en": "She's wearing a yellow raincoat.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -333,14 +333,14 @@
 					"fr": "La fleur est rose.",
 					"es": "La flor es rosa.",
 					"en": "The flower is pink.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Elle a une robe rose.",
 					"es": "Ella tiene un vestido rosa.",
 					"en": "She has a pink dress.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -382,14 +382,14 @@
 					"fr": "Il porte une chemise violette.",
 					"es": "Lleva una camisa violeta.",
 					"en": "He's wearing a purple shirt.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Les raisins sont violets.",
 					"es": "Las uvas son moradas.",
 					"en": "The grapes are purple.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -431,14 +431,14 @@
 					"fr": "Mes chaussures sont marron.",
 					"es": "Mis zapatos son marrones.",
 					"en": "My shoes are brown.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il a les yeux marron.",
 					"es": "Tiene los ojos marrones.",
 					"en": "He has brown eyes.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -480,14 +480,14 @@
 					"fr": "Ma voiture est orange.",
 					"es": "Mi coche es naranja.",
 					"en": "My car is orange.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Elle porte une écharpe orange.",
 					"es": "Ella lleva una bufanda naranja.",
 					"en": "She's wearing an orange scarf.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -529,14 +529,210 @@
 					"fr": "Le ciel est gris aujourd'hui.",
 					"es": "El cielo está gris hoy.",
 					"en": "The sky is gray today.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il porte un costume gris.",
 					"es": "Lleva un traje gris.",
 					"en": "He's wearing a gray suit.",
-					"source": "manual",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-beige",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "colors",
+			"status": "draft",
+			"word": "beige",
+			"forms": {
+				"m": "beige",
+				"f": "beige",
+				"mp": "beiges",
+				"fp": "beiges"
+			},
+			"translations": {
+				"es": "beige",
+				"en": "beige"
+			},
+			"definitions": {
+				"fr": "D'une couleur claire entre le blanc et le brun.",
+				"es": "De un color claro entre el blanco y el marrón.",
+				"en": "Of a pale colour between white and brown."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "beige",
+						"en": "beige"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon manteau est beige.",
+					"es": "Mi abrigo es beige.",
+					"en": "My coat is beige.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle porte des chaussures beiges.",
+					"es": "Lleva zapatos beige.",
+					"en": "She's wearing beige shoes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-turquoise",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "colors",
+			"status": "draft",
+			"word": "turquoise",
+			"forms": {
+				"m": "turquoise",
+				"f": "turquoise",
+				"mp": "turquoise",
+				"fp": "turquoise"
+			},
+			"translations": {
+				"es": "turquesa",
+				"en": "turquoise"
+			},
+			"definitions": {
+				"fr": "D'une couleur entre le bleu et le vert qui rappelle la pierre du même nom.",
+				"es": "De un color entre azul y verde como la piedra del mismo nombre.",
+				"en": "Of a colour between blue and green like the stone of the same name."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "turquesa",
+						"en": "turquoise"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La mer est turquoise près de la plage.",
+					"es": "El mar es turquesa cerca de la playa.",
+					"en": "The sea is turquoise near the beach.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle porte des boucles d'oreilles turquoise.",
+					"es": "Lleva pendientes de color turquesa.",
+					"en": "She's wearing turquoise earrings.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-dore",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "colors",
+			"status": "draft",
+			"word": "doré",
+			"forms": {
+				"m": "doré",
+				"f": "dorée",
+				"mp": "dorés",
+				"fp": "dorées"
+			},
+			"translations": {
+				"es": "dorado",
+				"en": "gold"
+			},
+			"definitions": {
+				"fr": "Dont la couleur rappelle celle de l'or.",
+				"es": "De un color parecido al del oro.",
+				"en": "Having the colour of gold."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dorado",
+						"en": "gold"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le cadre du miroir est doré.",
+					"es": "El marco del espejo es dorado.",
+					"en": "The mirror frame is gold in colour.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les feuilles deviennent dorées en automne.",
+					"es": "Las hojas se vuelven doradas en otoño.",
+					"en": "The leaves turn golden in autumn.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couleur-argente",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "colors",
+			"status": "draft",
+			"word": "argenté",
+			"forms": {
+				"m": "argenté",
+				"f": "argentée",
+				"mp": "argentés",
+				"fp": "argentées"
+			},
+			"translations": {
+				"es": "plateado",
+				"en": "silver"
+			},
+			"definitions": {
+				"fr": "D'un gris brillant qui rappelle l'argent.",
+				"es": "De un gris brillante parecido a la plata.",
+				"en": "Shiny grey like silver."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "plateado",
+						"en": "silver"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le sac a un bouton argenté.",
+					"es": "El bolso tiene un botón plateado.",
+					"en": "The bag has a silver-coloured button.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a choisi des chaussures argentées.",
+					"es": "Eligió unos zapatos plateados.",
+					"en": "She chose silver shoes.",
+					"source": "ai",
 					"status": "draft"
 				}
 			]

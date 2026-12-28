@@ -34,14 +34,14 @@
 					"fr": "J'ai un frère.",
 					"es": "Tengo un hermano.",
 					"en": "I have one brother.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il y a un chat dans le jardin.",
 					"es": "Hay un gato en el jardín.",
 					"en": "There is one cat in the garden.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -78,14 +78,14 @@
 					"fr": "J'ai deux sœurs.",
 					"es": "Tengo dos hermanas.",
 					"en": "I have two sisters.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il est deux heures.",
 					"es": "Son las dos.",
 					"en": "It's two o'clock.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -122,14 +122,14 @@
 					"fr": "Nous sommes trois.",
 					"es": "Somos tres.",
 					"en": "There are three of us.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il y a trois pommes sur la table.",
 					"es": "Hay tres manzanas sobre la mesa.",
 					"en": "There are three apples on the table.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -166,14 +166,14 @@
 					"fr": "La voiture a quatre roues.",
 					"es": "El coche tiene cuatro ruedas.",
 					"en": "The car has four wheels.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Je viens à quatre heures.",
 					"es": "Vengo a las cuatro.",
 					"en": "I'm coming at four o'clock.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -210,14 +210,14 @@
 					"fr": "Il y a cinq élèves dans la classe.",
 					"es": "Hay cinco alumnos en la clase.",
 					"en": "There are five pupils in the class.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "J'ai cinq euros.",
 					"es": "Tengo cinco euros.",
 					"en": "I have five euros.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -254,14 +254,14 @@
 					"fr": "Il est six heures du matin.",
 					"es": "Son las seis de la mañana.",
 					"en": "It's six in the morning.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Elle a six ans.",
 					"es": "Ella tiene seis años.",
 					"en": "She is six years old.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -298,14 +298,14 @@
 					"fr": "La semaine a sept jours.",
 					"es": "La semana tiene siete días.",
 					"en": "There are seven days in a week.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Je me lève à sept heures.",
 					"es": "Me levanto a las siete.",
 					"en": "I get up at seven o'clock.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -342,14 +342,14 @@
 					"fr": "Nous partons à huit heures.",
 					"es": "Salimos a las ocho.",
 					"en": "We're leaving at eight o'clock.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Mon fils a huit ans.",
 					"es": "Mi hijo tiene ocho años.",
 					"en": "My son is eight years old.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -386,14 +386,14 @@
 					"fr": "Il a neuf ans.",
 					"es": "Él tiene nueve años.",
 					"en": "He is nine years old.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Le magasin ouvre à neuf heures.",
 					"es": "La tienda abre a las nueve.",
 					"en": "The shop opens at nine o'clock.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -430,14 +430,2855 @@
 					"fr": "J'ai dix doigts.",
 					"es": "Tengo diez dedos.",
 					"en": "I have ten fingers.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Il y a dix personnes à la fête.",
 					"es": "Hay diez personas en la fiesta.",
 					"en": "There are ten people at the party.",
-					"source": "manual",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-11",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "onze",
+			"value": 11,
+			"translations": {
+				"es": "once (11)",
+				"en": "eleven"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 11.",
+				"es": "Número que indica la cantidad 11.",
+				"en": "The number for a quantity of 11."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "once (11)",
+						"en": "eleven"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il est onze heures.",
+					"es": "Son las once.",
+					"en": "It's eleven o'clock.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai onze ans.",
+					"es": "Tengo once años.",
+					"en": "I'm eleven years old.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-12",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "douze",
+			"value": 12,
+			"translations": {
+				"es": "doce (12)",
+				"en": "twelve"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 12.",
+				"es": "Número que indica la cantidad 12.",
+				"en": "The number for a quantity of 12."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "doce (12)",
+						"en": "twelve"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a douze mois dans une année.",
+					"es": "Hay doce meses en un año.",
+					"en": "There are twelve months in a year.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'achète douze œufs.",
+					"es": "Compro doce huevos.",
+					"en": "I buy twelve eggs.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-13",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "treize",
+			"value": 13,
+			"translations": {
+				"es": "trece (13)",
+				"en": "thirteen"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 13.",
+				"es": "Número que indica la cantidad 13.",
+				"en": "The number for a quantity of 13."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "trece (13)",
+						"en": "thirteen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma sœur a treize ans.",
+					"es": "Mi hermana tiene trece años.",
+					"en": "My sister is thirteen.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous sommes treize à table.",
+					"es": "Somos trece a la mesa.",
+					"en": "There are thirteen of us at the table.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-14",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "quatorze",
+			"value": 14,
+			"translations": {
+				"es": "catorce (14)",
+				"en": "fourteen"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 14.",
+				"es": "Número que indica la cantidad 14.",
+				"en": "The number for a quantity of 14."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "catorce (14)",
+						"en": "fourteen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le train part à quatorze heures.",
+					"es": "El tren sale a las catorce horas.",
+					"en": "The train leaves at 2 p.m.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Deux semaines font quatorze jours.",
+					"es": "Dos semanas son catorce días.",
+					"en": "Two weeks are fourteen days.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-15",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "quinze",
+			"value": 15,
+			"translations": {
+				"es": "quince (15)",
+				"en": "fifteen"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 15.",
+				"es": "Número que indica la cantidad 15.",
+				"en": "The number for a quantity of 15."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "quince (15)",
+						"en": "fifteen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le trajet dure quinze minutes.",
+					"es": "El trayecto dura quince minutos.",
+					"en": "The journey takes fifteen minutes.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce livre coûte quinze euros.",
+					"es": "Este libro cuesta quince euros.",
+					"en": "This book costs fifteen euros.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-16",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "seize",
+			"value": 16,
+			"translations": {
+				"es": "dieciséis (16)",
+				"en": "sixteen"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 16.",
+				"es": "Número que indica la cantidad 16.",
+				"en": "The number for a quantity of 16."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dieciséis (16)",
+						"en": "sixteen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous avons seize chaises.",
+					"es": "Tenemos dieciséis sillas.",
+					"en": "We have sixteen chairs.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon frère a seize ans.",
+					"es": "Mi hermano tiene dieciséis años.",
+					"en": "My brother is sixteen.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-17",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "dix-sept",
+			"value": 17,
+			"translations": {
+				"es": "diecisiete (17)",
+				"en": "seventeen"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 17.",
+				"es": "Número que indica la cantidad 17.",
+				"en": "The number for a quantity of 17."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "diecisiete (17)",
+						"en": "seventeen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il reste dix-sept places.",
+					"es": "Quedan diecisiete plazas.",
+					"en": "There are seventeen seats left.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le musée ferme à dix-sept heures.",
+					"es": "El museo cierra a las diecisiete horas.",
+					"en": "The museum closes at 5 p.m.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-18",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "dix-huit",
+			"value": 18,
+			"translations": {
+				"es": "dieciocho (18)",
+				"en": "eighteen"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 18.",
+				"es": "Número que indica la cantidad 18.",
+				"en": "The number for a quantity of 18."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dieciocho (18)",
+						"en": "eighteen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle a dix-huit ans.",
+					"es": "Tiene dieciocho años.",
+					"en": "She's eighteen.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je compte dix-huit vélos.",
+					"es": "Cuento dieciocho bicicletas.",
+					"en": "I count eighteen bikes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-19",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "dix-neuf",
+			"value": 19,
+			"translations": {
+				"es": "diecinueve (19)",
+				"en": "nineteen"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 19.",
+				"es": "Número que indica la cantidad 19.",
+				"en": "The number for a quantity of 19."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "diecinueve (19)",
+						"en": "nineteen"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le cours finit à dix-neuf heures.",
+					"es": "La clase termina a las diecinueve horas.",
+					"en": "The class ends at 7 p.m.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a dix-neuf élèves.",
+					"es": "Hay diecinueve alumnos.",
+					"en": "There are nineteen pupils.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-20",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "vingt",
+			"value": 20,
+			"translations": {
+				"es": "veinte (20)",
+				"en": "twenty"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 20.",
+				"es": "Número que indica la cantidad 20.",
+				"en": "The number for a quantity of 20."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "veinte (20)",
+						"en": "twenty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai vingt euros.",
+					"es": "Tengo veinte euros.",
+					"en": "I have twenty euros.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bus arrive dans vingt minutes.",
+					"es": "El autobús llega en veinte minutos.",
+					"en": "The bus arrives in twenty minutes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-21",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "vingt-et-un",
+			"value": 21,
+			"translations": {
+				"es": "veintiuno (21)",
+				"en": "twenty-one"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 21.",
+				"es": "Número que indica la cantidad 21.",
+				"en": "The number for a quantity of 21."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "veintiuno (21)",
+						"en": "twenty-one"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il a vingt-et-un ans.",
+					"es": "Tiene veintiún años.",
+					"en": "He's twenty-one.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a vingt-et-une tables.",
+					"es": "Hay veintiuna mesas.",
+					"en": "There are twenty-one tables.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-22",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "vingt-deux",
+			"value": 22,
+			"translations": {
+				"es": "veintidós (22)",
+				"en": "twenty-two"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 22.",
+				"es": "Número que indica la cantidad 22.",
+				"en": "The number for a quantity of 22."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "veintidós (22)",
+						"en": "twenty-two"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La classe compte vingt-deux élèves.",
+					"es": "La clase tiene veintidós alumnos.",
+					"en": "There are twenty-two pupils in the class.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je rentre à vingt-deux heures.",
+					"es": "Vuelvo a las veintidós horas.",
+					"en": "I get home at 10 p.m.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-23",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "vingt-trois",
+			"value": 23,
+			"translations": {
+				"es": "veintitrés (23)",
+				"en": "twenty-three"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 23.",
+				"es": "Número que indica la cantidad 23.",
+				"en": "The number for a quantity of 23."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "veintitrés (23)",
+						"en": "twenty-three"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous avons vingt-trois livres.",
+					"es": "Tenemos veintitrés libros.",
+					"en": "We have twenty-three books.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma cousine a vingt-trois ans.",
+					"es": "Mi prima tiene veintitrés años.",
+					"en": "My cousin is twenty-three.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "premier",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "premier",
+			"forms": {
+				"m": "premier",
+				"f": "première",
+				"mp": "premiers",
+				"fp": "premières"
+			},
+			"translations": {
+				"es": "primero",
+				"en": "first"
+			},
+			"definitions": {
+				"fr": "Qui occupe la position 1 dans une série.",
+				"es": "Que ocupa la posición 1 en una serie.",
+				"en": "In position 1 in a sequence."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "primero",
+						"en": "first"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'habite au premier étage.",
+					"es": "Vivo en el primer piso.",
+					"en": "I live on the first floor.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "C'est ma première visite.",
+					"es": "Es mi primera visita.",
+					"en": "It's my first visit.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "deuxieme",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "deuxième",
+			"forms": {
+				"m": "deuxième",
+				"f": "deuxième",
+				"mp": "deuxièmes",
+				"fp": "deuxièmes"
+			},
+			"translations": {
+				"es": "segundo",
+				"en": "second"
+			},
+			"definitions": {
+				"fr": "Qui occupe la position 2 dans une série.",
+				"es": "Que ocupa la posición 2 en una serie.",
+				"en": "In position 2 in a sequence."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "segundo",
+						"en": "second"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Prenez la deuxième rue à gauche.",
+					"es": "Tome la segunda calle a la izquierda.",
+					"en": "Take the second street on the left.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je suis dans le deuxième groupe.",
+					"es": "Estoy en el segundo grupo.",
+					"en": "I'm in the second group.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "troisieme",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "troisième",
+			"forms": {
+				"m": "troisième",
+				"f": "troisième",
+				"mp": "troisièmes",
+				"fp": "troisièmes"
+			},
+			"translations": {
+				"es": "tercero",
+				"en": "third"
+			},
+			"definitions": {
+				"fr": "Qui occupe la position 3 dans une série.",
+				"es": "Que ocupa la posición 3 en una serie.",
+				"en": "In position 3 in a sequence."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tercero",
+						"en": "third"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "C'est mon troisième voyage.",
+					"es": "Es mi tercer viaje.",
+					"en": "It's my third trip.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle arrive en troisième position.",
+					"es": "Llega en tercer lugar.",
+					"en": "She finishes third.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "quatrieme",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "quatrième",
+			"forms": {
+				"m": "quatrième",
+				"f": "quatrième",
+				"mp": "quatrièmes",
+				"fp": "quatrièmes"
+			},
+			"translations": {
+				"es": "cuarto",
+				"en": "fourth"
+			},
+			"definitions": {
+				"fr": "Qui occupe la position 4 dans une série.",
+				"es": "Que ocupa la posición 4 en una serie.",
+				"en": "In position 4 in a sequence."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuarto",
+						"en": "fourth"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous habitons au quatrième étage.",
+					"es": "Vivimos en el cuarto piso.",
+					"en": "We live on the fourth floor.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Avril est le quatrième mois de l'année.",
+					"es": "Abril es el cuarto mes del año.",
+					"en": "April is the fourth month of the year.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cinquieme",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "cinquième",
+			"forms": {
+				"m": "cinquième",
+				"f": "cinquième",
+				"mp": "cinquièmes",
+				"fp": "cinquièmes"
+			},
+			"translations": {
+				"es": "quinto",
+				"en": "fifth"
+			},
+			"definitions": {
+				"fr": "Qui occupe la position 5 dans une série.",
+				"es": "Que ocupa la posición 5 en una serie.",
+				"en": "In position 5 in a sequence."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "quinto",
+						"en": "fifth"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lis le cinquième chapitre.",
+					"es": "Leo el quinto capítulo.",
+					"en": "I'm reading the fifth chapter.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "C'est la cinquième porte à droite.",
+					"es": "Es la quinta puerta a la derecha.",
+					"en": "It's the fifth door on the right.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-30",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "trente",
+			"value": 30,
+			"translations": {
+				"es": "treinta (30)",
+				"en": "thirty"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 30.",
+				"es": "Número que indica la cantidad 30.",
+				"en": "The number for a quantity of 30."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "treinta (30)",
+						"en": "thirty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le film commence dans trente minutes.",
+					"es": "La película empieza en treinta minutos.",
+					"en": "The film starts in thirty minutes.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai trente ans.",
+					"es": "Tengo treinta años.",
+					"en": "I'm thirty.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-40",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "quarante",
+			"value": 40,
+			"translations": {
+				"es": "cuarenta (40)",
+				"en": "forty"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 40.",
+				"es": "Número que indica la cantidad 40.",
+				"en": "The number for a quantity of 40."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuarenta (40)",
+						"en": "forty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cette veste coûte quarante euros.",
+					"es": "Esta chaqueta cuesta cuarenta euros.",
+					"en": "This jacket costs forty euros.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bus a quarante places.",
+					"es": "El autobús tiene cuarenta plazas.",
+					"en": "The bus has forty seats.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-50",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "cinquante",
+			"value": 50,
+			"translations": {
+				"es": "cincuenta (50)",
+				"en": "fifty"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 50.",
+				"es": "Número que indica la cantidad 50.",
+				"en": "The number for a quantity of 50."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cincuenta (50)",
+						"en": "fifty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai un billet de cinquante euros.",
+					"es": "Tengo un billete de cincuenta euros.",
+					"en": "I have a fifty-euro note.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle nage cinquante mètres.",
+					"es": "Nada cincuenta metros.",
+					"en": "She swims fifty metres.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-60",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "soixante",
+			"value": 60,
+			"translations": {
+				"es": "sesenta (60)",
+				"en": "sixty"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 60.",
+				"es": "Número que indica la cantidad 60.",
+				"en": "The number for a quantity of 60."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sesenta (60)",
+						"en": "sixty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Une heure dure soixante minutes.",
+					"es": "Una hora dura sesenta minutos.",
+					"en": "An hour lasts sixty minutes.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon père a soixante ans.",
+					"es": "Mi padre tiene sesenta años.",
+					"en": "My father is sixty.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-100",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "cent",
+			"value": 100,
+			"translations": {
+				"es": "cien (100)",
+				"en": "hundred"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 100.",
+				"es": "Número que indica la cantidad 100.",
+				"en": "The number for a quantity of 100."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cien (100)",
+						"en": "hundred"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le parc est à cent mètres.",
+					"es": "El parque está a cien metros.",
+					"en": "The park is a hundred metres away.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce livre a cent pages.",
+					"es": "Este libro tiene cien páginas.",
+					"en": "This book has a hundred pages.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-1000",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "mille",
+			"value": 1000,
+			"translations": {
+				"es": "mil (1000)",
+				"en": "thousand"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 1000.",
+				"es": "Número que indica la cantidad 1000.",
+				"en": "The number for a quantity of 1000."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mil (1000)",
+						"en": "thousand"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un kilomètre fait mille mètres.",
+					"es": "Un kilómetro equivale a mil metros.",
+					"en": "A kilometre is a thousand metres.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le village a mille habitants.",
+					"es": "El pueblo tiene mil habitantes.",
+					"en": "The village has a thousand inhabitants.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sixieme",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "sixième",
+			"forms": {
+				"m": "sixième",
+				"f": "sixième",
+				"mp": "sixièmes",
+				"fp": "sixièmes"
+			},
+			"translations": {
+				"es": "sexto",
+				"en": "sixth"
+			},
+			"definitions": {
+				"fr": "Qui occupe la position 6 dans une série.",
+				"es": "Que ocupa la posición 6 en una serie.",
+				"en": "In position 6 in a sequence."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sexto",
+						"en": "sixth"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Juin est le sixième mois de l'année.",
+					"es": "Junio es el sexto mes del año.",
+					"en": "June is the sixth month of the year.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je lis la sixième page.",
+					"es": "Leo la sexta página.",
+					"en": "I'm reading the sixth page.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "septieme",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "septième",
+			"forms": {
+				"m": "septième",
+				"f": "septième",
+				"mp": "septièmes",
+				"fp": "septièmes"
+			},
+			"translations": {
+				"es": "séptimo",
+				"en": "seventh"
+			},
+			"definitions": {
+				"fr": "Qui occupe la position 7 dans une série.",
+				"es": "Que ocupa la posición 7 en una serie.",
+				"en": "In position 7 in a sequence."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "séptimo",
+						"en": "seventh"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bureau est au septième étage.",
+					"es": "La oficina está en el séptimo piso.",
+					"en": "The office is on the seventh floor.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "C'est le septième jour du voyage.",
+					"es": "Es el séptimo día del viaje.",
+					"en": "It's the seventh day of the trip.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "huitieme",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "huitième",
+			"forms": {
+				"m": "huitième",
+				"f": "huitième",
+				"mp": "huitièmes",
+				"fp": "huitièmes"
+			},
+			"translations": {
+				"es": "octavo",
+				"en": "eighth"
+			},
+			"definitions": {
+				"fr": "Qui occupe la position 8 dans une série.",
+				"es": "Que ocupa la posición 8 en una serie.",
+				"en": "In position 8 in a sequence."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "octavo",
+						"en": "eighth"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "C'est son huitième anniversaire.",
+					"es": "Es su octavo cumpleaños.",
+					"en": "It's her eighth birthday.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous sommes au huitième rang.",
+					"es": "Estamos en la octava fila.",
+					"en": "We're in the eighth row.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "neuvieme",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "neuvième",
+			"forms": {
+				"m": "neuvième",
+				"f": "neuvième",
+				"mp": "neuvièmes",
+				"fp": "neuvièmes"
+			},
+			"translations": {
+				"es": "noveno",
+				"en": "ninth"
+			},
+			"definitions": {
+				"fr": "Qui occupe la position 9 dans une série.",
+				"es": "Que ocupa la posición 9 en una serie.",
+				"en": "In position 9 in a sequence."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "noveno",
+						"en": "ninth"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Septembre est le neuvième mois de l'année.",
+					"es": "Septiembre es el noveno mes del año.",
+					"en": "September is the ninth month of the year.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je cherche la neuvième photo.",
+					"es": "Busco la novena foto.",
+					"en": "I'm looking for the ninth photo.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dixieme",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "dixième",
+			"forms": {
+				"m": "dixième",
+				"f": "dixième",
+				"mp": "dixièmes",
+				"fp": "dixièmes"
+			},
+			"translations": {
+				"es": "décimo",
+				"en": "tenth"
+			},
+			"definitions": {
+				"fr": "Qui occupe la position 10 dans une série.",
+				"es": "Que ocupa la posición 10 en una serie.",
+				"en": "In position 10 in a sequence."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "décimo",
+						"en": "tenth"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "C'est la dixième question.",
+					"es": "Es la décima pregunta.",
+					"en": "It's the tenth question.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il termine dixième.",
+					"es": "Termina décimo.",
+					"en": "He finishes tenth.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-0",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "zéro",
+			"value": 0,
+			"translations": {
+				"es": "cero (0)",
+				"en": "zero"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 0.",
+				"es": "Número que indica la cantidad 0.",
+				"en": "The number for a quantity of 0."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cero (0)",
+						"en": "zero"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il fait zéro degré.",
+					"es": "Hace cero grados.",
+					"en": "It's zero degrees.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le score est de deux à zéro.",
+					"es": "El marcador es de dos a cero.",
+					"en": "The score is two to zero.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-70",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "soixante-dix",
+			"value": 70,
+			"translations": {
+				"es": "setenta (70)",
+				"en": "seventy"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 70.",
+				"es": "Número que indica la cantidad 70.",
+				"en": "The number for a quantity of 70."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "setenta (70)",
+						"en": "seventy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a soixante-dix invités.",
+					"es": "Hay setenta invitados.",
+					"en": "There are seventy guests.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce vélo coûte soixante-dix euros.",
+					"es": "Esta bicicleta cuesta setenta euros.",
+					"en": "This bike costs seventy euros.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-80",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "quatre-vingts",
+			"value": 80,
+			"translations": {
+				"es": "ochenta (80)",
+				"en": "eighty"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 80.",
+				"es": "Número que indica la cantidad 80.",
+				"en": "The number for a quantity of 80."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ochenta (80)",
+						"en": "eighty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma grand-mère a quatre-vingts ans.",
+					"es": "Mi abuela tiene ochenta años.",
+					"en": "My grandmother is eighty.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons quatre-vingts chaises.",
+					"es": "Tenemos ochenta sillas.",
+					"en": "We have eighty chairs.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre-90",
+			"type": "numeral",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "quatre-vingt-dix",
+			"value": 90,
+			"translations": {
+				"es": "noventa (90)",
+				"en": "ninety"
+			},
+			"definitions": {
+				"fr": "Nombre qui désigne la quantité 90.",
+				"es": "Número que indica la cantidad 90.",
+				"en": "The number for a quantity of 90."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "noventa (90)",
+						"en": "ninety"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le match dure quatre-vingt-dix minutes.",
+					"es": "El partido dura noventa minutos.",
+					"en": "The match lasts ninety minutes.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il reste quatre-vingt-dix pages.",
+					"es": "Quedan noventa páginas.",
+					"en": "There are ninety pages left.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "additionner",
+			"type": "verb",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "additionner",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "additionné",
+			"present": {
+				"je": "additionne",
+				"tu": "additionnes",
+				"il": "additionne",
+				"nous": "additionnons",
+				"vous": "additionnez",
+				"ils": "additionnent"
+			},
+			"translations": {
+				"es": "sumar",
+				"en": "to add"
+			},
+			"definitions": {
+				"fr": "Calculer la somme de plusieurs nombres.",
+				"es": "Calcular la suma de varios números.",
+				"en": "Find the sum of two or more numbers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sumar",
+						"en": "to add"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'additionne deux et trois.",
+					"es": "Sumo dos y tres.",
+					"en": "I add two and three.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous additionnons les prix.",
+					"es": "Sumamos los precios.",
+					"en": "We add up the prices.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "plus",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "plus",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "más",
+				"en": "plus"
+			},
+			"definitions": {
+				"fr": "Mot qui indique une addition entre deux nombres.",
+				"es": "Palabra que indica una suma entre dos números.",
+				"en": "Word indicating addition between two numbers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "más",
+						"en": "plus"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Deux plus trois font cinq.",
+					"es": "Dos más tres son cinco.",
+					"en": "Two plus three is five.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Combien font six plus quatre ?",
+					"es": "¿Cuánto es seis más cuatro?",
+					"en": "What's six plus four?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "soustraire",
+			"type": "verb",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "soustraire",
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "soustrait",
+			"present": {
+				"je": "soustrais",
+				"tu": "soustrais",
+				"il": "soustrait",
+				"nous": "soustrayons",
+				"vous": "soustrayez",
+				"ils": "soustraient"
+			},
+			"translations": {
+				"es": "restar",
+				"en": "to subtract"
+			},
+			"definitions": {
+				"fr": "Retirer un nombre d’un autre pour calculer la différence.",
+				"es": "Quitar un número de otro para calcular la diferencia.",
+				"en": "Take one number away from another to find the difference."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "restar",
+						"en": "to subtract"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je soustrais deux de cinq.",
+					"es": "Resto dos de cinco.",
+					"en": "I subtract two from five.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous soustrayons dix du total.",
+					"es": "Restamos diez del total.",
+					"en": "We subtract ten from the total.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "moins",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "moins",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "menos",
+				"en": "minus"
+			},
+			"definitions": {
+				"fr": "Signe qui indique une soustraction.",
+				"es": "Signo que indica una resta.",
+				"en": "Sign for subtraction."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "menos",
+						"en": "minus"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cinq moins deux font trois.",
+					"es": "Cinco menos dos son tres.",
+					"en": "Five minus two is three.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Combien font dix moins six ?",
+					"es": "¿Cuánto es diez menos seis?",
+					"en": "What's ten minus six?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "multiplier",
+			"type": "verb",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "multiplier",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "multiplié",
+			"present": {
+				"je": "multiplie",
+				"tu": "multiplies",
+				"il": "multiplie",
+				"nous": "multiplions",
+				"vous": "multipliez",
+				"ils": "multiplient"
+			},
+			"translations": {
+				"es": "multiplicar",
+				"en": "to multiply"
+			},
+			"definitions": {
+				"fr": "Calculer le produit de deux nombres.",
+				"es": "Calcular el producto de dos números.",
+				"en": "Find the product of two numbers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "multiplicar",
+						"en": "to multiply"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je multiplie trois par deux.",
+					"es": "Multiplico tres por dos.",
+					"en": "I multiply three by two.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous multiplions le prix par quatre.",
+					"es": "Multiplicamos el precio por cuatro.",
+					"en": "We multiply the price by four.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fois",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "fois",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "por",
+				"en": "times"
+			},
+			"definitions": {
+				"fr": "Mot qui indique une multiplication.",
+				"es": "Palabra que indica una multiplicación.",
+				"en": "Word used to read a multiplication sign."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "por",
+						"en": "times"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Deux fois trois font six.",
+					"es": "Dos por tres son seis.",
+					"en": "Two times three is six.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Combien font quatre fois cinq ?",
+					"es": "¿Cuánto es cuatro por cinco?",
+					"en": "What's four times five?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "diviser",
+			"type": "verb",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "diviser",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "divisé",
+			"present": {
+				"je": "divise",
+				"tu": "divises",
+				"il": "divise",
+				"nous": "divisons",
+				"vous": "divisez",
+				"ils": "divisent"
+			},
+			"translations": {
+				"es": "dividir",
+				"en": "to divide"
+			},
+			"definitions": {
+				"fr": "Partager une quantité en parts égales.",
+				"es": "Repartir una cantidad en partes iguales.",
+				"en": "Split an amount into equal parts."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dividir",
+						"en": "to divide"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je divise dix par deux.",
+					"es": "Divido diez entre dos.",
+					"en": "I divide ten by two.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous divisons la somme par trois.",
+					"es": "Dividimos la suma entre tres.",
+					"en": "We divide the sum by three.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "divise-par",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "divisé par",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "dividido entre",
+				"en": "divided by"
+			},
+			"definitions": {
+				"fr": "Expression pour lire une division.",
+				"es": "Expresión para leer una división.",
+				"en": "Expression used to read a division sign."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dividido entre",
+						"en": "divided by"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Huit divisé par deux égale quatre.",
+					"es": "Ocho dividido entre dos es cuatro.",
+					"en": "Eight divided by two equals four.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Douze divisé par trois, ça fait combien ?",
+					"es": "¿Cuánto es doce dividido entre tres?",
+					"en": "What's twelve divided by three?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "est-egal-a",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "est égal à",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "es igual a",
+				"en": "equals"
+			},
+			"definitions": {
+				"fr": "Expression pour dire que deux valeurs sont les mêmes.",
+				"es": "Expresión que indica que dos valores coinciden.",
+				"en": "Expression showing that two values are the same."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "es igual a",
+						"en": "equals"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Deux plus deux est égal à quatre.",
+					"es": "Dos más dos es igual a cuatro.",
+					"en": "Two plus two equals four.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Six moins un est égal à cinq.",
+					"es": "Seis menos uno es igual a cinco.",
+					"en": "Six minus one equals five.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nombre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "nombre",
+			"gender": "m",
+			"article": "le",
+			"plural": "nombres",
+			"translations": {
+				"es": "número",
+				"en": "number"
+			},
+			"definitions": {
+				"fr": "Valeur qui sert à compter ou à mesurer.",
+				"es": "Valor que sirve para contar o medir.",
+				"en": "Value used to count or measure."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "número",
+						"en": "number"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Choisis un nombre entre un et dix.",
+					"es": "Elige un número entre uno y diez.",
+					"en": "Choose a number between one and ten.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Douze est un nombre pair.",
+					"es": "Doce es un número par.",
+					"en": "Twelve is an even number.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chiffre",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "chiffre",
+			"gender": "m",
+			"article": "le",
+			"plural": "chiffres",
+			"translations": {
+				"es": "cifra",
+				"en": "digit"
+			},
+			"definitions": {
+				"fr": "Un des dix signes de 0 à 9 pour écrire les nombres.",
+				"es": "Uno de los diez signos del 0 al 9 para escribir números.",
+				"en": "One of the ten symbols from 0 to 9 used to write numbers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cifra",
+						"en": "digit"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon code a quatre chiffres.",
+					"es": "Mi código tiene cuatro cifras.",
+					"en": "My code has four digits.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Quel est le premier chiffre de 25 ?",
+					"es": "¿Cuál es la primera cifra de 25?",
+					"en": "What's the first digit of 25?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "resultat",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "résultat",
+			"gender": "m",
+			"article": "le",
+			"plural": "résultats",
+			"translations": {
+				"es": "resultado",
+				"en": "result"
+			},
+			"definitions": {
+				"fr": "Valeur obtenue après un calcul.",
+				"es": "Valor obtenido tras un cálculo.",
+				"en": "Value obtained from a calculation."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "resultado",
+						"en": "result"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le résultat est dix.",
+					"es": "El resultado es diez.",
+					"en": "The result is ten.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je vérifie le résultat.",
+					"es": "Compruebo el resultado.",
+					"en": "I check the result.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "compter",
+			"type": "verb",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "compter",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "compté",
+			"present": {
+				"je": "compte",
+				"tu": "comptes",
+				"il": "compte",
+				"nous": "comptons",
+				"vous": "comptez",
+				"ils": "comptent"
+			},
+			"translations": {
+				"es": "contar",
+				"en": "to count"
+			},
+			"definitions": {
+				"fr": "Dire les nombres dans l'ordre ou trouver combien il y a d'objets.",
+				"es": "Decir los números en orden o averiguar cuántos objetos hay.",
+				"en": "Say numbers in order or find how many things there are."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "contar",
+						"en": "to count"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je compte jusqu'à dix.",
+					"es": "Cuento hasta diez.",
+					"en": "I count to ten.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous comptons les chaises.",
+					"es": "Contamos las sillas.",
+					"en": "We count the chairs.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "soustraction",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "soustraction",
+			"gender": "f",
+			"article": "la",
+			"plural": "soustractions",
+			"translations": {
+				"es": "resta",
+				"en": "subtraction"
+			},
+			"definitions": {
+				"fr": "Opération qui retire un nombre d'un autre.",
+				"es": "Operación que quita un número de otro.",
+				"en": "Operation that takes one number away from another."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "resta",
+						"en": "subtraction"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je fais une soustraction.",
+					"es": "Hago una resta.",
+					"en": "I do a subtraction.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette soustraction est facile.",
+					"es": "Esta resta es fácil.",
+					"en": "This subtraction is easy.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "multiplication",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "multiplication",
+			"gender": "f",
+			"article": "la",
+			"plural": "multiplications",
+			"translations": {
+				"es": "multiplicación",
+				"en": "multiplication"
+			},
+			"definitions": {
+				"fr": "Opération qui donne le produit de deux nombres.",
+				"es": "Operación que da el producto de dos números.",
+				"en": "Operation that gives the product of two numbers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "multiplicación",
+						"en": "multiplication"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Trois fois deux, c'est une multiplication.",
+					"es": "Tres por dos es una multiplicación.",
+					"en": "Three times two is a multiplication.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'apprends les tables de multiplication.",
+					"es": "Aprendo las tablas de multiplicar.",
+					"en": "I'm learning the multiplication tables.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "division",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "division",
+			"gender": "f",
+			"article": "la",
+			"plural": "divisions",
+			"translations": {
+				"es": "división",
+				"en": "division"
+			},
+			"definitions": {
+				"fr": "Opération qui indique combien de fois un nombre entre dans un autre.",
+				"es": "Operación que indica cuántas veces cabe un número en otro.",
+				"en": "Operation that tells how many times one number fits into another."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "división",
+						"en": "division"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je fais une division.",
+					"es": "Hago una división.",
+					"en": "I do a division.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette division donne cinq.",
+					"es": "El resultado de esta división es cinco.",
+					"en": "The result of this division is five.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "somme",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "somme",
+			"gender": "f",
+			"article": "la",
+			"plural": "sommes",
+			"translations": {
+				"es": "suma",
+				"en": "sum"
+			},
+			"definitions": {
+				"fr": "Résultat d'une addition.",
+				"es": "Resultado de sumar.",
+				"en": "Result of adding numbers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "suma",
+						"en": "sum"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La somme de trois et deux est cinq.",
+					"es": "La suma de tres y dos es cinco.",
+					"en": "The sum of three and two is five.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Calcule la somme des prix.",
+					"es": "Calcula la suma de los precios.",
+					"en": "Find the sum of the prices.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "total",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "total",
+			"gender": "m",
+			"article": "le",
+			"plural": "totaux",
+			"translations": {
+				"es": "total",
+				"en": "total"
+			},
+			"definitions": {
+				"fr": "Somme de toutes les quantités.",
+				"es": "Suma de todas las cantidades.",
+				"en": "Sum of all the amounts."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "total",
+						"en": "total"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le total est de vingt euros.",
+					"es": "El total es de veinte euros.",
+					"en": "The total is twenty euros.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Quel est le total ?",
+					"es": "¿Cuál es el total?",
+					"en": "What's the total?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "egal",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "égal",
+			"forms": {
+				"m": "égal",
+				"f": "égale",
+				"mp": "égaux",
+				"fp": "égales"
+			},
+			"translations": {
+				"es": "igual",
+				"en": "equal"
+			},
+			"definitions": {
+				"fr": "Qui a la même valeur.",
+				"es": "Que tiene el mismo valor.",
+				"en": "Having the same value."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "igual",
+						"en": "equal"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les deux nombres sont égaux.",
+					"es": "Los dos números son iguales.",
+					"en": "The two numbers are equal.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je coupe le gâteau en parts égales.",
+					"es": "Corto el pastel en partes iguales.",
+					"en": "I cut the cake into equal pieces.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "moitie",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "moitié",
+			"gender": "f",
+			"article": "la",
+			"plural": "moitiés",
+			"translations": {
+				"es": "mitad",
+				"en": "half"
+			},
+			"definitions": {
+				"fr": "Une des deux parts égales d'un tout.",
+				"es": "Una de las dos partes iguales de un todo.",
+				"en": "One of two equal parts of a whole."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mitad",
+						"en": "half"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prends la moitié du pain.",
+					"es": "Tomo la mitad del pan.",
+					"en": "I take half the bread.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La moitié de dix, c'est cinq.",
+					"es": "La mitad de diez es cinco.",
+					"en": "Half of ten is five.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "quart",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "quart",
+			"gender": "m",
+			"article": "le",
+			"plural": "quarts",
+			"translations": {
+				"es": "cuarto",
+				"en": "quarter"
+			},
+			"definitions": {
+				"fr": "Une des quatre parts égales d'un tout.",
+				"es": "Una de las cuatro partes iguales de un todo.",
+				"en": "One of four equal parts of a whole."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuarto",
+						"en": "quarter"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mange un quart de la pizza.",
+					"es": "Como un cuarto de la pizza.",
+					"en": "I eat a quarter of the pizza.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un quart de vingt, c'est cinq.",
+					"es": "Un cuarto de veinte es cinco.",
+					"en": "A quarter of twenty is five.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cercle",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "cercle",
+			"gender": "m",
+			"article": "le",
+			"plural": "cercles",
+			"translations": {
+				"es": "círculo",
+				"en": "circle"
+			},
+			"definitions": {
+				"fr": "Ligne fermée dont tous les points sont à la même distance du centre.",
+				"es": "Línea cerrada cuyos puntos están a la misma distancia del centro.",
+				"en": "Closed line whose points are all the same distance from the centre."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "círculo",
+						"en": "circle"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je trace un cercle.",
+					"es": "Trazo un círculo.",
+					"en": "I draw a circle.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le point est au centre du cercle.",
+					"es": "El punto está en el centro del círculo.",
+					"en": "The point is at the centre of the circle.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "triangle",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "triangle",
+			"gender": "m",
+			"article": "le",
+			"plural": "triangles",
+			"translations": {
+				"es": "triángulo",
+				"en": "triangle"
+			},
+			"definitions": {
+				"fr": "Figure à trois côtés droits.",
+				"es": "Figura de tres lados rectos.",
+				"en": "Shape with three straight sides."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "triángulo",
+						"en": "triangle"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un triangle a trois côtés.",
+					"es": "Un triángulo tiene tres lados.",
+					"en": "A triangle has three sides.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je dessine un triangle rouge.",
+					"es": "Dibujo un triángulo rojo.",
+					"en": "I draw a red triangle.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "rectangle",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "rectangle",
+			"gender": "m",
+			"article": "le",
+			"plural": "rectangles",
+			"translations": {
+				"es": "rectángulo",
+				"en": "rectangle"
+			},
+			"definitions": {
+				"fr": "Figure à quatre côtés et quatre angles droits.",
+				"es": "Figura de cuatro lados y cuatro ángulos rectos.",
+				"en": "Shape with four sides and four right angles."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "rectángulo",
+						"en": "rectangle"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Dessine un rectangle.",
+					"es": "Dibuja un rectángulo.",
+					"en": "Draw a rectangle.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La porte a la forme d'un rectangle.",
+					"es": "La puerta tiene forma de rectángulo.",
+					"en": "The door is shaped like a rectangle.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ligne",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "ligne",
+			"gender": "f",
+			"article": "la",
+			"plural": "lignes",
+			"translations": {
+				"es": "línea",
+				"en": "line"
+			},
+			"definitions": {
+				"fr": "Trait que l'on dessine.",
+				"es": "Trazo que se dibuja.",
+				"en": "Mark drawn as a stroke."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "línea",
+						"en": "line"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je trace une ligne avec ma règle.",
+					"es": "Trazo una línea con mi regla.",
+					"en": "I draw a line with my ruler.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La ligne est courbe.",
+					"es": "La línea es curva.",
+					"en": "The line is curved.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "point",
+			"type": "noun",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "point",
+			"gender": "m",
+			"article": "le",
+			"plural": "points",
+			"translations": {
+				"es": "punto",
+				"en": "point"
+			},
+			"definitions": {
+				"fr": "Petite marque qui indique une position.",
+				"es": "Marca pequeña que indica una posición.",
+				"en": "Small mark showing a position."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "punto",
+						"en": "point"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je marque un point sur la feuille.",
+					"es": "Marco un punto en la hoja.",
+					"en": "I mark a point on the page.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Relie les deux points.",
+					"es": "Une los dos puntos.",
+					"en": "Join the two points.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pour-cent",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "pour cent",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "por ciento",
+				"en": "percent"
+			},
+			"definitions": {
+				"fr": "Expression qui indique une proportion sur cent.",
+				"es": "Expresión que indica una proporción sobre cien.",
+				"en": "Expression for a share out of a hundred."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "por ciento",
+						"en": "percent"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cinquante pour cent, c'est la moitié.",
+					"es": "El cincuenta por ciento es la mitad.",
+					"en": "Fifty percent is half.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La réduction est de dix pour cent.",
+					"es": "El descuento es del diez por ciento.",
+					"en": "The discount is ten percent.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mesurer",
+			"type": "verb",
+			"level": "a1",
+			"theme": "numbers",
+			"status": "draft",
+			"word": "mesurer",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "mesuré",
+			"present": {
+				"je": "mesure",
+				"tu": "mesures",
+				"il": "mesure",
+				"nous": "mesurons",
+				"vous": "mesurez",
+				"ils": "mesurent"
+			},
+			"translations": {
+				"es": "medir",
+				"en": "to measure"
+			},
+			"definitions": {
+				"fr": "Trouver la taille ou la longueur avec une unité.",
+				"es": "Determinar el tamaño o la longitud usando una unidad.",
+				"en": "Find the size or length using a unit."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "medir",
+						"en": "to measure"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mesure la table.",
+					"es": "Mido la mesa.",
+					"en": "I measure the table.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous mesurons la porte en centimètres.",
+					"es": "Medimos la puerta en centímetros.",
+					"en": "We measure the door in centimetres.",
+					"source": "ai",
 					"status": "draft"
 				}
 			]

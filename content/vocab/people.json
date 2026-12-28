@@ -257,7 +257,7 @@
 		{
 			"id": "voisin",
 			"type": "noun",
-			"level": "a2",
+			"level": "a1",
 			"theme": "people",
 			"status": "draft",
 			"word": "voisin",
@@ -308,7 +308,7 @@
 		{
 			"id": "medecin",
 			"type": "noun",
-			"level": "a2",
+			"level": "a1",
 			"theme": "people",
 			"status": "draft",
 			"word": "médecin",
@@ -349,6 +349,2762 @@
 					"fr": "Ma mère est médecin.",
 					"es": "Mi madre es médica.",
 					"en": "My mother is a doctor.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mere",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "mère",
+			"gender": "f",
+			"article": "la",
+			"plural": "mères",
+			"translations": {
+				"es": "madre",
+				"en": "mother"
+			},
+			"definitions": {
+				"fr": "Femme qui est le parent d'un enfant.",
+				"es": "Mujer que tiene uno o más hijos.",
+				"en": "Woman who is a parent."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "madre",
+						"en": "mother"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma mère travaille ici.",
+					"es": "Mi madre trabaja aquí.",
+					"en": "My mother works here.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je téléphone à ma mère.",
+					"es": "Llamo a mi madre.",
+					"en": "I call my mother.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pere",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "père",
+			"gender": "m",
+			"article": "le",
+			"plural": "pères",
+			"translations": {
+				"es": "padre",
+				"en": "father"
+			},
+			"definitions": {
+				"fr": "Homme qui est le parent d'un enfant.",
+				"es": "Hombre que tiene uno o más hijos.",
+				"en": "Man who is a parent."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "padre",
+						"en": "father"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon père fait du vélo.",
+					"es": "Mi padre anda en bicicleta.",
+					"en": "My father rides a bike.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je cuisine avec mon père.",
+					"es": "Cocino con mi padre.",
+					"en": "I cook with my father.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "frere",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "frère",
+			"gender": "m",
+			"article": "le",
+			"plural": "frères",
+			"translations": {
+				"es": "hermano",
+				"en": "brother"
+			},
+			"definitions": {
+				"fr": "Garçon ou homme qui a au moins un parent en commun avec une autre personne.",
+				"es": "Varón que comparte al menos un progenitor con otra persona.",
+				"en": "Boy or man who shares at least one parent with someone."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hermano",
+						"en": "brother"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon frère a dix ans.",
+					"es": "Mi hermano tiene diez años.",
+					"en": "My brother is ten.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai deux frères.",
+					"es": "Tengo dos hermanos.",
+					"en": "I have two brothers.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "soeur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "sœur",
+			"gender": "f",
+			"article": "la",
+			"plural": "sœurs",
+			"translations": {
+				"es": "hermana",
+				"en": "sister"
+			},
+			"definitions": {
+				"fr": "Fille ou femme qui a au moins un parent en commun avec une autre personne.",
+				"es": "Mujer o niña que comparte al menos un progenitor con otra persona.",
+				"en": "Girl or woman who shares at least one parent with someone."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hermana",
+						"en": "sister"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma sœur aime lire.",
+					"es": "A mi hermana le gusta leer.",
+					"en": "My sister likes reading.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je joue avec mes sœurs.",
+					"es": "Juego con mis hermanas.",
+					"en": "I play with my sisters.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bebe",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "bébé",
+			"gender": "m",
+			"article": "le",
+			"plural": "bébés",
+			"translations": {
+				"es": "bebé",
+				"en": "baby"
+			},
+			"definitions": {
+				"fr": "Très jeune enfant.",
+				"es": "Niño de muy corta edad.",
+				"en": "Very young child."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bebé",
+						"en": "baby"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bébé dort.",
+					"es": "El bebé duerme.",
+					"en": "The baby is asleep.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Notre bébé sourit.",
+					"es": "Nuestro bebé sonríe.",
+					"en": "Our baby is smiling.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "femme",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "femme",
+			"gender": "f",
+			"article": "la",
+			"plural": "femmes",
+			"translations": {
+				"es": "mujer",
+				"en": "woman"
+			},
+			"definitions": {
+				"fr": "Personne adulte de sexe féminin.",
+				"es": "Persona adulta de sexo femenino.",
+				"en": "Adult female person."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mujer",
+						"en": "woman"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cette femme est médecin.",
+					"es": "Esta mujer es médica.",
+					"en": "This woman is a doctor.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Deux femmes attendent le bus.",
+					"es": "Dos mujeres esperan el autobús.",
+					"en": "Two women are waiting for the bus.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "homme",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "homme",
+			"gender": "m",
+			"article": "l'",
+			"plural": "hommes",
+			"translations": {
+				"es": "hombre",
+				"en": "man"
+			},
+			"definitions": {
+				"fr": "Personne adulte de sexe masculin.",
+				"es": "Persona adulta de sexo masculino.",
+				"en": "Adult male person."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hombre",
+						"en": "man"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cet homme est mon voisin.",
+					"es": "Este hombre es mi vecino.",
+					"en": "This man is my neighbour.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un homme entre dans le magasin.",
+					"es": "Un hombre entra en la tienda.",
+					"en": "A man enters the shop.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fille",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "fille",
+			"gender": "f",
+			"article": "la",
+			"plural": "filles",
+			"translations": {
+				"es": "niña",
+				"en": "girl"
+			},
+			"definitions": {
+				"fr": "Enfant de sexe féminin.",
+				"es": "Menor de sexo femenino.",
+				"en": "Female child."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "niña",
+						"en": "girl"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La petite fille dessine.",
+					"es": "La niña dibuja.",
+					"en": "The little girl is drawing.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Deux filles jouent au ballon.",
+					"es": "Dos niñas juegan a la pelota.",
+					"en": "Two girls are playing ball.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "garcon",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "garçon",
+			"gender": "m",
+			"article": "le",
+			"plural": "garçons",
+			"translations": {
+				"es": "niño",
+				"en": "boy"
+			},
+			"definitions": {
+				"fr": "Enfant de sexe masculin.",
+				"es": "Menor de sexo masculino.",
+				"en": "Male child."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "niño",
+						"en": "boy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le garçon lit un livre.",
+					"es": "El niño lee un libro.",
+					"en": "The boy is reading a book.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les garçons jouent dans le parc.",
+					"es": "Los niños juegan en el parque.",
+					"en": "The boys are playing in the park.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "personne",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "personne",
+			"gender": "f",
+			"article": "la",
+			"plural": "personnes",
+			"translations": {
+				"es": "persona",
+				"en": "person"
+			},
+			"definitions": {
+				"fr": "Être humain.",
+				"es": "Ser humano.",
+				"en": "Human being."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "persona",
+						"en": "person"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je connais cette personne.",
+					"es": "Conozco a esta persona.",
+					"en": "I know this person.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a trois personnes ici.",
+					"es": "Hay tres personas aquí.",
+					"en": "There are three people here.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "famille",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "famille",
+			"gender": "f",
+			"article": "la",
+			"plural": "familles",
+			"translations": {
+				"es": "familia",
+				"en": "family"
+			},
+			"definitions": {
+				"fr": "Groupe de personnes liées, par exemple, par la naissance, le mariage ou l’adoption.",
+				"es": "Grupo de personas unidas, por ejemplo, por nacimiento, matrimonio o adopción.",
+				"en": "Group of people connected by birth, marriage or adoption, for example."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "familia",
+						"en": "family"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Voici ma famille.",
+					"es": "Esta es mi familia.",
+					"en": "This is my family.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous mangeons en famille.",
+					"es": "Comemos en familia.",
+					"en": "We eat together as a family.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "parent",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "parent",
+			"gender": "m",
+			"article": "le",
+			"plural": "parents",
+			"translations": {
+				"es": "padre o madre",
+				"en": "parent"
+			},
+			"definitions": {
+				"fr": "Père ou mère d'un enfant.",
+				"es": "Padre o madre de un niño.",
+				"en": "Mother or father of a child."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "padre o madre",
+						"en": "parent"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes parents habitent à Lille.",
+					"es": "Mis padres viven en Lille.",
+					"en": "My parents live in Lille.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un parent accompagne chaque enfant.",
+					"es": "Cada niño va con su padre o su madre.",
+					"en": "A parent accompanies each child.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fils",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "fils",
+			"gender": "m",
+			"article": "le",
+			"plural": "fils",
+			"translations": {
+				"es": "hijo",
+				"en": "son"
+			},
+			"definitions": {
+				"fr": "Enfant de sexe masculin par rapport à ses parents.",
+				"es": "Persona de sexo masculino en relación con sus padres.",
+				"en": "Male child in relation to his parents."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hijo",
+						"en": "son"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon fils a six ans.",
+					"es": "Mi hijo tiene seis años.",
+					"en": "My son is six.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a deux fils.",
+					"es": "Tiene dos hijos varones.",
+					"en": "She has two sons.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "grand-mere",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "grand-mère",
+			"gender": "f",
+			"article": "la",
+			"plural": "grands-mères",
+			"translations": {
+				"es": "abuela",
+				"en": "grandmother"
+			},
+			"definitions": {
+				"fr": "Mère du père ou de la mère.",
+				"es": "Madre del padre o de la madre.",
+				"en": "Mother of either parent."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "abuela",
+						"en": "grandmother"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma grand-mère chante.",
+					"es": "Mi abuela canta.",
+					"en": "My grandmother sings.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je vais chez ma grand-mère.",
+					"es": "Voy a casa de mi abuela.",
+					"en": "I'm going to my grandmother's house.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "grand-pere",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "grand-père",
+			"gender": "m",
+			"article": "le",
+			"plural": "grands-pères",
+			"translations": {
+				"es": "abuelo",
+				"en": "grandfather"
+			},
+			"definitions": {
+				"fr": "Père du père ou de la mère.",
+				"es": "Padre del padre o de la madre.",
+				"en": "Father of either parent."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "abuelo",
+						"en": "grandfather"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon grand-père jardine.",
+					"es": "Mi abuelo trabaja en el jardín.",
+					"en": "My grandfather is gardening.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je marche avec mon grand-père.",
+					"es": "Camino con mi abuelo.",
+					"en": "I walk with my grandfather.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "oncle",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "oncle",
+			"gender": "m",
+			"article": "l'",
+			"plural": "oncles",
+			"translations": {
+				"es": "tío",
+				"en": "uncle"
+			},
+			"definitions": {
+				"fr": "Frère d'un parent ou mari d'une tante.",
+				"es": "Hermano de uno de los padres o esposo de una tía.",
+				"en": "Brother of a parent or husband of an aunt."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tío",
+						"en": "uncle"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon oncle arrive demain.",
+					"es": "Mi tío llega mañana.",
+					"en": "My uncle arrives tomorrow.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai trois oncles.",
+					"es": "Tengo tres tíos.",
+					"en": "I have three uncles.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tante",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "tante",
+			"gender": "f",
+			"article": "la",
+			"plural": "tantes",
+			"translations": {
+				"es": "tía",
+				"en": "aunt"
+			},
+			"definitions": {
+				"fr": "Sœur d'un parent ou femme d'un oncle.",
+				"es": "Hermana de uno de los padres o esposa de un tío.",
+				"en": "Sister of a parent or wife of an uncle."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tía",
+						"en": "aunt"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma tante habite à Paris.",
+					"es": "Mi tía vive en París.",
+					"en": "My aunt lives in Paris.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je donne des fleurs à ma tante.",
+					"es": "Le doy flores a mi tía.",
+					"en": "I give my aunt flowers.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cousin",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "cousin",
+			"gender": "m",
+			"article": "le",
+			"plural": "cousins",
+			"feminine": {
+				"word": "cousine",
+				"article": "la",
+				"plural": "cousines"
+			},
+			"translations": {
+				"es": "primo / prima",
+				"en": "cousin"
+			},
+			"definitions": {
+				"fr": "Enfant d'un oncle ou d'une tante.",
+				"es": "Hijo o hija de un tío o de una tía.",
+				"en": "Child of an uncle or aunt."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "primo / prima",
+						"en": "cousin"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon cousin joue au tennis.",
+					"es": "Mi primo juega al tenis.",
+					"en": "My cousin plays tennis.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma cousine est ici.",
+					"es": "Mi prima está aquí.",
+					"en": "My cousin is here.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mari",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "mari",
+			"gender": "m",
+			"article": "le",
+			"plural": "maris",
+			"translations": {
+				"es": "esposo",
+				"en": "husband"
+			},
+			"definitions": {
+				"fr": "Homme marié par rapport à la personne qu'il a épousée.",
+				"es": "Hombre casado respecto a su pareja.",
+				"en": "Married man in relation to his spouse."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "esposo",
+						"en": "husband"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Voici mon mari.",
+					"es": "Este es mi esposo.",
+					"en": "This is my husband.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Son mari travaille à la banque.",
+					"es": "Su esposo trabaja en el banco.",
+					"en": "Her husband works at the bank.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "etudiant",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "étudiant",
+			"gender": "m",
+			"article": "l'",
+			"plural": "étudiants",
+			"feminine": {
+				"word": "étudiante",
+				"article": "l'",
+				"plural": "étudiantes"
+			},
+			"translations": {
+				"es": "estudiante universitario / universitaria",
+				"en": "student"
+			},
+			"definitions": {
+				"fr": "Personne qui fait des études supérieures.",
+				"es": "Persona que cursa estudios superiores.",
+				"en": "Person studying at a university or college."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "estudiante universitario / universitaria",
+						"en": "student"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon frère est étudiant en droit.",
+					"es": "Mi hermano estudia derecho.",
+					"en": "My brother is a law student.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est étudiante en médecine.",
+					"es": "Es estudiante de medicina.",
+					"en": "She's a medical student.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dentiste",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "dentiste",
+			"gender": "mf",
+			"articles": [
+				"le",
+				"la"
+			],
+			"plural": "dentistes",
+			"translations": {
+				"es": "dentista",
+				"en": "dentist"
+			},
+			"definitions": {
+				"fr": "Personne qui soigne les dents.",
+				"es": "Profesional que cuida los dientes.",
+				"en": "Professional who treats teeth."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dentista",
+						"en": "dentist"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vais chez le dentiste.",
+					"es": "Voy al dentista.",
+					"en": "I'm going to the dentist.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La dentiste examine mes dents.",
+					"es": "La dentista me revisa los dientes.",
+					"en": "The dentist examines my teeth.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "serveur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "serveur",
+			"gender": "m",
+			"article": "le",
+			"plural": "serveurs",
+			"feminine": {
+				"word": "serveuse",
+				"article": "la",
+				"plural": "serveuses"
+			},
+			"translations": {
+				"es": "camarero / camarera",
+				"en": "waiter / waitress"
+			},
+			"definitions": {
+				"fr": "Personne qui sert les clients dans un café ou un restaurant.",
+				"es": "Persona que atiende a los clientes de un café o restaurante.",
+				"en": "Person who serves customers in a café or restaurant."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "camarero / camarera",
+						"en": "waiter"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le serveur apporte le menu.",
+					"es": "El camarero trae el menú.",
+					"en": "The waiter brings the menu.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La serveuse prend ma commande.",
+					"es": "La camarera toma mi pedido.",
+					"en": "The waitress takes my order.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "collegue",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "collègue",
+			"gender": "mf",
+			"articles": [
+				"le",
+				"la"
+			],
+			"plural": "collègues",
+			"translations": {
+				"es": "colega",
+				"en": "colleague"
+			},
+			"definitions": {
+				"fr": "Personne avec qui l'on travaille.",
+				"es": "Persona con la que se trabaja.",
+				"en": "Person you work with."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "colega",
+						"en": "colleague"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon collègue arrive à neuf heures.",
+					"es": "Mi colega llega a las nueve.",
+					"en": "My colleague arrives at nine.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je déjeune avec ma collègue.",
+					"es": "Almuerzo con mi colega.",
+					"en": "I have lunch with my colleague.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "client",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "client",
+			"gender": "m",
+			"article": "le",
+			"plural": "clients",
+			"feminine": {
+				"word": "cliente",
+				"article": "la",
+				"plural": "clientes"
+			},
+			"translations": {
+				"es": "cliente / clienta",
+				"en": "customer"
+			},
+			"definitions": {
+				"fr": "Personne qui achète un produit ou un service.",
+				"es": "Persona que compra un producto o servicio.",
+				"en": "Person who buys a product or service."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cliente / clienta",
+						"en": "customer"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le client paie par carte.",
+					"es": "El cliente paga con tarjeta.",
+					"en": "The customer pays by card.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Une cliente demande le prix.",
+					"es": "Una clienta pregunta el precio.",
+					"en": "A customer asks how much it costs.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "infirmier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "infirmier",
+			"gender": "m",
+			"article": "l'",
+			"plural": "infirmiers",
+			"feminine": {
+				"word": "infirmière",
+				"article": "l'",
+				"plural": "infirmières"
+			},
+			"translations": {
+				"es": "enfermero / enfermera",
+				"en": "nurse"
+			},
+			"definitions": {
+				"fr": "Professionnel de santé qui donne des soins aux patients.",
+				"es": "Profesional de la salud que brinda cuidados a los pacientes.",
+				"en": "Healthcare professional who cares for patients."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "enfermero / enfermera",
+						"en": "nurse"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'infirmier travaille de nuit.",
+					"es": "El enfermero trabaja de noche.",
+					"en": "The nurse works at night.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'infirmière prend ma température.",
+					"es": "La enfermera me toma la temperatura.",
+					"en": "The nurse takes my temperature.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ingenieur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "ingénieur",
+			"gender": "m",
+			"article": "l'",
+			"plural": "ingénieurs",
+			"feminine": {
+				"word": "ingénieure",
+				"article": "l'",
+				"plural": "ingénieures"
+			},
+			"translations": {
+				"es": "ingeniero / ingeniera",
+				"en": "engineer"
+			},
+			"definitions": {
+				"fr": "Personne qui conçoit des solutions à des problèmes techniques.",
+				"es": "Profesional que diseña soluciones para problemas técnicos.",
+				"en": "Professional who designs solutions to technical problems."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ingeniero / ingeniera",
+						"en": "engineer"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon père est ingénieur.",
+					"es": "Mi padre es ingeniero.",
+					"en": "My father is an engineer.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'ingénieure dessine un pont.",
+					"es": "La ingeniera diseña un puente.",
+					"en": "The engineer designs a bridge.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "agriculteur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "agriculteur",
+			"gender": "m",
+			"article": "l'",
+			"plural": "agriculteurs",
+			"feminine": {
+				"word": "agricultrice",
+				"article": "l'",
+				"plural": "agricultrices"
+			},
+			"translations": {
+				"es": "agricultor / agricultora",
+				"en": "farmer"
+			},
+			"definitions": {
+				"fr": "Personne qui cultive la terre ou élève des animaux.",
+				"es": "Persona que cultiva la tierra o cría animales.",
+				"en": "Person who grows crops or raises animals."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "agricultor / agricultora",
+						"en": "farmer"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'agriculteur cultive du blé.",
+					"es": "El agricultor cultiva trigo.",
+					"en": "The farmer grows wheat.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'agricultrice nourrit les poules.",
+					"es": "La agricultora alimenta a las gallinas.",
+					"en": "The farmer feeds the hens.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cuisinier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "cuisinier",
+			"gender": "m",
+			"article": "le",
+			"plural": "cuisiniers",
+			"feminine": {
+				"word": "cuisinière",
+				"article": "la",
+				"plural": "cuisinières"
+			},
+			"translations": {
+				"es": "cocinero / cocinera",
+				"en": "cook"
+			},
+			"definitions": {
+				"fr": "Personne dont le métier est de préparer des repas.",
+				"es": "Persona que prepara comidas como profesión.",
+				"en": "Person who prepares meals for a living."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cocinero / cocinera",
+						"en": "cook"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le cuisinier prépare la soupe.",
+					"es": "El cocinero prepara la sopa.",
+					"en": "The cook makes the soup.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La cuisinière travaille à la cantine.",
+					"es": "La cocinera trabaja en el comedor.",
+					"en": "The cook works in the canteen.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "coiffeur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "coiffeur",
+			"gender": "m",
+			"article": "le",
+			"plural": "coiffeurs",
+			"feminine": {
+				"word": "coiffeuse",
+				"article": "la",
+				"plural": "coiffeuses"
+			},
+			"translations": {
+				"es": "peluquero / peluquera",
+				"en": "hairdresser"
+			},
+			"definitions": {
+				"fr": "Personne dont le métier est de couper et coiffer les cheveux.",
+				"es": "Persona que se dedica a cortar y peinar el cabello.",
+				"en": "Person who cuts and styles hair for a living."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "peluquero / peluquera",
+						"en": "hairdresser"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vais chez le coiffeur.",
+					"es": "Voy al peluquero.",
+					"en": "I'm going to the hairdresser.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La coiffeuse coupe mes cheveux.",
+					"es": "La peluquera me corta el pelo.",
+					"en": "The hairdresser cuts my hair.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "vendeur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "vendeur",
+			"gender": "m",
+			"article": "le",
+			"plural": "vendeurs",
+			"feminine": {
+				"word": "vendeuse",
+				"article": "la",
+				"plural": "vendeuses"
+			},
+			"translations": {
+				"es": "dependiente / dependienta",
+				"en": "shop assistant"
+			},
+			"definitions": {
+				"fr": "Personne qui vend des produits dans un magasin.",
+				"es": "Persona que vende productos en una tienda.",
+				"en": "Person who sells goods in a shop."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dependiente / dependienta",
+						"en": "shop assistant"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le vendeur me montre un manteau.",
+					"es": "El dependiente me muestra un abrigo.",
+					"en": "The shop assistant shows me a coat.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La vendeuse travaille ici.",
+					"es": "La dependienta trabaja aquí.",
+					"en": "The shop assistant works here.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pompier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "pompier",
+			"gender": "m",
+			"article": "le",
+			"plural": "pompiers",
+			"feminine": {
+				"word": "pompière",
+				"article": "la",
+				"plural": "pompières"
+			},
+			"translations": {
+				"es": "bombero / bombera",
+				"en": "firefighter"
+			},
+			"definitions": {
+				"fr": "Personne qui éteint les incendies et porte secours.",
+				"es": "Persona que apaga incendios y presta auxilio.",
+				"en": "Person who puts out fires and rescues people."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bombero / bombera",
+						"en": "firefighter"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les pompiers arrivent en camion.",
+					"es": "Los bomberos llegan en camión.",
+					"en": "The firefighters arrive in a truck.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma sœur est pompière.",
+					"es": "Mi hermana es bombera.",
+					"en": "My sister is a firefighter.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "policier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "policier",
+			"gender": "m",
+			"article": "le",
+			"plural": "policiers",
+			"feminine": {
+				"word": "policière",
+				"article": "la",
+				"plural": "policières"
+			},
+			"translations": {
+				"es": "policía",
+				"en": "police officer"
+			},
+			"definitions": {
+				"fr": "Membre de la police qui veille à la sécurité du public.",
+				"es": "Miembro de la policía que vela por la seguridad pública.",
+				"en": "Member of the police who helps keep the public safe."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "policía",
+						"en": "police officer"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le policier montre le chemin.",
+					"es": "El policía indica el camino.",
+					"en": "The police officer shows the way.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La policière aide un enfant.",
+					"es": "La policía ayuda a un niño.",
+					"en": "The police officer helps a child.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "adulte",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "adulte",
+			"gender": "mf",
+			"articles": [
+				"l'",
+				"l'"
+			],
+			"plural": "adultes",
+			"translations": {
+				"es": "adulto / adulta",
+				"en": "adult"
+			},
+			"definitions": {
+				"fr": "Personne qui a fini de grandir.",
+				"es": "Persona que ha terminado de crecer.",
+				"en": "Fully grown person."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "adulto / adulta",
+						"en": "adult"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Demande à un adulte.",
+					"es": "Pregúntale a un adulto.",
+					"en": "Ask an adult.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a deux adultes et trois enfants.",
+					"es": "Hay dos adultos y tres niños.",
+					"en": "There are two adults and three children.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "adolescent",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "adolescent",
+			"gender": "m",
+			"article": "l'",
+			"plural": "adolescents",
+			"feminine": {
+				"word": "adolescente",
+				"article": "l'",
+				"plural": "adolescentes"
+			},
+			"translations": {
+				"es": "adolescente",
+				"en": "teenager"
+			},
+			"definitions": {
+				"fr": "Jeune personne entre l'enfance et l'âge adulte.",
+				"es": "Persona joven entre la infancia y la edad adulta.",
+				"en": "Young person between childhood and adulthood."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "adolescente",
+						"en": "teenager"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cet adolescent a quinze ans.",
+					"es": "Este adolescente tiene quince años.",
+					"en": "This teenager is fifteen.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Deux adolescentes jouent au tennis.",
+					"es": "Dos adolescentes juegan al tenis.",
+					"en": "Two teenage girls are playing tennis.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "petit-enfant",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "petit-enfant",
+			"gender": "m",
+			"article": "le",
+			"plural": "petits-enfants",
+			"translations": {
+				"es": "nieto / nieta",
+				"en": "grandchild"
+			},
+			"definitions": {
+				"fr": "Enfant de son fils ou de sa fille.",
+				"es": "Hijo o hija de un hijo o una hija.",
+				"en": "Child of one's son or daughter."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "nieto / nieta",
+						"en": "grandchild"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "C'est mon premier petit-enfant.",
+					"es": "Es mi primer nieto.",
+					"en": "This is my first grandchild.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a trois petits-enfants.",
+					"es": "Tiene tres nietos.",
+					"en": "She has three grandchildren.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "couple",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "couple",
+			"gender": "m",
+			"article": "le",
+			"plural": "couples",
+			"translations": {
+				"es": "pareja",
+				"en": "couple"
+			},
+			"definitions": {
+				"fr": "Deux personnes qui ont une relation amoureuse.",
+				"es": "Dos personas que mantienen una relación amorosa.",
+				"en": "Two people in a romantic relationship."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pareja",
+						"en": "couple"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ils sont en couple.",
+					"es": "Son pareja.",
+					"en": "They're a couple.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un couple danse sur la place.",
+					"es": "Una pareja baila en la plaza.",
+					"en": "A couple is dancing in the square.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "artiste",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "artiste",
+			"gender": "mf",
+			"articles": [
+				"l'",
+				"l'"
+			],
+			"plural": "artistes",
+			"translations": {
+				"es": "artista",
+				"en": "artist"
+			},
+			"definitions": {
+				"fr": "Personne qui crée ou interprète des œuvres d'art.",
+				"es": "Persona que crea o interpreta obras de arte.",
+				"en": "Person who creates or performs works of art."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "artista",
+						"en": "artist"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cette artiste peint des fleurs.",
+					"es": "Esta artista pinta flores.",
+					"en": "This artist paints flowers.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon voisin est un artiste.",
+					"es": "Mi vecino es artista.",
+					"en": "My neighbour is an artist.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "musicien",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "musicien",
+			"gender": "m",
+			"article": "le",
+			"plural": "musiciens",
+			"feminine": {
+				"word": "musicienne",
+				"article": "la",
+				"plural": "musiciennes"
+			},
+			"translations": {
+				"es": "músico / música",
+				"en": "musician"
+			},
+			"definitions": {
+				"fr": "Personne qui joue ou compose de la musique.",
+				"es": "Persona que interpreta o compone música.",
+				"en": "Person who plays or writes music."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "músico / música",
+						"en": "musician"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le musicien joue du piano.",
+					"es": "El músico toca el piano.",
+					"en": "The musician plays the piano.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma tante est musicienne.",
+					"es": "Mi tía es música.",
+					"en": "My aunt is a musician.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "journaliste",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "journaliste",
+			"gender": "mf",
+			"articles": [
+				"le",
+				"la"
+			],
+			"plural": "journalistes",
+			"translations": {
+				"es": "periodista",
+				"en": "journalist"
+			},
+			"definitions": {
+				"fr": "Personne qui recueille et présente des informations au public.",
+				"es": "Persona que reúne y presenta noticias al público.",
+				"en": "Person who gathers and reports news."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "periodista",
+						"en": "journalist"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La journaliste pose une question.",
+					"es": "La periodista hace una pregunta.",
+					"en": "The journalist asks a question.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il est journaliste à la radio.",
+					"es": "Es periodista de radio.",
+					"en": "He's a radio journalist.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "avocat",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "avocat",
+			"gender": "m",
+			"article": "l'",
+			"plural": "avocats",
+			"feminine": {
+				"word": "avocate",
+				"article": "l'",
+				"plural": "avocates"
+			},
+			"translations": {
+				"es": "abogado / abogada",
+				"en": "lawyer"
+			},
+			"definitions": {
+				"fr": "Personne qui conseille et défend ses clients en droit.",
+				"es": "Profesional que asesora y defiende a sus clientes en asuntos legales.",
+				"en": "Professional who advises and represents clients in legal matters."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "abogado / abogada",
+						"en": "lawyer"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon frère est avocat.",
+					"es": "Mi hermano es abogado.",
+					"en": "My brother is a lawyer.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je parle à mon avocate.",
+					"es": "Hablo con mi abogada.",
+					"en": "I'm talking to my lawyer.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "monsieur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "monsieur",
+			"gender": "m",
+			"article": "le",
+			"plural": "messieurs",
+			"translations": {
+				"es": "señor",
+				"en": "Mr / sir"
+			},
+			"definitions": {
+				"fr": "Titre de politesse pour un homme.",
+				"es": "Tratamiento de cortesía para un hombre.",
+				"en": "Polite title for a man."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "señor",
+						"en": "Mr / sir"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bonjour, monsieur !",
+					"es": "¡Buenos días, señor!",
+					"en": "Good morning, sir!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Voici monsieur Martin.",
+					"es": "Este es el señor Martin.",
+					"en": "This is Mr Martin.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "madame",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "madame",
+			"gender": "f",
+			"article": "la",
+			"plural": "mesdames",
+			"translations": {
+				"es": "señora",
+				"en": "Ms / madam"
+			},
+			"definitions": {
+				"fr": "Titre de politesse pour une femme.",
+				"es": "Tratamiento de cortesía para una mujer.",
+				"en": "Polite title for a woman."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "señora",
+						"en": "Ms / madam"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Merci, madame.",
+					"es": "Gracias, señora.",
+					"en": "Thank you, madam.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je cherche madame Dupont.",
+					"es": "Busco a la señora Dupont.",
+					"en": "I'm looking for Ms Dupont.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "prenom",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "prénom",
+			"gender": "m",
+			"article": "le",
+			"plural": "prénoms",
+			"translations": {
+				"es": "nombre de pila",
+				"en": "first name"
+			},
+			"definitions": {
+				"fr": "Nom personnel donné à la naissance.",
+				"es": "Nombre personal que se da al nacer.",
+				"en": "Personal name given at birth."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "nombre de pila",
+						"en": "first name"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon prénom est Léa.",
+					"es": "Mi nombre es Léa.",
+					"en": "My first name is Léa.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Comment s'écrit ton prénom ?",
+					"es": "¿Cómo se escribe tu nombre?",
+					"en": "How do you spell your first name?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nom-de-famille",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "nom de famille",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "noms de famille"
+			},
+			"translations": {
+				"es": "apellido",
+				"en": "surname"
+			},
+			"definitions": {
+				"fr": "Nom que l'on partage souvent avec sa famille.",
+				"es": "Nombre que se suele compartir con la familia.",
+				"en": "Name often shared by members of a family."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "apellido",
+						"en": "surname"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon nom de famille est Martin.",
+					"es": "Mi apellido es Martin.",
+					"en": "My surname is Martin.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Écrivez votre nom de famille ici.",
+					"es": "Escriba aquí su apellido.",
+					"en": "Write your surname here.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "age",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "âge",
+			"gender": "m",
+			"article": "l'",
+			"plural": "âges",
+			"translations": {
+				"es": "edad",
+				"en": "age"
+			},
+			"definitions": {
+				"fr": "Temps écoulé depuis la naissance.",
+				"es": "Tiempo transcurrido desde el nacimiento.",
+				"en": "Time since birth."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "edad",
+						"en": "age"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quel âge as-tu ?",
+					"es": "¿Cuántos años tienes?",
+					"en": "How old are you?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons le même âge.",
+					"es": "Tenemos la misma edad.",
+					"en": "We're the same age.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nationalite",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "nationalité",
+			"gender": "f",
+			"article": "la",
+			"plural": "nationalités",
+			"translations": {
+				"es": "nacionalidad",
+				"en": "nationality"
+			},
+			"definitions": {
+				"fr": "Lien officiel entre une personne et un pays.",
+				"es": "Vínculo oficial entre una persona y un país.",
+				"en": "Official connection between a person and a country."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "nacionalidad",
+						"en": "nationality"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quelle est votre nationalité ?",
+					"es": "¿Cuál es su nacionalidad?",
+					"en": "What's your nationality?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a deux nationalités.",
+					"es": "Tiene dos nacionalidades.",
+					"en": "She has two nationalities.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "metier",
+			"type": "noun",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "métier",
+			"gender": "m",
+			"article": "le",
+			"plural": "métiers",
+			"translations": {
+				"es": "profesión",
+				"en": "occupation"
+			},
+			"definitions": {
+				"fr": "Travail que l'on fait pour gagner sa vie.",
+				"es": "Trabajo con el que uno se gana la vida.",
+				"en": "Work someone does for a living."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "profesión",
+						"en": "occupation"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quel est votre métier ?",
+					"es": "¿A qué se dedica?",
+					"en": "What's your occupation?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'aime mon métier.",
+					"es": "Me gusta mi profesión.",
+					"en": "I love my job.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "petit-ami",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "petit ami",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "le",
+				"plural": "petits amis"
+			},
+			"translations": {
+				"es": "novio",
+				"en": "boyfriend"
+			},
+			"definitions": {
+				"fr": "Garçon ou homme avec qui on a une relation amoureuse.",
+				"es": "Chico u hombre con quien se tiene una relación amorosa.",
+				"en": "Boy or man someone is dating."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "novio",
+						"en": "boyfriend"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Voici mon petit ami.",
+					"es": "Este es mi novio.",
+					"en": "This is my boyfriend.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Son petit ami habite à Nice.",
+					"es": "Su novio vive en Niza.",
+					"en": "Her boyfriend lives in Nice.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "petite-amie",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "petite amie",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "la",
+				"plural": "petites amies"
+			},
+			"translations": {
+				"es": "novia",
+				"en": "girlfriend"
+			},
+			"definitions": {
+				"fr": "Fille ou femme avec qui on a une relation amoureuse.",
+				"es": "Chica o mujer con quien se tiene una relación amorosa.",
+				"en": "Girl or woman someone is dating."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "novia",
+						"en": "girlfriend"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma petite amie aime le cinéma.",
+					"es": "A mi novia le gusta el cine.",
+					"en": "My girlfriend loves films.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je dîne avec ma petite amie.",
+					"es": "Ceno con mi novia.",
+					"en": "I'm having dinner with my girlfriend.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "marie",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "marié",
+			"forms": {
+				"m": "marié",
+				"f": "mariée",
+				"mp": "mariés",
+				"fp": "mariées"
+			},
+			"translations": {
+				"es": "casado",
+				"en": "married"
+			},
+			"definitions": {
+				"fr": "Uni à une autre personne par le mariage.",
+				"es": "Unido a otra persona en matrimonio.",
+				"en": "Joined to another person in marriage."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "casado",
+						"en": "married"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il est marié.",
+					"es": "Está casado.",
+					"en": "He's married.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes sœurs sont mariées.",
+					"es": "Mis hermanas están casadas.",
+					"en": "My sisters are married.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "celibataire",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "célibataire",
+			"forms": {
+				"m": "célibataire",
+				"f": "célibataire",
+				"mp": "célibataires",
+				"fp": "célibataires"
+			},
+			"translations": {
+				"es": "soltero",
+				"en": "single"
+			},
+			"definitions": {
+				"fr": "Qui n'est pas marié.",
+				"es": "Que no está casado.",
+				"en": "Unmarried."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "soltero",
+						"en": "single"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis célibataire.",
+					"es": "Estoy soltera.",
+					"en": "I'm single.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mes frères sont célibataires.",
+					"es": "Mis hermanos están solteros.",
+					"en": "My brothers are single.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "divorce",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "people",
+			"status": "draft",
+			"word": "divorcé",
+			"forms": {
+				"m": "divorcé",
+				"f": "divorcée",
+				"mp": "divorcés",
+				"fp": "divorcées"
+			},
+			"translations": {
+				"es": "divorciado",
+				"en": "divorced"
+			},
+			"definitions": {
+				"fr": "Dont le mariage a pris fin par un divorce.",
+				"es": "Cuyo matrimonio terminó en divorcio.",
+				"en": "Whose marriage ended in divorce."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "divorciado",
+						"en": "divorced"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma mère est divorcée.",
+					"es": "Mi madre está divorciada.",
+					"en": "My mother is divorced.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ses parents sont divorcés.",
+					"es": "Sus padres están divorciados.",
+					"en": "His parents are divorced.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "responsable",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "responsable",
+			"gender": "mf",
+			"articles": [
+				"le",
+				"la"
+			],
+			"plural": "responsables",
+			"translations": {
+				"es": "responsable",
+				"en": "manager"
+			},
+			"definitions": {
+				"fr": "Personne qui dirige une équipe ou un service.",
+				"es": "Persona que dirige un equipo o un departamento.",
+				"en": "Person in charge of a team or department."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "responsable",
+						"en": "manager"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je voudrais parler à la responsable du magasin.",
+					"es": "Quisiera hablar con la responsable de la tienda.",
+					"en": "I'd like to speak to the shop manager.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le responsable organise une réunion chaque lundi.",
+					"es": "El responsable organiza una reunión cada lunes.",
+					"en": "The manager holds a meeting every Monday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "employe",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "employé",
+			"gender": "m",
+			"article": "l'",
+			"plural": "employés",
+			"feminine": {
+				"word": "employée",
+				"article": "l'",
+				"plural": "employées"
+			},
+			"translations": {
+				"es": "empleado / empleada",
+				"en": "employee"
+			},
+			"definitions": {
+				"fr": "Personne qui travaille pour un employeur en échange d'un salaire.",
+				"es": "Persona que trabaja para un empleador a cambio de un salario.",
+				"en": "Person who works for an employer for pay."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "empleado / empleada",
+						"en": "employee"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un employé de la banque m'a aidé.",
+					"es": "Un empleado del banco me ayudó.",
+					"en": "A bank employee helped me.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La nouvelle employée commence lundi.",
+					"es": "La nueva empleada empieza el lunes.",
+					"en": "The new employee starts on Monday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "employeur",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "employeur",
+			"gender": "m",
+			"article": "l'",
+			"plural": "employeurs",
+			"feminine": {
+				"word": "employeuse",
+				"article": "l'",
+				"plural": "employeuses"
+			},
+			"translations": {
+				"es": "empleador / empleadora",
+				"en": "employer"
+			},
+			"definitions": {
+				"fr": "Personne ou organisation qui embauche et paie des salariés.",
+				"es": "Persona u organización que contrata y paga a trabajadores.",
+				"en": "Person or organisation that hires and pays workers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "empleador / empleadora",
+						"en": "employer"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon employeur paie une partie de mon abonnement de train.",
+					"es": "Mi empleador paga parte de mi abono de tren.",
+					"en": "My employer pays part of the cost of my rail pass.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Son employeuse lui propose un nouveau contrat.",
+					"es": "Su empleadora le ofrece un nuevo contrato.",
+					"en": "Her employer offers her a new contract.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mecanicien",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "mécanicien",
+			"gender": "m",
+			"article": "le",
+			"plural": "mécaniciens",
+			"feminine": {
+				"word": "mécanicienne",
+				"article": "la",
+				"plural": "mécaniciennes"
+			},
+			"translations": {
+				"es": "mecánico / mecánica",
+				"en": "mechanic"
+			},
+			"definitions": {
+				"fr": "Personne dont le métier est d'entretenir et de réparer des véhicules ou des machines.",
+				"es": "Persona que se dedica al mantenimiento y la reparación de vehículos o máquinas.",
+				"en": "Person who services and repairs vehicles or machines."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mecánico / mecánica",
+						"en": "mechanic"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le mécanicien vérifie les freins.",
+					"es": "El mecánico revisa los frenos.",
+					"en": "The mechanic checks the brakes.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La mécanicienne a réparé ma voiture hier.",
+					"es": "La mecánica reparó mi coche ayer.",
+					"en": "The mechanic repaired my car yesterday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "retraite",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "retraité",
+			"gender": "m",
+			"article": "le",
+			"plural": "retraités",
+			"feminine": {
+				"word": "retraitée",
+				"article": "la",
+				"plural": "retraitées"
+			},
+			"translations": {
+				"es": "jubilado / jubilada",
+				"en": "retiree"
+			},
+			"definitions": {
+				"fr": "Personne qui a terminé sa vie professionnelle et pris sa retraite.",
+				"es": "Persona que ha terminado su vida laboral y se ha jubilado.",
+				"en": "Person who has retired from working life."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "jubilado / jubilada",
+						"en": "retiree"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce retraité donne des cours de dessin.",
+					"es": "Este jubilado da clases de dibujo.",
+					"en": "This retiree teaches drawing.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Une retraitée de mon quartier organise des promenades.",
+					"es": "Una jubilada de mi barrio organiza paseos.",
+					"en": "A retiree in my neighbourhood organises walks.",
 					"source": "ai",
 					"status": "draft"
 				}

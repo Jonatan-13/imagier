@@ -36,14 +36,14 @@
 					"fr": "Merci beaucoup pour ton aide.",
 					"es": "Muchas gracias por tu ayuda.",
 					"en": "Thank you very much for your help.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Merci, c'est très gentil.",
 					"es": "Gracias, es muy amable.",
 					"en": "Thank you, that's very kind.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -82,14 +82,14 @@
 					"fr": "Un café, s'il vous plaît.",
 					"es": "Un café, por favor.",
 					"en": "A coffee, please.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Pouvez-vous m'aider, s'il vous plaît ?",
 					"es": "¿Puede ayudarme, por favor?",
 					"en": "Could you help me, please?",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -128,14 +128,14 @@
 					"fr": "Merci pour le livre ! — De rien.",
 					"es": "¡Gracias por el libro! — De nada.",
 					"en": "Thanks for the book! — You're welcome.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "De rien, c'est un plaisir.",
 					"es": "De nada, es un placer.",
 					"en": "You're welcome. It's a pleasure.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -174,14 +174,14 @@
 					"fr": "Bonjour, comment allez-vous ?",
 					"es": "Buenos días, ¿cómo está usted?",
 					"en": "Hello, how are you?",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Bonjour madame, je voudrais du pain.",
 					"es": "Buenas, señora, quisiera pan.",
 					"en": "Good morning, ma'am. I'd like some bread.",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
@@ -189,7 +189,7 @@
 		{
 			"id": "avec-plaisir",
 			"type": "phrase",
-			"level": "a2",
+			"level": "a1",
 			"theme": "courtesy",
 			"status": "draft",
 			"word": "avec plaisir",
@@ -220,14 +220,1630 @@
 					"fr": "Tu peux m'aider ? — Avec plaisir !",
 					"es": "¿Puedes ayudarme? — ¡Con gusto!",
 					"en": "Can you help me? — Gladly!",
-					"source": "manual",
+					"source": "ai",
 					"status": "draft"
 				},
 				{
 					"fr": "Je viendrai avec plaisir à ta fête.",
 					"es": "Iré con gusto a tu fiesta.",
 					"en": "I'll be happy to come to your party.",
-					"source": "manual",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "au-revoir",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "au revoir",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "adiós",
+				"en": "goodbye"
+			},
+			"definitions": {
+				"fr": "Formule pour prendre congé.",
+				"es": "Fórmula para despedirse.",
+				"en": "A way to say goodbye."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "adiós",
+						"en": "goodbye"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Au revoir, madame !",
+					"es": "¡Adiós, señora!",
+					"en": "Goodbye, madam!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je dis au revoir à mes amis.",
+					"es": "Me despido de mis amigos.",
+					"en": "I say goodbye to my friends.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bonsoir",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bonsoir",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "buenas tardes / buenas noches",
+				"en": "good evening"
+			},
+			"definitions": {
+				"fr": "Salutation du soir.",
+				"es": "Saludo al llegar al final del día.",
+				"en": "Greeting used in the evening."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "buenas tardes / buenas noches",
+						"en": "good evening"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bonsoir, monsieur !",
+					"es": "¡Buenas noches, señor!",
+					"en": "Good evening, sir!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Bonsoir à tous !",
+					"es": "¡Buenas noches a todos!",
+					"en": "Good evening, everyone!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bonne-nuit",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bonne nuit",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "buenas noches",
+				"en": "good night"
+			},
+			"definitions": {
+				"fr": "Souhait avant de dormir.",
+				"es": "Deseo de descanso antes de dormir.",
+				"en": "Wish for a good sleep."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "buenas noches",
+						"en": "good night"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bonne nuit, maman !",
+					"es": "¡Buenas noches, mamá!",
+					"en": "Good night, Mum!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Bonne nuit, dors bien !",
+					"es": "¡Buenas noches, que duermas bien!",
+					"en": "Good night, sleep well!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "a-bientot",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "à bientôt",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hasta pronto",
+				"en": "see you soon"
+			},
+			"definitions": {
+				"fr": "Formule pour dire qu'on espère se revoir bientôt.",
+				"es": "Despedida cuando se espera volver a verse pronto.",
+				"en": "Farewell when you expect to meet again soon."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hasta pronto",
+						"en": "see you soon"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Merci et à bientôt !",
+					"es": "¡Gracias y hasta pronto!",
+					"en": "Thanks and see you soon!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "À bientôt, mes amis !",
+					"es": "¡Hasta pronto, amigos!",
+					"en": "See you soon, friends!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "a-demain",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "à demain",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hasta mañana",
+				"en": "see you tomorrow"
+			},
+			"definitions": {
+				"fr": "Formule pour se quitter jusqu'au lendemain.",
+				"es": "Despedida hasta el día siguiente.",
+				"en": "Farewell until the next day."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hasta mañana",
+						"en": "see you tomorrow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "À demain, Léa !",
+					"es": "¡Hasta mañana, Léa!",
+					"en": "See you tomorrow, Léa!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "À demain matin !",
+					"es": "¡Hasta mañana por la mañana!",
+					"en": "See you tomorrow morning!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "desole",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "désolé",
+			"forms": {
+				"m": "désolé",
+				"f": "désolée",
+				"mp": "désolés",
+				"fp": "désolées"
+			},
+			"translations": {
+				"es": "lo siento",
+				"en": "sorry"
+			},
+			"definitions": {
+				"fr": "Mot pour exprimer un regret.",
+				"es": "Palabra para expresar pesar.",
+				"en": "Word used to express regret."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lo siento",
+						"en": "sorry"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis désolé pour le retard.",
+					"es": "Siento el retraso.",
+					"en": "I'm sorry for the delay.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je suis désolée, je ne peux pas venir.",
+					"es": "Lo siento, no puedo ir.",
+					"en": "I'm sorry, I can't come.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bienvenue",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bienvenue",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "bienvenido",
+				"en": "welcome"
+			},
+			"definitions": {
+				"fr": "Mot pour accueillir quelqu'un.",
+				"es": "Palabra para recibir a alguien.",
+				"en": "Greeting for someone who has just arrived."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bienvenido",
+						"en": "welcome"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bienvenue chez nous !",
+					"es": "¡Bienvenido a nuestra casa!",
+					"en": "Welcome to our home!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Bienvenue à Paris !",
+					"es": "¡Bienvenidos a París!",
+					"en": "Welcome to Paris!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "oui",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "oui",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "sí",
+				"en": "yes"
+			},
+			"definitions": {
+				"fr": "Réponse affirmative.",
+				"es": "Respuesta afirmativa.",
+				"en": "Answer showing agreement or confirmation."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sí",
+						"en": "yes"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Oui, je comprends.",
+					"es": "Sí, entiendo.",
+					"en": "Yes, I understand.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Oui, avec plaisir !",
+					"es": "¡Sí, con mucho gusto!",
+					"en": "Yes, gladly!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "non",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "non",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "no",
+				"en": "no"
+			},
+			"definitions": {
+				"fr": "Réponse négative.",
+				"es": "Respuesta negativa.",
+				"en": "Answer expressing refusal or denial."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "no",
+						"en": "no"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Non, merci.",
+					"es": "No, gracias.",
+					"en": "No, thank you.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Non, je ne sais pas.",
+					"es": "No, no sé.",
+					"en": "No, I don't know.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "d-accord",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "d'accord",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "de acuerdo",
+				"en": "okay"
+			},
+			"definitions": {
+				"fr": "Expression pour accepter une proposition.",
+				"es": "Expresión para aceptar una propuesta.",
+				"en": "Expression for accepting a suggestion."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "de acuerdo",
+						"en": "okay"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "D'accord, on part à huit heures.",
+					"es": "De acuerdo, salimos a las ocho.",
+					"en": "Okay, we'll leave at eight.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu es d'accord ?",
+					"es": "¿Estás de acuerdo?",
+					"en": "Do you agree?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sante",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "santé",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "salud",
+				"en": "cheers"
+			},
+			"definitions": {
+				"fr": "Mot pour porter un toast.",
+				"es": "Palabra para brindar.",
+				"en": "Word used when raising a glass."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "salud",
+						"en": "cheers"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Santé, les amis !",
+					"es": "¡Salud, amigos!",
+					"en": "Cheers, friends!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On lève nos verres et on dit « Santé ! »",
+					"es": "Levantamos las copas y decimos «¡Salud!»",
+					"en": "We raise our glasses and say “Cheers!”",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bon-appetit",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bon appétit",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "buen provecho",
+				"en": "enjoy your meal"
+			},
+			"definitions": {
+				"fr": "Souhait au début d'un repas.",
+				"es": "Buen deseo al empezar a comer.",
+				"en": "Wish for someone to enjoy a meal."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "buen provecho",
+						"en": "enjoy your meal"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bon appétit à tous !",
+					"es": "¡Buen provecho a todos!",
+					"en": "Enjoy your meal, everyone!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le dîner est prêt. Bon appétit !",
+					"es": "La cena está lista. ¡Buen provecho!",
+					"en": "Dinner is ready. Enjoy your meal!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "excusez-moi",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "excusez-moi",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "disculpe / disculpen",
+				"en": "excuse me"
+			},
+			"definitions": {
+				"fr": "Formule polie pour attirer l'attention ou demander pardon.",
+				"es": "Fórmula cortés para llamar la atención o pedir perdón.",
+				"en": "Polite way to get attention or apologise."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "disculpe / disculpen",
+						"en": "excuse me"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Excusez-moi, où est la gare ?",
+					"es": "Disculpe, ¿dónde está la estación?",
+					"en": "Excuse me, where's the station?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Excusez-moi, je peux passer ?",
+					"es": "Disculpe, ¿puedo pasar?",
+					"en": "Excuse me, may I get past?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "felicitations",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "félicitations",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "felicidades",
+				"en": "congratulations"
+			},
+			"definitions": {
+				"fr": "Mot pour saluer une réussite.",
+				"es": "Expresión para celebrar un logro.",
+				"en": "Expression of praise for an achievement."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "felicidades",
+						"en": "congratulations"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Félicitations pour ton diplôme !",
+					"es": "¡Felicidades por tu título!",
+					"en": "Congratulations on your degree!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Félicitations, tu as gagné !",
+					"es": "¡Felicidades, ganaste!",
+					"en": "Congratulations, you won!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "enchante",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "enchanté",
+			"forms": {
+				"m": "enchanté",
+				"f": "enchantée",
+				"mp": "enchantés",
+				"fp": "enchantées"
+			},
+			"translations": {
+				"es": "encantado",
+				"en": "pleased to meet you"
+			},
+			"definitions": {
+				"fr": "Mot pour saluer une personne que l'on rencontre pour la première fois.",
+				"es": "Saludo al conocer a alguien.",
+				"en": "Greeting when meeting someone for the first time."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "encantado",
+						"en": "pleased to meet you"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Enchanté, je m'appelle Luc.",
+					"es": "Encantado, me llamo Luc.",
+					"en": "Pleased to meet you, I'm Luc.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Enchantée, madame !",
+					"es": "¡Encantada, señora!",
+					"en": "Pleased to meet you, madam!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bonne-chance",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bonne chance",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "buena suerte",
+				"en": "good luck"
+			},
+			"definitions": {
+				"fr": "Souhait de réussite.",
+				"es": "Deseo de éxito.",
+				"en": "Wish for success."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "buena suerte",
+						"en": "good luck"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bonne chance pour ton examen !",
+					"es": "¡Buena suerte en tu examen!",
+					"en": "Good luck with your exam!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Bonne chance à toute l'équipe !",
+					"es": "¡Buena suerte a todo el equipo!",
+					"en": "Good luck to the whole team!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "joyeux-anniversaire",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "joyeux anniversaire",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "feliz cumpleaños",
+				"en": "happy birthday"
+			},
+			"definitions": {
+				"fr": "Formule pour célébrer l'anniversaire de quelqu'un.",
+				"es": "Felicitación en el aniversario del nacimiento de alguien.",
+				"en": "Greeting on someone's birthday."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "feliz cumpleaños",
+						"en": "happy birthday"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Joyeux anniversaire, papa !",
+					"es": "¡Feliz cumpleaños, papá!",
+					"en": "Happy birthday, Dad!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je te souhaite un joyeux anniversaire.",
+					"es": "Te deseo un feliz cumpleaños.",
+					"en": "I wish you a happy birthday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pas-de-probleme",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "pas de problème",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "no hay problema",
+				"en": "no problem"
+			},
+			"definitions": {
+				"fr": "Expression pour rassurer quelqu'un.",
+				"es": "Expresión para tranquilizar a alguien.",
+				"en": "Expression used to reassure someone."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "no hay problema",
+						"en": "no problem"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Pas de problème, je peux attendre.",
+					"es": "No hay problema, puedo esperar.",
+					"en": "No problem, I can wait.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Pas de problème, je t'aide.",
+					"es": "No hay problema, te ayudo.",
+					"en": "No problem, I'll help you.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "a-plus-tard",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "à plus tard",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hasta luego",
+				"en": "see you later"
+			},
+			"definitions": {
+				"fr": "Formule pour se quitter avant de se revoir plus tard.",
+				"es": "Despedida hasta un encuentro posterior.",
+				"en": "Farewell before meeting again later."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hasta luego",
+						"en": "see you later"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "À plus tard, Paul !",
+					"es": "¡Hasta luego, Paul!",
+					"en": "See you later, Paul!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je vais au marché. À plus tard !",
+					"es": "Voy al mercado. ¡Hasta luego!",
+					"en": "I'm going to the market. See you later!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "a-ce-soir",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "à ce soir",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hasta esta noche",
+				"en": "see you tonight"
+			},
+			"definitions": {
+				"fr": "Formule pour se quitter jusqu'au soir même.",
+				"es": "Despedida hasta la noche del mismo día.",
+				"en": "Farewell until the same evening."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hasta esta noche",
+						"en": "see you tonight"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "À ce soir, mon amour !",
+					"es": "¡Hasta esta noche, mi amor!",
+					"en": "See you tonight, my love!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "À ce soir au cinéma !",
+					"es": "¡Hasta esta noche en el cine!",
+					"en": "See you at the cinema tonight!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bonne-journee",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bonne journée",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "que tengas un buen día",
+				"en": "have a nice day"
+			},
+			"definitions": {
+				"fr": "Souhait pour le reste de la journée.",
+				"es": "Buen deseo para el resto del día.",
+				"en": "Wish for a pleasant day ahead."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "que tengas un buen día",
+						"en": "have a nice day"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bonne journée, madame !",
+					"es": "¡Que tenga un buen día, señora!",
+					"en": "Have a nice day, madam!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Merci et bonne journée !",
+					"es": "¡Gracias y que tengas un buen día!",
+					"en": "Thanks and have a nice day!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bonne-soiree",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bonne soirée",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "que pases una buena noche",
+				"en": "have a nice evening"
+			},
+			"definitions": {
+				"fr": "Souhait pour le reste de la soirée.",
+				"es": "Buen deseo para el resto de la tarde o noche.",
+				"en": "Wish for a pleasant evening ahead."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "que pases una buena noche",
+						"en": "have a nice evening"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Au revoir et bonne soirée !",
+					"es": "¡Adiós y que pases una buena noche!",
+					"en": "Goodbye and have a nice evening!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Bonne soirée à vous deux !",
+					"es": "¡Que pasen una buena noche los dos!",
+					"en": "Have a nice evening, both of you!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "salut",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "salut",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hola / chao",
+				"en": "hi / bye"
+			},
+			"definitions": {
+				"fr": "Mot familier pour saluer ou prendre congé.",
+				"es": "Saludo o despedida informal.",
+				"en": "Informal greeting or farewell."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hola / chao",
+						"en": "hi / bye"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Salut, ça va ?",
+					"es": "Hola, ¿cómo estás?",
+					"en": "Hi, how are you?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Salut, à demain !",
+					"es": "¡Chao, hasta mañana!",
+					"en": "Bye, see you tomorrow!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "a-tout-a-l-heure",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "à tout à l'heure",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "hasta dentro de un rato",
+				"en": "see you shortly"
+			},
+			"definitions": {
+				"fr": "Formule avant de se revoir un peu plus tard le même jour.",
+				"es": "Despedida antes de volver a verse en un rato el mismo día.",
+				"en": "Farewell before meeting again later the same day."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hasta dentro de un rato",
+						"en": "see you shortly"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "À tout à l'heure au café !",
+					"es": "¡Nos vemos en un rato en el café!",
+					"en": "See you at the café in a bit!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je reviens dans une heure. À tout à l'heure !",
+					"es": "Vuelvo en una hora. ¡Hasta dentro de un rato!",
+					"en": "I'll be back in an hour. See you in a bit!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bon-week-end",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bon week-end",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "buen fin de semana",
+				"en": "have a nice weekend"
+			},
+			"definitions": {
+				"fr": "Souhait pour les jours de repos en fin de semaine.",
+				"es": "Buen deseo para el fin de semana.",
+				"en": "Wish for a pleasant weekend."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "buen fin de semana",
+						"en": "have a nice weekend"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bon week-end à tous !",
+					"es": "¡Buen fin de semana a todos!",
+					"en": "Have a nice weekend, everyone!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Bon week-end et à lundi !",
+					"es": "¡Buen fin de semana y hasta el lunes!",
+					"en": "Have a nice weekend and see you on Monday!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bon-voyage",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bon voyage",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "buen viaje",
+				"en": "have a good trip"
+			},
+			"definitions": {
+				"fr": "Souhait à quelqu'un qui part en voyage.",
+				"es": "Buen deseo para alguien que sale de viaje.",
+				"en": "Wish for a pleasant journey."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "buen viaje",
+						"en": "have a good trip"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bon voyage, Marie !",
+					"es": "¡Buen viaje, Marie!",
+					"en": "Have a good trip, Marie!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je vous souhaite un bon voyage.",
+					"es": "Les deseo un buen viaje.",
+					"en": "I wish you a good trip.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "comment-allez-vous",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "comment allez-vous ?",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "¿cómo está usted? / ¿cómo están?",
+				"en": "how are you?"
+			},
+			"definitions": {
+				"fr": "Question polie ou adressée à plusieurs personnes pour prendre de leurs nouvelles.",
+				"es": "Pregunta formal o plural para saber cómo está alguien.",
+				"en": "Formal or plural way to ask how someone is."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "¿cómo está usted? / ¿cómo están?",
+						"en": "how are you?"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bonjour, comment allez-vous ?",
+					"es": "Buenos días, ¿cómo está usted?",
+					"en": "Good morning, how are you?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Comment allez-vous tous les deux ?",
+					"es": "¿Cómo están los dos?",
+					"en": "How are you both?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "comment-ca-va",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "comment ça va ?",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "¿cómo te va?",
+				"en": "how’s it going?"
+			},
+			"definitions": {
+				"fr": "Question courante pour prendre des nouvelles.",
+				"es": "Pregunta habitual para saber cómo está alguien.",
+				"en": "Everyday way to ask how someone is doing."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "¿cómo te va?",
+						"en": "how’s it going?"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Salut, comment ça va ?",
+					"es": "Hola, ¿cómo te va?",
+					"en": "Hi, how's it going?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Et toi, comment ça va ?",
+					"es": "Y a ti, ¿cómo te va?",
+					"en": "And you, how's it going?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ca-va-bien",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "ça va bien",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "estoy bien",
+				"en": "I’m doing well"
+			},
+			"definitions": {
+				"fr": "Réponse positive quand on demande comment on va.",
+				"es": "Respuesta positiva cuando alguien pregunta cómo estás.",
+				"en": "Positive answer when someone asks how you are."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "estoy bien",
+						"en": "I’m doing well"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ça va bien, merci.",
+					"es": "Estoy bien, gracias.",
+					"en": "I'm doing well, thanks.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ça va bien, et toi ?",
+					"es": "Estoy bien, ¿y tú?",
+					"en": "I'm doing well, and you?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "prenez-soin-de-vous",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "prenez soin de vous",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "cuídese / cuídense",
+				"en": "take care"
+			},
+			"definitions": {
+				"fr": "Formule pour souhaiter à quelqu'un de veiller sur sa santé en prenant congé.",
+				"es": "Despedida para desear que alguien cuide de su salud.",
+				"en": "Farewell wishing someone well and encouraging them to look after themselves."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuídese / cuídense",
+						"en": "take care"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Au revoir, madame, prenez soin de vous !",
+					"es": "¡Adiós, señora, cuídese!",
+					"en": "Goodbye, madam, take care!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Prenez soin de vous et à bientôt !",
+					"es": "¡Cuídense y hasta pronto!",
+					"en": "Take care and see you soon!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bon-retablissement",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bon rétablissement",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "que te mejores",
+				"en": "get well soon"
+			},
+			"definitions": {
+				"fr": "Souhait de guérison adressé à une personne malade ou blessée.",
+				"es": "Deseo de recuperación para una persona enferma o herida.",
+				"en": "Wish for someone to recover from illness or injury."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "que te mejores",
+						"en": "get well soon"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bon rétablissement, Léa !",
+					"es": "¡Que te mejores, Léa!",
+					"en": "Get well soon, Léa!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous vous souhaitons un bon rétablissement.",
+					"es": "Le deseamos una pronta recuperación.",
+					"en": "We wish you a speedy recovery.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "apres-vous",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "après vous",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "después de usted",
+				"en": "after you"
+			},
+			"definitions": {
+				"fr": "Formule de politesse pour laisser passer quelqu'un en premier.",
+				"es": "Expresión de cortesía para dejar pasar primero a otra persona.",
+				"en": "Polite way to let someone go first."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "después de usted",
+						"en": "after you"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Après vous, monsieur !",
+					"es": "¡Después de usted, señor!",
+					"en": "After you, sir!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je vous tiens la porte. Après vous !",
+					"es": "Le sostengo la puerta. ¡Después de usted!",
+					"en": "I'll hold the door. After you!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "servez-vous",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "servez-vous",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "sírvase / sírvanse",
+				"en": "help yourself"
+			},
+			"definitions": {
+				"fr": "Invitation à prendre soi-même ce qui est proposé.",
+				"es": "Invitación a tomar lo que se ofrece.",
+				"en": "Invitation to take what is offered."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sírvase / sírvanse",
+						"en": "help yourself"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le café est prêt, servez-vous !",
+					"es": "¡El café está listo, sírvanse!",
+					"en": "The coffee is ready, help yourselves!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Servez-vous, il reste du gâteau.",
+					"es": "Sírvase, queda pastel.",
+					"en": "Help yourself, there's cake left.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "faites-comme-chez-vous",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "faites comme chez vous",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "siéntase como en casa",
+				"en": "make yourself at home"
+			},
+			"definitions": {
+				"fr": "Invitation à se mettre à l'aise chez quelqu'un.",
+				"es": "Invitación a sentirse a gusto en casa de otra persona.",
+				"en": "Invitation to relax in someone else's home."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "siéntase como en casa",
+						"en": "make yourself at home"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Entrez et faites comme chez vous !",
+					"es": "¡Entre y siéntase como en casa!",
+					"en": "Come in and make yourself at home!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Faites comme chez vous, la cuisine est à droite.",
+					"es": "Siéntanse como en casa, la cocina está a la derecha.",
+					"en": "Make yourselves at home, the kitchen is on the right.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bon-sejour",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bon séjour",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "que disfrute de su estancia",
+				"en": "enjoy your stay"
+			},
+			"definitions": {
+				"fr": "Souhait adressé à une personne qui passe quelque temps dans un lieu.",
+				"es": "Buen deseo para alguien que pasa un tiempo en un lugar.",
+				"en": "Wish for someone to enjoy their time in a place."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "que disfrute de su estancia",
+						"en": "enjoy your stay"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bon séjour à Paris !",
+					"es": "¡Que disfrute de su estancia en París!",
+					"en": "Enjoy your stay in Paris!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Voici votre clé. Bon séjour !",
+					"es": "Aquí tiene su llave. ¡Que disfrute de su estancia!",
+					"en": "Here's your key. Enjoy your stay!",
+					"source": "ai",
 					"status": "draft"
 				}
 			]
