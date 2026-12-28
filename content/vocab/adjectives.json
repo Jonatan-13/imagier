@@ -105,59 +105,6 @@
 			]
 		},
 		{
-			"id": "content",
-			"type": "adjective",
-			"level": "a1",
-			"theme": "adjectives",
-			"status": "draft",
-			"word": "content",
-			"forms": {
-				"m": "content",
-				"f": "contente",
-				"mp": "contents",
-				"fp": "contentes"
-			},
-			"translations": {
-				"es": "contento",
-				"en": "happy, pleased"
-			},
-			"definitions": {
-				"fr": "Qui est satisfait et qui se sent bien.",
-				"es": "Que está satisfecho y se siente bien.",
-				"en": "Satisfied and feeling good."
-			},
-			"synonyms": [
-				"heureux"
-			],
-			"antonyms": [
-				"triste"
-			],
-			"images": [
-				{
-					"alt": {
-						"es": "Una persona sonriendo con un regalo",
-						"en": "A smiling person holding a gift"
-					}
-				}
-			],
-			"examples": [
-				{
-					"fr": "Je suis content de te voir.",
-					"es": "Estoy contento de verte.",
-					"en": "I am happy to see you.",
-					"source": "ai",
-					"status": "draft"
-				},
-				{
-					"fr": "Elle est contente de son cadeau.",
-					"es": "Ella está contenta con su regalo.",
-					"en": "She is pleased with her gift.",
-					"source": "ai",
-					"status": "draft"
-				}
-			]
-		},
-		{
 			"id": "froid",
 			"type": "adjective",
 			"level": "a1",
@@ -254,59 +201,6 @@
 					"fr": "J'aime la soupe chaude.",
 					"es": "Me gusta la sopa caliente.",
 					"en": "I like hot soup.",
-					"source": "ai",
-					"status": "draft"
-				}
-			]
-		},
-		{
-			"id": "heureux",
-			"type": "adjective",
-			"level": "a2",
-			"theme": "adjectives",
-			"status": "draft",
-			"word": "heureux",
-			"forms": {
-				"m": "heureux",
-				"f": "heureuse",
-				"mp": "heureux",
-				"fp": "heureuses"
-			},
-			"translations": {
-				"es": "feliz",
-				"en": "happy"
-			},
-			"definitions": {
-				"fr": "Qui est très content et se sent bien dans sa vie.",
-				"es": "Que está muy contento y se siente bien en su vida.",
-				"en": "Very pleased and feeling good about life."
-			},
-			"synonyms": [
-				"content"
-			],
-			"antonyms": [
-				"triste"
-			],
-			"images": [
-				{
-					"alt": {
-						"es": "Una familia sonriendo",
-						"en": "A smiling family"
-					}
-				}
-			],
-			"examples": [
-				{
-					"fr": "Ils sont heureux ensemble.",
-					"es": "Ellos son felices juntos.",
-					"en": "They are happy together.",
-					"source": "ai",
-					"status": "draft"
-				},
-				{
-					"fr": "Elle est heureuse à Paris.",
-					"es": "Ella es feliz en París.",
-					"en": "She is happy in Paris.",
 					"source": "ai",
 					"status": "draft"
 				}

@@ -1,0 +1,1038 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "emotions",
+	"entries": [
+		{
+			"id": "triste",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "triste",
+			"forms": {
+				"m": "triste",
+				"f": "triste",
+				"mp": "tristes",
+				"fp": "tristes"
+			},
+			"translations": {
+				"es": "triste",
+				"en": "sad"
+			},
+			"definitions": {
+				"fr": "Qui ressent de la peine.",
+				"es": "Que siente pena.",
+				"en": "Feeling unhappy."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "triste",
+						"en": "sad"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis triste aujourd'hui.",
+					"es": "Hoy estoy triste.",
+					"en": "I'm sad today.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les enfants sont tristes de partir.",
+					"es": "Los niños están tristes por tener que irse.",
+					"en": "The children are sad to leave.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "en-colere",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "en colère",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "enojado",
+				"en": "angry"
+			},
+			"definitions": {
+				"fr": "Qui ressent une forte irritation.",
+				"es": "Que siente mucho enfado.",
+				"en": "Feeling very upset or annoyed."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "enojado",
+						"en": "angry"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle est en colère contre moi.",
+					"es": "Está enojada conmigo.",
+					"en": "She's angry with me.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Pourquoi es-tu en colère ?",
+					"es": "¿Por qué estás enojado?",
+					"en": "Why are you angry?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "peur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "peur",
+			"gender": "f",
+			"article": "la",
+			"plural": "peurs",
+			"translations": {
+				"es": "miedo",
+				"en": "fear"
+			},
+			"definitions": {
+				"fr": "Émotion que l'on ressent face à un danger réel ou imaginé.",
+				"es": "Emoción ante un peligro real o imaginario.",
+				"en": "Feeling caused by real or imagined danger."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "miedo",
+						"en": "fear"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai peur du noir.",
+					"es": "Tengo miedo a la oscuridad.",
+					"en": "I'm afraid of the dark.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il a peur des chiens.",
+					"es": "Tiene miedo de los perros.",
+					"en": "He's afraid of dogs.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "calme",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "calme",
+			"forms": {
+				"m": "calme",
+				"f": "calme",
+				"mp": "calmes",
+				"fp": "calmes"
+			},
+			"translations": {
+				"es": "tranquilo",
+				"en": "calm"
+			},
+			"definitions": {
+				"fr": "Qui se sent en paix et sans agitation.",
+				"es": "Que se siente en paz y sin agitación.",
+				"en": "Feeling peaceful and relaxed."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tranquilo",
+						"en": "calm"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je reste calme.",
+					"es": "Mantengo la calma.",
+					"en": "I stay calm.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les enfants sont calmes ce soir.",
+					"es": "Los niños están tranquilos esta noche.",
+					"en": "The children are calm this evening.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pleurer",
+			"type": "verb",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "pleurer",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "pleuré",
+			"present": {
+				"je": "pleure",
+				"tu": "pleures",
+				"il": "pleure",
+				"nous": "pleurons",
+				"vous": "pleurez",
+				"ils": "pleurent"
+			},
+			"translations": {
+				"es": "llorar",
+				"en": "to cry"
+			},
+			"definitions": {
+				"fr": "Verser des larmes.",
+				"es": "Derramar lágrimas.",
+				"en": "Shed tears."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "llorar",
+						"en": "to cry"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bébé pleure.",
+					"es": "El bebé llora.",
+					"en": "The baby is crying.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle pleure de joie.",
+					"es": "Llora de alegría.",
+					"en": "She's crying with joy.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "rire",
+			"type": "verb",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "rire",
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "ri",
+			"present": {
+				"je": "ris",
+				"tu": "ris",
+				"il": "rit",
+				"nous": "rions",
+				"vous": "riez",
+				"ils": "rient"
+			},
+			"translations": {
+				"es": "reír",
+				"en": "to laugh"
+			},
+			"definitions": {
+				"fr": "Faire entendre un son quand on trouve quelque chose drôle.",
+				"es": "Emitir un sonido cuando algo resulta divertido.",
+				"en": "Make a sound when something is funny."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "reír",
+						"en": "to laugh"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous rions ensemble.",
+					"es": "Nos reímos juntos.",
+					"en": "We laugh together.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette histoire me fait rire.",
+					"es": "Esta historia me hace reír.",
+					"en": "This story makes me laugh.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sourire",
+			"type": "verb",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "sourire",
+			"group": 3,
+			"auxiliary": "avoir",
+			"participle": "souri",
+			"present": {
+				"je": "souris",
+				"tu": "souris",
+				"il": "sourit",
+				"nous": "sourions",
+				"vous": "souriez",
+				"ils": "sourient"
+			},
+			"translations": {
+				"es": "sonreír",
+				"en": "to smile"
+			},
+			"definitions": {
+				"fr": "Relever les coins de la bouche pour montrer sa joie ou sa sympathie.",
+				"es": "Elevar las comisuras de los labios para expresar alegría o simpatía.",
+				"en": "Turn up the corners of the mouth to show happiness or friendliness."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sonreír",
+						"en": "to smile"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bébé sourit.",
+					"es": "El bebé sonríe.",
+					"en": "The baby smiles.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je souris à ma voisine.",
+					"es": "Le sonrío a mi vecina.",
+					"en": "I smile at my neighbour.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "content",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "content",
+			"forms": {
+				"m": "content",
+				"f": "contente",
+				"mp": "contents",
+				"fp": "contentes"
+			},
+			"translations": {
+				"es": "contento",
+				"en": "happy, pleased"
+			},
+			"definitions": {
+				"fr": "Qui est satisfait et qui se sent bien.",
+				"es": "Que está satisfecho y se siente bien.",
+				"en": "Satisfied and feeling good."
+			},
+			"synonyms": [
+				"heureux"
+			],
+			"antonyms": [
+				"triste"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Una persona sonriendo con un regalo",
+						"en": "A smiling person holding a gift"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis content de te voir.",
+					"es": "Estoy contento de verte.",
+					"en": "I am happy to see you.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est contente de son cadeau.",
+					"es": "Ella está contenta con su regalo.",
+					"en": "She is pleased with her gift.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "heureux",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "heureux",
+			"forms": {
+				"m": "heureux",
+				"f": "heureuse",
+				"mp": "heureux",
+				"fp": "heureuses"
+			},
+			"translations": {
+				"es": "feliz",
+				"en": "happy"
+			},
+			"definitions": {
+				"fr": "Qui est très content et se sent bien dans sa vie.",
+				"es": "Que está muy contento y se siente bien en su vida.",
+				"en": "Very pleased and feeling good about life."
+			},
+			"synonyms": [
+				"content"
+			],
+			"antonyms": [
+				"triste"
+			],
+			"images": [
+				{
+					"alt": {
+						"es": "Una familia sonriendo",
+						"en": "A smiling family"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ils sont heureux ensemble.",
+					"es": "Ellos son felices juntos.",
+					"en": "They are happy together.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est heureuse à Paris.",
+					"es": "Ella es feliz en París.",
+					"en": "She is happy in Paris.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "adorer",
+			"type": "verb",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "adorer",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "adoré",
+			"present": {
+				"je": "adore",
+				"tu": "adores",
+				"il": "adore",
+				"nous": "adorons",
+				"vous": "adorez",
+				"ils": "adorent"
+			},
+			"translations": {
+				"es": "adorar",
+				"en": "to adore"
+			},
+			"definitions": {
+				"fr": "Aimer beaucoup quelqu'un ou quelque chose.",
+				"es": "Querer mucho a alguien o disfrutar mucho de algo.",
+				"en": "Love someone or like something very much."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "adorar",
+						"en": "to adore"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'adore les fraises.",
+					"es": "Me encantan las fresas.",
+					"en": "I love strawberries.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous adorons danser.",
+					"es": "Nos encanta bailar.",
+					"en": "We love dancing.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "detester",
+			"type": "verb",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "détester",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "détesté",
+			"present": {
+				"je": "déteste",
+				"tu": "détestes",
+				"il": "déteste",
+				"nous": "détestons",
+				"vous": "détestez",
+				"ils": "détestent"
+			},
+			"translations": {
+				"es": "odiar",
+				"en": "to hate"
+			},
+			"definitions": {
+				"fr": "Ne pas aimer du tout.",
+				"es": "Sentir un fuerte rechazo por algo o alguien.",
+				"en": "Dislike someone or something very strongly."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "odiar",
+						"en": "to hate"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je déteste le bruit.",
+					"es": "Odio el ruido.",
+					"en": "I hate noise.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle déteste attendre.",
+					"es": "Odia esperar.",
+					"en": "She hates waiting.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "amour",
+			"type": "noun",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "amour",
+			"gender": "m",
+			"article": "l'",
+			"plural": "amours",
+			"translations": {
+				"es": "amor",
+				"en": "love"
+			},
+			"definitions": {
+				"fr": "Sentiment d'affection profonde.",
+				"es": "Sentimiento de afecto profundo.",
+				"en": "Feeling of deep affection."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "amor",
+						"en": "love"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il écrit une lettre d'amour.",
+					"es": "Escribe una carta de amor.",
+					"en": "He writes a love letter.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle parle de son amour pour ses enfants.",
+					"es": "Habla del amor que siente por sus hijos.",
+					"en": "She talks about her love for her children.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fatigue",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "fatigué",
+			"forms": {
+				"m": "fatigué",
+				"f": "fatiguée",
+				"mp": "fatigués",
+				"fp": "fatiguées"
+			},
+			"translations": {
+				"es": "cansado",
+				"en": "tired"
+			},
+			"definitions": {
+				"fr": "Qui a besoin de repos.",
+				"es": "Que necesita descansar.",
+				"en": "Needing rest."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cansado",
+						"en": "tired"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis fatigué après le travail.",
+					"es": "Estoy cansado después del trabajo.",
+					"en": "I'm tired after work.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elles sont fatiguées ce soir.",
+					"es": "Están cansadas esta noche.",
+					"en": "They're tired this evening.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "avoir-faim",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "avoir faim",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "tener hambre",
+				"en": "to be hungry"
+			},
+			"definitions": {
+				"fr": "Ressentir le besoin de manger.",
+				"es": "Sentir la necesidad de comer.",
+				"en": "Feel the need to eat."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tener hambre",
+						"en": "to be hungry"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai faim.",
+					"es": "Tengo hambre.",
+					"en": "I'm hungry.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les enfants ont faim après l'école.",
+					"es": "Los niños tienen hambre después de la escuela.",
+					"en": "The children are hungry after school.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "avoir-soif",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "avoir soif",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "tener sed",
+				"en": "to be thirsty"
+			},
+			"definitions": {
+				"fr": "Ressentir le besoin de boire.",
+				"es": "Sentir la necesidad de beber.",
+				"en": "Feel the need to drink."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tener sed",
+						"en": "to be thirsty"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Tu as soif ?",
+					"es": "¿Tienes sed?",
+					"en": "Are you thirsty?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons soif après le sport.",
+					"es": "Tenemos sed después de hacer deporte.",
+					"en": "We're thirsty after exercising.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "malade",
+			"type": "adjective",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "malade",
+			"forms": {
+				"m": "malade",
+				"f": "malade",
+				"mp": "malades",
+				"fp": "malades"
+			},
+			"translations": {
+				"es": "enfermo",
+				"en": "sick"
+			},
+			"definitions": {
+				"fr": "Qui souffre d'une maladie.",
+				"es": "Que padece una enfermedad.",
+				"en": "Feeling ill or suffering from an illness."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "enfermo",
+						"en": "sick"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon frère est malade.",
+					"es": "Mi hermano está enfermo.",
+					"en": "My brother is sick.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les filles sont malades.",
+					"es": "Las niñas están enfermas.",
+					"en": "The girls are sick.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "avoir-chaud",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "avoir chaud",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "tener calor",
+				"en": "to be hot"
+			},
+			"definitions": {
+				"fr": "Ressentir de la chaleur.",
+				"es": "Sentir calor en el cuerpo.",
+				"en": "Feel hot."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tener calor",
+						"en": "to be hot"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai chaud dans ce pull.",
+					"es": "Tengo calor con este suéter.",
+					"en": "I'm hot in this sweater.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Vous avez chaud ?",
+					"es": "¿Tienen calor?",
+					"en": "Are you hot?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "avoir-froid",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "avoir froid",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "tener frío",
+				"en": "to be cold"
+			},
+			"definitions": {
+				"fr": "Ressentir le froid.",
+				"es": "Sentir frío en el cuerpo.",
+				"en": "Feel cold."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tener frío",
+						"en": "to be cold"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai froid aux mains.",
+					"es": "Tengo frío en las manos.",
+					"en": "My hands are cold.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a froid sans son manteau.",
+					"es": "Tiene frío sin su abrigo.",
+					"en": "She's cold without her coat.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "avoir-sommeil",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "avoir sommeil",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "tener sueño",
+				"en": "to be sleepy"
+			},
+			"definitions": {
+				"fr": "Ressentir le besoin de dormir.",
+				"es": "Sentir la necesidad de dormir.",
+				"en": "Feel the need to sleep."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tener sueño",
+						"en": "to be sleepy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bébé a sommeil.",
+					"es": "El bebé tiene sueño.",
+					"en": "The baby is sleepy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je n'ai pas encore sommeil.",
+					"es": "Todavía no tengo sueño.",
+					"en": "I'm not sleepy yet.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "se-sentir-bien",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "se sentir bien",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "sentirse bien",
+				"en": "to feel well"
+			},
+			"definitions": {
+				"fr": "Éprouver une sensation de bien-être.",
+				"es": "Experimentar una sensación de bienestar.",
+				"en": "Feel healthy or comfortable."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sentirse bien",
+						"en": "to feel well"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je me sens bien aujourd'hui.",
+					"es": "Hoy me siento bien.",
+					"en": "I feel well today.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu te sens bien ici ?",
+					"es": "¿Te sientes bien aquí?",
+					"en": "Do you feel comfortable here?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "se-sentir-mal",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "se sentir mal",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "sentirse mal",
+				"en": "to feel unwell"
+			},
+			"definitions": {
+				"fr": "Éprouver un malaise.",
+				"es": "Sentir malestar.",
+				"en": "Feel ill or uncomfortable."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sentirse mal",
+						"en": "to feel unwell"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je me sens mal dans le bus.",
+					"es": "Me siento mal en el autobús.",
+					"en": "I feel unwell on the bus.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle se sent mal ce matin.",
+					"es": "Se siente mal esta mañana.",
+					"en": "She feels unwell this morning.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

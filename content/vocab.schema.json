@@ -21,7 +21,8 @@
 				"food",
 				"nature",
 				"clothing",
-				"body"
+				"body",
+				"emotions"
 			]
 		},
 		"entries": {
@@ -58,7 +59,8 @@
 									"food",
 									"nature",
 									"clothing",
-									"body"
+									"body",
+									"emotions"
 								]
 							},
 							"status": {
@@ -331,7 +333,8 @@
 									"food",
 									"nature",
 									"clothing",
-									"body"
+									"body",
+									"emotions"
 								]
 							},
 							"status": {
@@ -605,7 +608,8 @@
 									"food",
 									"nature",
 									"clothing",
-									"body"
+									"body",
+									"emotions"
 								]
 							},
 							"status": {
@@ -836,7 +840,8 @@
 									"food",
 									"nature",
 									"clothing",
-									"body"
+									"body",
+									"emotions"
 								]
 							},
 							"status": {
@@ -1044,7 +1049,8 @@
 									"food",
 									"nature",
 									"clothing",
-									"body"
+									"body",
+									"emotions"
 								]
 							},
 							"status": {
