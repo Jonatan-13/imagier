@@ -1033,6 +1033,746 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "joie",
+			"type": "noun",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "joie",
+			"gender": "f",
+			"article": "la",
+			"plural": "joies",
+			"translations": {
+				"es": "alegría",
+				"en": "joy"
+			},
+			"definitions": {
+				"fr": "Sentiment de grand bonheur.",
+				"es": "Sentimiento de gran felicidad.",
+				"en": "Feeling of great happiness."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "alegría",
+						"en": "joy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quelle joie de te revoir !",
+					"es": "¡Qué alegría volver a verte!",
+					"en": "What a joy to see you again!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les enfants sautent de joie.",
+					"es": "Los niños saltan de alegría.",
+					"en": "The children jump for joy.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "inquiet",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "inquiet",
+			"forms": {
+				"m": "inquiet",
+				"f": "inquiète",
+				"mp": "inquiets",
+				"fp": "inquiètes"
+			},
+			"translations": {
+				"es": "preocupado",
+				"en": "worried"
+			},
+			"definitions": {
+				"fr": "Qui a peur que quelque chose se passe mal.",
+				"es": "Que teme que algo salga mal.",
+				"en": "Afraid that something might go wrong."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "preocupado",
+						"en": "worried"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis inquiet pour mon frère.",
+					"es": "Estoy preocupado por mi hermano.",
+					"en": "I'm worried about my brother.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est inquiète parce que le train est en retard.",
+					"es": "Está preocupada porque el tren se retrasa.",
+					"en": "She's worried because the train is late.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "surpris",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "surpris",
+			"forms": {
+				"m": "surpris",
+				"f": "surprise",
+				"mp": "surpris",
+				"fp": "surprises"
+			},
+			"translations": {
+				"es": "sorprendido",
+				"en": "surprised"
+			},
+			"definitions": {
+				"fr": "Qui réagit à quelque chose d'inattendu.",
+				"es": "Que reacciona ante algo inesperado.",
+				"en": "Reacting to something unexpected."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sorprendido",
+						"en": "surprised"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis surpris de te voir ici.",
+					"es": "Me sorprende verte aquí.",
+					"en": "I'm surprised to see you here.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elles sont surprises par le prix.",
+					"es": "Están sorprendidas por el precio.",
+					"en": "They're surprised by the price.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fier",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "fier",
+			"forms": {
+				"m": "fier",
+				"f": "fière",
+				"mp": "fiers",
+				"fp": "fières"
+			},
+			"translations": {
+				"es": "orgulloso",
+				"en": "proud"
+			},
+			"definitions": {
+				"fr": "Qui ressent de la satisfaction devant une réussite.",
+				"es": "Que siente satisfacción por un logro.",
+				"en": "Feeling satisfaction about an achievement."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "orgulloso",
+						"en": "proud"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il est fier de son travail.",
+					"es": "Está orgulloso de su trabajo.",
+					"en": "He's proud of his work.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous sommes fières de notre équipe.",
+					"es": "Estamos orgullosas de nuestro equipo.",
+					"en": "We're proud of our team.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "esperer",
+			"type": "verb",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "espérer",
+			"group": 1,
+			"auxiliary": "avoir",
+			"participle": "espéré",
+			"present": {
+				"je": "espère",
+				"tu": "espères",
+				"il": "espère",
+				"nous": "espérons",
+				"vous": "espérez",
+				"ils": "espèrent"
+			},
+			"translations": {
+				"es": "esperar",
+				"en": "to hope"
+			},
+			"definitions": {
+				"fr": "Souhaiter qu'une chose se réalise et la croire possible.",
+				"es": "Desear que algo ocurra y creer que es posible.",
+				"en": "Want something to happen and believe it can."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "esperar",
+						"en": "to hope"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'espère te revoir bientôt.",
+					"es": "Espero volver a verte pronto.",
+					"en": "I hope to see you again soon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous espérons avoir du beau temps.",
+					"es": "Esperamos que haga buen tiempo.",
+					"en": "We hope to have good weather.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "se-sentir",
+			"type": "verb",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "se sentir",
+			"group": 3,
+			"auxiliary": "être",
+			"participle": "senti",
+			"present": {
+				"je": "sens",
+				"tu": "sens",
+				"il": "sent",
+				"nous": "sentons",
+				"vous": "sentez",
+				"ils": "sentent"
+			},
+			"reflexive": true,
+			"translations": {
+				"es": "sentirse",
+				"en": "to feel"
+			},
+			"definitions": {
+				"fr": "Éprouver un état physique ou une émotion.",
+				"es": "Experimentar un estado físico o una emoción.",
+				"en": "Experience a physical or emotional state."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sentirse",
+						"en": "to feel"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Comment te sens-tu aujourd'hui ?",
+					"es": "¿Cómo te sientes hoy?",
+					"en": "How do you feel today?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Après la promenade, je me sens plus calme.",
+					"es": "Después del paseo me siento más tranquilo.",
+					"en": "After the walk, I feel calmer.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "deception",
+			"type": "noun",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "déception",
+			"gender": "f",
+			"article": "la",
+			"plural": "déceptions",
+			"translations": {
+				"es": "decepción",
+				"en": "disappointment"
+			},
+			"definitions": {
+				"fr": "Tristesse quand la réalité ne correspond pas à ce qu'on espérait.",
+				"es": "Tristeza cuando algo no sale como se esperaba.",
+				"en": "Sadness when something falls short of expectations."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "decepción",
+						"en": "disappointment"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quelle déception ! Le musée est fermé.",
+					"es": "¡Qué decepción! El museo está cerrado.",
+					"en": "What a disappointment! The museum is closed.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle cache mal sa déception.",
+					"es": "Le cuesta ocultar su decepción.",
+					"en": "She finds it hard to hide her disappointment.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "soulagement",
+			"type": "noun",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "soulagement",
+			"gender": "m",
+			"article": "le",
+			"plural": "soulagements",
+			"translations": {
+				"es": "alivio",
+				"en": "relief"
+			},
+			"definitions": {
+				"fr": "Sensation agréable quand une inquiétude disparaît.",
+				"es": "Sensación agradable cuando desaparece una preocupación.",
+				"en": "Comfort felt when a worry ends."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "alivio",
+						"en": "relief"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Quel soulagement de retrouver mes clés !",
+					"es": "¡Qué alivio encontrar mis llaves!",
+					"en": "What a relief to find my keys!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il pousse un soupir de soulagement.",
+					"es": "Da un suspiro de alivio.",
+					"en": "He lets out a sigh of relief.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ennui",
+			"type": "noun",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "ennui",
+			"gender": "m",
+			"article": "l'",
+			"plural": "ennuis",
+			"translations": {
+				"es": "aburrimiento",
+				"en": "boredom"
+			},
+			"definitions": {
+				"fr": "Sentiment que le temps passe lentement quand rien ne nous intéresse.",
+				"es": "Sensación de que el tiempo pasa despacio cuando nada nos interesa.",
+				"en": "Feeling that time passes slowly when nothing interests us."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "aburrimiento",
+						"en": "boredom"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lis pour éviter l'ennui pendant le trajet.",
+					"es": "Leo para evitar el aburrimiento durante el viaje.",
+					"en": "I read to avoid boredom on the journey.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les enfants bâillent d'ennui.",
+					"es": "Los niños bostezan de aburrimiento.",
+					"en": "The children yawn with boredom.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "jalousie",
+			"type": "noun",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "jalousie",
+			"gender": "f",
+			"article": "la",
+			"plural": "jalousies",
+			"translations": {
+				"es": "celos",
+				"en": "jealousy"
+			},
+			"definitions": {
+				"fr": "Sentiment pénible quand on craint de perdre l'affection de quelqu'un au profit d'une autre personne.",
+				"es": "Malestar ante el temor de perder el cariño de alguien por otra persona.",
+				"en": "Unhappy feeling caused by fear of losing someone's affection to another person."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "celos",
+						"en": "jealousy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il ressent de la jalousie depuis la naissance de sa sœur.",
+					"es": "Siente celos desde que nació su hermana.",
+					"en": "He's felt jealous since his sister was born.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle parle de sa jalousie à son amie.",
+					"es": "Habla de sus celos con su amiga.",
+					"en": "She talks to her friend about her jealousy.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "honte",
+			"type": "noun",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "honte",
+			"gender": "f",
+			"article": "la",
+			"plural": "hontes",
+			"translations": {
+				"es": "vergüenza",
+				"en": "shame"
+			},
+			"definitions": {
+				"fr": "Sentiment pénible lié à ce que l'on a fait ou au jugement des autres.",
+				"es": "Malestar por lo que uno ha hecho o por el juicio de los demás.",
+				"en": "Painful feeling about something one has done or how others might judge it."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "vergüenza",
+						"en": "shame"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai honte d'avoir menti.",
+					"es": "Me da vergüenza haber mentido.",
+					"en": "I'm ashamed of having lied.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il baisse les yeux de honte.",
+					"es": "Baja la mirada de vergüenza.",
+					"en": "He looks down in shame.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "gene",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "gêné",
+			"forms": {
+				"m": "gêné",
+				"f": "gênée",
+				"mp": "gênés",
+				"fp": "gênées"
+			},
+			"translations": {
+				"es": "avergonzado",
+				"en": "embarrassed"
+			},
+			"definitions": {
+				"fr": "Qui se sent mal à l'aise dans une situation sociale.",
+				"es": "Que se siente incómodo en una situación social.",
+				"en": "Feeling awkward in a social situation."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "avergonzado",
+						"en": "embarrassed"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis gêné de demander de l'aide.",
+					"es": "Me da vergüenza pedir ayuda.",
+					"en": "I'm embarrassed to ask for help.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle est gênée par tous ces compliments.",
+					"es": "Le dan vergüenza tantos cumplidos.",
+					"en": "She's embarrassed by all these compliments.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "decu",
+			"type": "adjective",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "déçu",
+			"forms": {
+				"m": "déçu",
+				"f": "déçue",
+				"mp": "déçus",
+				"fp": "déçues"
+			},
+			"translations": {
+				"es": "decepcionado",
+				"en": "disappointed"
+			},
+			"definitions": {
+				"fr": "Triste parce que ce que l'on espérait n'est pas arrivé.",
+				"es": "Triste porque no ocurrió lo que se esperaba.",
+				"en": "Sad because something hoped for did not happen."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "decepcionado",
+						"en": "disappointed"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il est déçu du résultat.",
+					"es": "Está decepcionado con el resultado.",
+					"en": "He's disappointed with the result.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous sommes déçues de ne pas pouvoir venir.",
+					"es": "Estamos decepcionadas por no poder ir.",
+					"en": "We're disappointed that we can't come.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "s-ennuyer",
+			"type": "verb",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "s'ennuyer",
+			"group": 1,
+			"auxiliary": "être",
+			"participle": "ennuyé",
+			"present": {
+				"je": "ennuie",
+				"tu": "ennuies",
+				"il": "ennuie",
+				"nous": "ennuyons",
+				"vous": "ennuyez",
+				"ils": "ennuient"
+			},
+			"reflexive": true,
+			"translations": {
+				"es": "aburrirse",
+				"en": "to be bored"
+			},
+			"definitions": {
+				"fr": "Trouver le temps long parce que rien ne nous intéresse.",
+				"es": "Sentir que el tiempo pasa despacio por falta de interés.",
+				"en": "Feel that time passes slowly because nothing is interesting."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "aburrirse",
+						"en": "to be bored"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je m'ennuie quand il pleut.",
+					"es": "Me aburro cuando llueve.",
+					"en": "I get bored when it rains.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les enfants se sont ennuyés pendant le voyage.",
+					"es": "Los niños se aburrieron durante el viaje.",
+					"en": "The children were bored during the trip.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "s-inquieter",
+			"type": "verb",
+			"level": "a2",
+			"theme": "emotions",
+			"status": "draft",
+			"word": "s'inquiéter",
+			"group": 1,
+			"auxiliary": "être",
+			"participle": "inquiété",
+			"present": {
+				"je": "inquiète",
+				"tu": "inquiètes",
+				"il": "inquiète",
+				"nous": "inquiétons",
+				"vous": "inquiétez",
+				"ils": "inquiètent"
+			},
+			"reflexive": true,
+			"translations": {
+				"es": "preocuparse",
+				"en": "to worry"
+			},
+			"definitions": {
+				"fr": "Commencer à craindre qu'il y ait un problème.",
+				"es": "Empezar a temer que haya un problema.",
+				"en": "Start to feel worried that something might be wrong."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "preocuparse",
+						"en": "to worry"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes parents s'inquiètent quand je rentre tard.",
+					"es": "Mis padres se preocupan cuando vuelvo tarde.",
+					"en": "My parents worry when I get home late.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ne t'inquiète pas, tout va bien.",
+					"es": "No te preocupes, todo está bien.",
+					"en": "Don't worry, everything is fine.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
