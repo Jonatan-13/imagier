@@ -912,6 +912,1513 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "lion",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "lion",
+			"gender": "m",
+			"article": "le",
+			"plural": "lions",
+			"feminine": {
+				"word": "lionne",
+				"article": "la",
+				"plural": "lionnes"
+			},
+			"translations": {
+				"es": "león / leona",
+				"en": "lion"
+			},
+			"definitions": {
+				"fr": "Grand félin dont le mâle porte souvent une crinière.",
+				"es": "Felino grande cuyo macho suele tener melena.",
+				"en": "Large cat whose male often has a mane."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "león / leona",
+						"en": "lion"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le lion dort à l'ombre.",
+					"es": "El león duerme a la sombra.",
+					"en": "The lion sleeps in the shade.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La lionne marche avec ses petits.",
+					"es": "La leona camina con sus crías.",
+					"en": "The lioness walks with her cubs.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tigre",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "tigre",
+			"gender": "m",
+			"article": "le",
+			"plural": "tigres",
+			"feminine": {
+				"word": "tigresse",
+				"article": "la",
+				"plural": "tigresses"
+			},
+			"translations": {
+				"es": "tigre / tigresa",
+				"en": "tiger"
+			},
+			"definitions": {
+				"fr": "Grand félin au pelage rayé de noir.",
+				"es": "Felino grande con rayas negras en el pelaje.",
+				"en": "Large cat with black stripes on its coat."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tigre / tigresa",
+						"en": "tiger"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le tigre traverse la rivière.",
+					"es": "El tigre cruza el río.",
+					"en": "The tiger crosses the river.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La tigresse se cache dans les hautes herbes.",
+					"es": "La tigresa se esconde entre las hierbas altas.",
+					"en": "The tigress hides in the tall grass.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ours",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "ours",
+			"gender": "m",
+			"article": "l'",
+			"plural": "ours",
+			"feminine": {
+				"word": "ourse",
+				"article": "l'",
+				"plural": "ourses"
+			},
+			"translations": {
+				"es": "oso / osa",
+				"en": "bear"
+			},
+			"definitions": {
+				"fr": "Grand mammifère au corps massif et aux pattes puissantes.",
+				"es": "Mamífero grande de cuerpo robusto y patas fuertes.",
+				"en": "Large mammal with a heavy body and powerful paws."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "oso / osa",
+						"en": "bear"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un ours brun cherche de la nourriture.",
+					"es": "Un oso pardo busca comida.",
+					"en": "A brown bear looks for food.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'ourse a deux petits.",
+					"es": "La osa tiene dos crías.",
+					"en": "The mother bear has two cubs.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "singe",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "singe",
+			"gender": "m",
+			"article": "le",
+			"plural": "singes",
+			"feminine": {
+				"word": "guenon",
+				"article": "la",
+				"plural": "guenons"
+			},
+			"translations": {
+				"es": "mono / mona",
+				"en": "monkey"
+			},
+			"definitions": {
+				"fr": "Primate aux mains capables de saisir des objets, souvent à l'aise dans les arbres.",
+				"es": "Primate que puede agarrar objetos con las manos y suele trepar a los árboles.",
+				"en": "Primate with grasping hands that often climbs trees."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mono / mona",
+						"en": "monkey"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le singe saute d'une branche à l'autre.",
+					"es": "El mono salta de una rama a otra.",
+					"en": "The monkey jumps from branch to branch.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La guenon porte son petit sur le dos.",
+					"es": "La mona lleva a su cría en la espalda.",
+					"en": "The female monkey carries her baby on her back.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "serpent",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "serpent",
+			"gender": "m",
+			"article": "le",
+			"plural": "serpents",
+			"translations": {
+				"es": "serpiente",
+				"en": "snake"
+			},
+			"definitions": {
+				"fr": "Reptile au corps long et sans pattes.",
+				"es": "Reptil de cuerpo largo y sin patas.",
+				"en": "Reptile with a long body and no legs."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "serpiente",
+						"en": "snake"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un serpent traverse le sentier.",
+					"es": "Una serpiente cruza el sendero.",
+					"en": "A snake crosses the path.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le serpent sort sa langue.",
+					"es": "La serpiente saca la lengua.",
+					"en": "The snake sticks out its tongue.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "grenouille",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "grenouille",
+			"gender": "f",
+			"article": "la",
+			"plural": "grenouilles",
+			"translations": {
+				"es": "rana",
+				"en": "frog"
+			},
+			"definitions": {
+				"fr": "Amphibien sans queue à l'âge adulte, souvent doté de longues pattes arrière.",
+				"es": "Anfibio sin cola en la edad adulta y generalmente con patas traseras largas.",
+				"en": "Amphibian with no tail as an adult and often long back legs."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "rana",
+						"en": "frog"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La grenouille saute dans l'étang.",
+					"es": "La rana salta al estanque.",
+					"en": "The frog jumps into the pond.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On entend les grenouilles le soir.",
+					"es": "Se oye a las ranas por la noche.",
+					"en": "You can hear the frogs in the evening.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "abeille",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "abeille",
+			"gender": "f",
+			"article": "l'",
+			"plural": "abeilles",
+			"translations": {
+				"es": "abeja",
+				"en": "bee"
+			},
+			"definitions": {
+				"fr": "Insecte qui récolte du nectar et du pollen sur les fleurs.",
+				"es": "Insecto que recoge néctar y polen de las flores.",
+				"en": "Insect that collects nectar and pollen from flowers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "abeja",
+						"en": "bee"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Une abeille se pose sur une fleur.",
+					"es": "Una abeja se posa en una flor.",
+					"en": "A bee lands on a flower.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les abeilles rentrent à la ruche.",
+					"es": "Las abejas vuelven a la colmena.",
+					"en": "The bees return to the hive.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mouche",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "mouche",
+			"gender": "f",
+			"article": "la",
+			"plural": "mouches",
+			"translations": {
+				"es": "mosca",
+				"en": "fly"
+			},
+			"definitions": {
+				"fr": "Petit insecte à deux ailes qui bourdonne en volant.",
+				"es": "Insecto pequeño de dos alas que zumba al volar.",
+				"en": "Small two-winged insect that buzzes as it flies."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mosca",
+						"en": "fly"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Une mouche tourne autour de la lampe.",
+					"es": "Una mosca da vueltas alrededor de la lámpara.",
+					"en": "A fly circles the lamp.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ouvre la fenêtre pour faire sortir la mouche.",
+					"es": "Abro la ventana para que salga la mosca.",
+					"en": "I open the window to let the fly out.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fourmi",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "fourmi",
+			"gender": "f",
+			"article": "la",
+			"plural": "fourmis",
+			"translations": {
+				"es": "hormiga",
+				"en": "ant"
+			},
+			"definitions": {
+				"fr": "Petit insecte qui vit en colonie dans une fourmilière.",
+				"es": "Insecto pequeño que vive en colonias en un hormiguero.",
+				"en": "Small insect that lives in a colony in a nest."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hormiga",
+						"en": "ant"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Une fourmi transporte une miette de pain.",
+					"es": "Una hormiga lleva una miga de pan.",
+					"en": "An ant carries a breadcrumb.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les fourmis avancent en file.",
+					"es": "Las hormigas avanzan en fila.",
+					"en": "The ants move in a line.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "araignee",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "araignée",
+			"gender": "f",
+			"article": "l'",
+			"plural": "araignées",
+			"translations": {
+				"es": "araña",
+				"en": "spider"
+			},
+			"definitions": {
+				"fr": "Petit animal à huit pattes qui produit de la soie.",
+				"es": "Animal pequeño de ocho patas que produce seda.",
+				"en": "Small eight-legged animal that produces silk."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "araña",
+						"en": "spider"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'araignée tisse sa toile.",
+					"es": "La araña teje su tela.",
+					"en": "The spider spins its web.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai vu une araignée au plafond.",
+					"es": "Vi una araña en el techo.",
+					"en": "I saw a spider on the ceiling.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "papillon",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "papillon",
+			"gender": "m",
+			"article": "le",
+			"plural": "papillons",
+			"translations": {
+				"es": "mariposa",
+				"en": "butterfly"
+			},
+			"definitions": {
+				"fr": "Insecte à quatre ailes souvent colorées dont la larve est une chenille.",
+				"es": "Insecto de cuatro alas a menudo coloridas cuya larva es una oruga.",
+				"en": "Insect with four often colourful wings whose larva is a caterpillar."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mariposa",
+						"en": "butterfly"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un papillon jaune vole près des roses.",
+					"es": "Una mariposa amarilla vuela cerca de las rosas.",
+					"en": "A yellow butterfly flies near the roses.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La chenille devient un papillon.",
+					"es": "La oruga se convierte en mariposa.",
+					"en": "The caterpillar becomes a butterfly.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "herisson",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "hérisson",
+			"gender": "m",
+			"article": "le",
+			"plural": "hérissons",
+			"translations": {
+				"es": "erizo",
+				"en": "hedgehog"
+			},
+			"definitions": {
+				"fr": "Petit mammifère au dos couvert de piquants.",
+				"es": "Mamífero pequeño con la espalda cubierta de púas.",
+				"en": "Small mammal with a back covered in spines."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "erizo",
+						"en": "hedgehog"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le hérisson se met en boule.",
+					"es": "El erizo se hace una bola.",
+					"en": "The hedgehog curls into a ball.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un hérisson traverse le jardin la nuit.",
+					"es": "Un erizo cruza el jardín de noche.",
+					"en": "A hedgehog crosses the garden at night.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "loup",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "loup",
+			"gender": "m",
+			"article": "le",
+			"plural": "loups",
+			"feminine": {
+				"word": "louve",
+				"article": "la",
+				"plural": "louves"
+			},
+			"translations": {
+				"es": "lobo / loba",
+				"en": "wolf"
+			},
+			"definitions": {
+				"fr": "Animal sauvage de la famille du chien qui vit souvent en meute.",
+				"es": "Animal salvaje de la familia del perro que suele vivir en manada.",
+				"en": "Wild member of the dog family that often lives in a pack."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lobo / loba",
+						"en": "wolf"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "On entend un loup au loin.",
+					"es": "Se oye un lobo a lo lejos.",
+					"en": "We can hear a wolf in the distance.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La louve nourrit ses petits.",
+					"es": "La loba alimenta a sus crías.",
+					"en": "The female wolf feeds her pups.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "renard",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "renard",
+			"gender": "m",
+			"article": "le",
+			"plural": "renards",
+			"feminine": {
+				"word": "renarde",
+				"article": "la",
+				"plural": "renardes"
+			},
+			"translations": {
+				"es": "zorro / zorra",
+				"en": "fox"
+			},
+			"definitions": {
+				"fr": "Animal sauvage au museau fin et à la queue touffue.",
+				"es": "Animal silvestre de hocico fino y cola tupida.",
+				"en": "Wild animal with a narrow muzzle and a bushy tail."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "zorro / zorra",
+						"en": "fox"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le renard disparaît dans la forêt.",
+					"es": "El zorro desaparece en el bosque.",
+					"en": "The fox disappears into the forest.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La renarde sort de son terrier.",
+					"es": "La zorra sale de su madriguera.",
+					"en": "The female fox comes out of her den.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cerf",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "cerf",
+			"gender": "m",
+			"article": "le",
+			"plural": "cerfs",
+			"feminine": {
+				"word": "biche",
+				"article": "la",
+				"plural": "biches"
+			},
+			"translations": {
+				"es": "ciervo / cierva",
+				"en": "deer (stag)"
+			},
+			"definitions": {
+				"fr": "Mâle de la biche qui porte des bois une partie de l'année.",
+				"es": "Macho de la cierva que lleva astas parte del año.",
+				"en": "Male deer that has antlers for part of the year."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ciervo / cierva",
+						"en": "deer (stag)"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le cerf perd ses bois chaque année.",
+					"es": "El ciervo pierde las astas cada año.",
+					"en": "The stag sheds its antlers every year.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Une biche traverse la prairie.",
+					"es": "Una cierva cruza la pradera.",
+					"en": "A doe crosses the meadow.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ecureuil",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "écureuil",
+			"gender": "m",
+			"article": "l'",
+			"plural": "écureuils",
+			"translations": {
+				"es": "ardilla",
+				"en": "squirrel"
+			},
+			"definitions": {
+				"fr": "Petit rongeur souvent arboricole à la queue touffue.",
+				"es": "Roedor pequeño de cola tupida que suele vivir en los árboles.",
+				"en": "Small rodent with a bushy tail that often lives in trees."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ardilla",
+						"en": "squirrel"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'écureuil grimpe au tronc de l'arbre.",
+					"es": "La ardilla trepa por el tronco del árbol.",
+					"en": "The squirrel climbs up the tree trunk.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cet écureuil cache une noix.",
+					"es": "Esta ardilla esconde una nuez.",
+					"en": "This squirrel hides a walnut.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chauve-souris",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "chauve-souris",
+			"gender": "f",
+			"article": "la",
+			"plural": "chauves-souris",
+			"translations": {
+				"es": "murciélago",
+				"en": "bat"
+			},
+			"definitions": {
+				"fr": "Mammifère qui vole grâce à des ailes formées d'une fine peau.",
+				"es": "Mamífero que vuela con alas formadas por una membrana de piel.",
+				"en": "Mammal that flies using wings made of thin skin."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "murciélago",
+						"en": "bat"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Une chauve-souris sort de la grotte.",
+					"es": "Un murciélago sale de la cueva.",
+					"en": "A bat flies out of the cave.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les chauves-souris volent au-dessus du lac.",
+					"es": "Los murciélagos vuelan sobre el lago.",
+					"en": "The bats fly over the lake.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "hibou",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "hibou",
+			"gender": "m",
+			"article": "le",
+			"plural": "hiboux",
+			"translations": {
+				"es": "búho",
+				"en": "owl"
+			},
+			"definitions": {
+				"fr": "Oiseau de proie souvent nocturne avec deux touffes de plumes sur la tête.",
+				"es": "Ave rapaz a menudo nocturna con dos mechones de plumas en la cabeza.",
+				"en": "Often nocturnal bird of prey with two tufts of feathers on its head."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "búho",
+						"en": "owl"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le hibou tourne la tête.",
+					"es": "El búho gira la cabeza.",
+					"en": "The owl turns its head.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons entendu deux hiboux cette nuit.",
+					"es": "Anoche oímos dos búhos.",
+					"en": "We heard two owls last night.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tortue",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "tortue",
+			"gender": "f",
+			"article": "la",
+			"plural": "tortues",
+			"translations": {
+				"es": "tortuga",
+				"en": "turtle"
+			},
+			"definitions": {
+				"fr": "Reptile dont le corps est protégé par une carapace.",
+				"es": "Reptil cuyo cuerpo está protegido por un caparazón.",
+				"en": "Reptile with a protective shell."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tortuga",
+						"en": "turtle"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La tortue avance lentement.",
+					"es": "La tortuga avanza despacio.",
+					"en": "The turtle moves slowly.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les tortues marines pondent leurs œufs sur la plage.",
+					"es": "Las tortugas marinas ponen sus huevos en la playa.",
+					"en": "Sea turtles lay their eggs on the beach.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dauphin",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "dauphin",
+			"gender": "m",
+			"article": "le",
+			"plural": "dauphins",
+			"translations": {
+				"es": "delfín",
+				"en": "dolphin"
+			},
+			"definitions": {
+				"fr": "Mammifère aquatique qui vit souvent en groupe et remonte respirer à la surface.",
+				"es": "Mamífero acuático que suele vivir en grupo y sube a la superficie para respirar.",
+				"en": "Aquatic mammal that often lives in groups and surfaces to breathe."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "delfín",
+						"en": "dolphin"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un dauphin saute hors de l'eau.",
+					"es": "Un delfín salta fuera del agua.",
+					"en": "A dolphin jumps out of the water.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les dauphins nagent près du bateau.",
+					"es": "Los delfines nadan cerca del barco.",
+					"en": "The dolphins swim near the boat.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poussin",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "poussin",
+			"gender": "m",
+			"article": "le",
+			"plural": "poussins",
+			"translations": {
+				"es": "pollito",
+				"en": "chick"
+			},
+			"definitions": {
+				"fr": "Petit de la poule qui vient de sortir de l'œuf.",
+				"es": "Cría de la gallina recién salida del huevo.",
+				"en": "Young chicken that has recently hatched."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pollito",
+						"en": "chick"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le poussin suit la poule.",
+					"es": "El pollito sigue a la gallina.",
+					"en": "The chick follows the hen.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les poussins se tiennent au chaud sous les ailes de leur mère.",
+					"es": "Los pollitos se mantienen calientes bajo las alas de su madre.",
+					"en": "The chicks keep warm under their mother's wings.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "coq",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "coq",
+			"gender": "m",
+			"article": "le",
+			"plural": "coqs",
+			"translations": {
+				"es": "gallo",
+				"en": "rooster"
+			},
+			"definitions": {
+				"fr": "Mâle adulte de la poule.",
+				"es": "Macho adulto de la gallina.",
+				"en": "Adult male chicken."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gallo",
+						"en": "rooster"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le coq chante au lever du soleil.",
+					"es": "El gallo canta al amanecer.",
+					"en": "The rooster crows at sunrise.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce coq a une grande crête rouge.",
+					"es": "Este gallo tiene una gran cresta roja.",
+					"en": "This rooster has a large red comb.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chaton",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "chaton",
+			"gender": "m",
+			"article": "le",
+			"plural": "chatons",
+			"translations": {
+				"es": "gatito",
+				"en": "kitten"
+			},
+			"definitions": {
+				"fr": "Jeune chat.",
+				"es": "Cría del gato.",
+				"en": "Young cat."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "gatito",
+						"en": "kitten"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le chaton joue avec une balle.",
+					"es": "El gatito juega con una pelota.",
+					"en": "The kitten plays with a ball.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons adopté deux chatons.",
+					"es": "Adoptamos dos gatitos.",
+					"en": "We adopted two kittens.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "chiot",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "chiot",
+			"gender": "m",
+			"article": "le",
+			"plural": "chiots",
+			"translations": {
+				"es": "cachorro de perro",
+				"en": "puppy"
+			},
+			"definitions": {
+				"fr": "Jeune chien.",
+				"es": "Cría del perro.",
+				"en": "Young dog."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cachorro de perro",
+						"en": "puppy"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Notre chiot apprend à marcher en laisse.",
+					"es": "Nuestro cachorro aprende a caminar con correa.",
+					"en": "Our puppy is learning to walk on a lead.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les chiots dorment dans un panier.",
+					"es": "Los cachorros duermen en una cesta.",
+					"en": "The puppies sleep in a basket.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "baleine",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "baleine",
+			"gender": "f",
+			"article": "la",
+			"plural": "baleines",
+			"translations": {
+				"es": "ballena",
+				"en": "whale"
+			},
+			"definitions": {
+				"fr": "Grand mammifère marin qui respire par un ou deux orifices sur la tête.",
+				"es": "Gran mamífero marino que respira por uno o dos orificios en la cabeza.",
+				"en": "Large marine mammal that breathes through one or two blowholes on its head."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ballena",
+						"en": "whale"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La baleine remonte à la surface.",
+					"es": "La ballena sube a la superficie.",
+					"en": "The whale comes up to the surface.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On voit la queue de la baleine.",
+					"es": "Se ve la cola de la ballena.",
+					"en": "We can see the whale's tail.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "requin",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "requin",
+			"gender": "m",
+			"article": "le",
+			"plural": "requins",
+			"translations": {
+				"es": "tiburón",
+				"en": "shark"
+			},
+			"definitions": {
+				"fr": "Poisson au squelette de cartilage avec plusieurs fentes sur les côtés de la tête.",
+				"es": "Pez de esqueleto cartilaginoso con varias aberturas a los lados de la cabeza.",
+				"en": "Fish with a skeleton of cartilage and several gill slits on each side of its head."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tiburón",
+						"en": "shark"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le requin nage sous le bateau.",
+					"es": "El tiburón nada bajo el barco.",
+					"en": "The shark swims under the boat.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce documentaire parle des requins.",
+					"es": "Este documental trata sobre los tiburones.",
+					"en": "This documentary is about sharks.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "phoque",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "phoque",
+			"gender": "m",
+			"article": "le",
+			"plural": "phoques",
+			"translations": {
+				"es": "foca",
+				"en": "seal"
+			},
+			"definitions": {
+				"fr": "Mammifère marin aux membres en forme de nageoires qui se repose à terre ou sur la glace.",
+				"es": "Mamífero marino con aletas que descansa en tierra o sobre el hielo.",
+				"en": "Marine mammal with flippers that rests on land or ice."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "foca",
+						"en": "seal"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un phoque se repose sur un rocher.",
+					"es": "Una foca descansa sobre una roca.",
+					"en": "A seal rests on a rock.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les phoques plongent dans l'eau.",
+					"es": "Las focas se sumergen en el agua.",
+					"en": "The seals dive into the water.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "manchot",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "manchot",
+			"gender": "m",
+			"article": "le",
+			"plural": "manchots",
+			"translations": {
+				"es": "pingüino",
+				"en": "penguin"
+			},
+			"definitions": {
+				"fr": "Oiseau marin de l'hémisphère Sud qui nage avec ses ailes et ne vole pas.",
+				"es": "Ave marina del hemisferio sur que nada con las alas y no vuela.",
+				"en": "Flightless seabird of the Southern Hemisphere that uses its wings to swim."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pingüino",
+						"en": "penguin"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le manchot glisse sur le ventre.",
+					"es": "El pingüino se desliza sobre el vientre.",
+					"en": "The penguin slides on its belly.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les manchots nagent très vite.",
+					"es": "Los pingüinos nadan muy rápido.",
+					"en": "Penguins swim very fast.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "crocodile",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "crocodile",
+			"gender": "m",
+			"article": "le",
+			"plural": "crocodiles",
+			"translations": {
+				"es": "cocodrilo",
+				"en": "crocodile"
+			},
+			"definitions": {
+				"fr": "Grand reptile à longues mâchoires qui vit dans l'eau et sur terre.",
+				"es": "Reptil grande de mandíbulas largas que vive en el agua y en tierra.",
+				"en": "Large reptile with long jaws that lives in water and on land."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cocodrilo",
+						"en": "crocodile"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le crocodile reste immobile au soleil.",
+					"es": "El cocodrilo permanece inmóvil al sol.",
+					"en": "The crocodile lies still in the sun.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "On aperçoit les yeux du crocodile à la surface.",
+					"es": "Se ven los ojos del cocodrilo en la superficie.",
+					"en": "We can see the crocodile's eyes at the surface.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "girafe",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "girafe",
+			"gender": "f",
+			"article": "la",
+			"plural": "girafes",
+			"translations": {
+				"es": "jirafa",
+				"en": "giraffe"
+			},
+			"definitions": {
+				"fr": "Grand mammifère africain au cou très long et au pelage tacheté.",
+				"es": "Mamífero africano alto de cuello muy largo y pelaje manchado.",
+				"en": "Tall African mammal with a very long neck and a spotted coat."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "jirafa",
+						"en": "giraffe"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La girafe mange les feuilles en haut de l'arbre.",
+					"es": "La jirafa come las hojas de la copa del árbol.",
+					"en": "The giraffe eats the leaves at the top of the tree.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les girafes ont de longues jambes.",
+					"es": "Las jirafas tienen las patas largas.",
+					"en": "Giraffes have long legs.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "zebre",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "zèbre",
+			"gender": "m",
+			"article": "le",
+			"plural": "zèbres",
+			"translations": {
+				"es": "cebra",
+				"en": "zebra"
+			},
+			"definitions": {
+				"fr": "Animal africain proche du cheval au pelage rayé de noir et de blanc.",
+				"es": "Animal africano parecido al caballo con rayas blancas y negras.",
+				"en": "African relative of the horse with black and white stripes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cebra",
+						"en": "zebra"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un zèbre boit au bord de la rivière.",
+					"es": "Una cebra bebe a orillas del río.",
+					"en": "A zebra drinks by the river.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Chaque zèbre a des rayures différentes.",
+					"es": "Cada cebra tiene rayas diferentes.",
+					"en": "Each zebra has a different pattern of stripes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "kangourou",
+			"type": "noun",
+			"level": "a2",
+			"theme": "animals",
+			"status": "draft",
+			"word": "kangourou",
+			"gender": "m",
+			"article": "le",
+			"plural": "kangourous",
+			"translations": {
+				"es": "canguro",
+				"en": "kangaroo"
+			},
+			"definitions": {
+				"fr": "Mammifère qui se déplace par bonds et dont la femelle porte son petit dans une poche.",
+				"es": "Mamífero que se desplaza a saltos y cuya hembra lleva a la cría en una bolsa.",
+				"en": "Mammal that travels by hopping and carries its young in the mother's pouch."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "canguro",
+						"en": "kangaroo"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le kangourou fait de grands bonds.",
+					"es": "El canguro da grandes saltos.",
+					"en": "The kangaroo takes big leaps.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le petit kangourou sort la tête de la poche de sa mère.",
+					"es": "La cría de canguro asoma la cabeza por la bolsa de su madre.",
+					"en": "The baby kangaroo pokes its head out of its mother's pouch.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
