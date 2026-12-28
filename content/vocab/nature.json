@@ -967,6 +967,1110 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "rocher",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "rocher",
+			"gender": "m",
+			"article": "le",
+			"plural": "rochers",
+			"translations": {
+				"es": "roca",
+				"en": "rock"
+			},
+			"definitions": {
+				"fr": "Grande masse de pierre qui dépasse du sol ou de l'eau.",
+				"es": "Gran masa de piedra que sobresale del suelo o del agua.",
+				"en": "Large mass of stone rising from the ground or water."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "roca",
+						"en": "rock"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous nous asseyons sur un rocher près de la mer.",
+					"es": "Nos sentamos en una roca junto al mar.",
+					"en": "We sit on a rock by the sea.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les vagues frappent les rochers.",
+					"es": "Las olas golpean las rocas.",
+					"en": "The waves hit the rocks.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "colline",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "colline",
+			"gender": "f",
+			"article": "la",
+			"plural": "collines",
+			"translations": {
+				"es": "colina",
+				"en": "hill"
+			},
+			"definitions": {
+				"fr": "Élévation naturelle du terrain moins haute qu'une montagne.",
+				"es": "Elevación natural del terreno de menor altura que una montaña.",
+				"en": "Natural rise in the land lower than a mountain."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "colina",
+						"en": "hill"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le village est au sommet de la colline.",
+					"es": "El pueblo está en la cima de la colina.",
+					"en": "The village is at the top of the hill.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous descendons la colline à pied.",
+					"es": "Bajamos la colina a pie.",
+					"en": "We walk down the hill.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "champ",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "champ",
+			"gender": "m",
+			"article": "le",
+			"plural": "champs",
+			"translations": {
+				"es": "campo de cultivo",
+				"en": "field"
+			},
+			"definitions": {
+				"fr": "Terrain où l'on cultive des plantes.",
+				"es": "Terreno donde se cultivan plantas.",
+				"en": "Area of land used to grow crops."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "campo de cultivo",
+						"en": "field"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a un champ de blé derrière la maison.",
+					"es": "Hay un campo de trigo detrás de la casa.",
+					"en": "There's a wheat field behind the house.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le chemin passe entre deux champs.",
+					"es": "El camino pasa entre dos campos.",
+					"en": "The path runs between two fields.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "racine",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "racine",
+			"gender": "f",
+			"article": "la",
+			"plural": "racines",
+			"translations": {
+				"es": "raíz",
+				"en": "root"
+			},
+			"definitions": {
+				"fr": "Partie d'une plante qui la fixe au sol et absorbe l'eau.",
+				"es": "Parte de una planta que la fija al suelo y absorbe agua.",
+				"en": "Part of a plant that anchors it in the ground and absorbs water."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "raíz",
+						"en": "root"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les racines de cet arbre sont profondes.",
+					"es": "Las raíces de este árbol son profundas.",
+					"en": "The roots of this tree are deep.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Une racine traverse le chemin.",
+					"es": "Una raíz cruza el camino.",
+					"en": "A root runs across the path.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "branche",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "branche",
+			"gender": "f",
+			"article": "la",
+			"plural": "branches",
+			"translations": {
+				"es": "rama",
+				"en": "branch"
+			},
+			"definitions": {
+				"fr": "Partie d'un arbre qui pousse à partir du tronc ou d'une autre branche.",
+				"es": "Parte de un árbol que crece del tronco o de otra rama.",
+				"en": "Part of a tree that grows from its trunk or another branch."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "rama",
+						"en": "branch"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un oiseau se pose sur une branche.",
+					"es": "Un pájaro se posa en una rama.",
+					"en": "A bird lands on a branch.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le vent a cassé plusieurs branches.",
+					"es": "El viento rompió varias ramas.",
+					"en": "The wind broke several branches.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "graine",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "graine",
+			"gender": "f",
+			"article": "la",
+			"plural": "graines",
+			"translations": {
+				"es": "semilla",
+				"en": "seed"
+			},
+			"definitions": {
+				"fr": "Petite partie d'une plante qui peut donner une nouvelle plante.",
+				"es": "Parte pequeña de una planta de la que puede nacer otra.",
+				"en": "Small part of a plant that can grow into a new plant."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "semilla",
+						"en": "seed"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je plante trois graines dans un pot.",
+					"es": "Planto tres semillas en una maceta.",
+					"en": "I plant three seeds in a pot.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Cette graine vient d'un tournesol.",
+					"es": "Esta semilla viene de un girasol.",
+					"en": "This seed comes from a sunflower.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cascade",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "cascade",
+			"gender": "f",
+			"article": "la",
+			"plural": "cascades",
+			"translations": {
+				"es": "cascada",
+				"en": "waterfall"
+			},
+			"definitions": {
+				"fr": "Chute d'eau naturelle dans le cours d'une rivière ou d'un ruisseau.",
+				"es": "Caída natural de agua en un río o arroyo.",
+				"en": "Place where a river or stream falls over a drop."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cascada",
+						"en": "waterfall"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "On entend la cascade depuis le pont.",
+					"es": "Se oye la cascada desde el puente.",
+					"en": "You can hear the waterfall from the bridge.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le sentier mène à une petite cascade.",
+					"es": "El sendero lleva a una pequeña cascada.",
+					"en": "The trail leads to a small waterfall.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ruisseau",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "ruisseau",
+			"gender": "m",
+			"article": "le",
+			"plural": "ruisseaux",
+			"translations": {
+				"es": "arroyo",
+				"en": "stream"
+			},
+			"definitions": {
+				"fr": "Petit cours d'eau naturel.",
+				"es": "Curso natural de agua de poco caudal.",
+				"en": "Small natural flow of water."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "arroyo",
+						"en": "stream"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un ruisseau passe derrière notre jardin.",
+					"es": "Un arroyo pasa detrás de nuestro jardín.",
+					"en": "A stream runs behind our garden.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous traversons le ruisseau sur un petit pont.",
+					"es": "Cruzamos el arroyo por un puente pequeño.",
+					"en": "We cross the stream on a small bridge.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "etang",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "étang",
+			"gender": "m",
+			"article": "l'",
+			"plural": "étangs",
+			"translations": {
+				"es": "estanque",
+				"en": "pond"
+			},
+			"definitions": {
+				"fr": "Étendue d'eau généralement plus petite et moins profonde qu'un lac.",
+				"es": "Masa de agua generalmente más pequeña y menos profunda que un lago.",
+				"en": "Body of water usually smaller and shallower than a lake."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "estanque",
+						"en": "pond"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Des canards nagent dans l'étang.",
+					"es": "Unos patos nadan en el estanque.",
+					"en": "Ducks are swimming in the pond.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous faisons le tour de l'étang.",
+					"es": "Damos la vuelta al estanque.",
+					"en": "We walk around the pond.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cote",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "côte",
+			"gender": "f",
+			"article": "la",
+			"plural": "côtes",
+			"translations": {
+				"es": "costa",
+				"en": "coast"
+			},
+			"definitions": {
+				"fr": "Partie de la terre qui borde la mer.",
+				"es": "Franja de tierra que limita con el mar.",
+				"en": "Land along the edge of the sea."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "costa",
+						"en": "coast"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous longeons la côte à vélo.",
+					"es": "Recorremos la costa en bicicleta.",
+					"en": "We cycle along the coast.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Depuis le bateau, on voit la côte.",
+					"es": "Desde el barco se ve la costa.",
+					"en": "You can see the coast from the boat.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "vallee",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "vallée",
+			"gender": "f",
+			"article": "la",
+			"plural": "vallées",
+			"translations": {
+				"es": "valle",
+				"en": "valley"
+			},
+			"definitions": {
+				"fr": "Terrain bas entre des collines ou des montagnes.",
+				"es": "Terreno bajo entre colinas o montañas.",
+				"en": "Low land between hills or mountains."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "valle",
+						"en": "valley"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Une rivière traverse la vallée.",
+					"es": "Un río atraviesa el valle.",
+					"en": "A river runs through the valley.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le brouillard couvre le fond de la vallée.",
+					"es": "La niebla cubre el fondo del valle.",
+					"en": "Fog covers the valley floor.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "falaise",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "falaise",
+			"gender": "f",
+			"article": "la",
+			"plural": "falaises",
+			"translations": {
+				"es": "acantilado",
+				"en": "cliff"
+			},
+			"definitions": {
+				"fr": "Paroi rocheuse haute et presque verticale, souvent au bord de la mer.",
+				"es": "Pared rocosa alta y casi vertical, a menudo junto al mar.",
+				"en": "High, almost vertical rock face, often beside the sea."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "acantilado",
+						"en": "cliff"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les falaises sont blanches.",
+					"es": "Los acantilados son blancos.",
+					"en": "The cliffs are white.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La plage est au pied de la falaise.",
+					"es": "La playa está al pie del acantilado.",
+					"en": "The beach is at the foot of the cliff.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "desert",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "désert",
+			"gender": "m",
+			"article": "le",
+			"plural": "déserts",
+			"translations": {
+				"es": "desierto",
+				"en": "desert"
+			},
+			"definitions": {
+				"fr": "Région très sèche où il pleut rarement.",
+				"es": "Región muy seca donde llueve pocas veces.",
+				"en": "Very dry region with little rainfall."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "desierto",
+						"en": "desert"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il fait froid la nuit dans ce désert.",
+					"es": "Hace frío por la noche en este desierto.",
+					"en": "It's cold at night in this desert.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous avons vu des dunes dans le désert.",
+					"es": "Vimos dunas en el desierto.",
+					"en": "We saw dunes in the desert.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ecorce",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "écorce",
+			"gender": "f",
+			"article": "l'",
+			"plural": "écorces",
+			"translations": {
+				"es": "corteza",
+				"en": "bark"
+			},
+			"definitions": {
+				"fr": "Couche extérieure qui protège le tronc et les branches d'un arbre.",
+				"es": "Capa exterior que protege el tronco y las ramas de un árbol.",
+				"en": "Outer layer that protects a tree's trunk and branches."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "corteza",
+						"en": "bark"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'écorce de ce pin est rugueuse.",
+					"es": "La corteza de este pino es áspera.",
+					"en": "The bark of this pine tree is rough.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un insecte se cache sous l'écorce.",
+					"es": "Un insecto se esconde bajo la corteza.",
+					"en": "An insect is hiding under the bark.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "petale",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "pétale",
+			"gender": "m",
+			"article": "le",
+			"plural": "pétales",
+			"translations": {
+				"es": "pétalo",
+				"en": "petal"
+			},
+			"definitions": {
+				"fr": "Une des parties souvent colorées qui entourent le centre d'une fleur.",
+				"es": "Cada una de las partes generalmente de colores que rodean el centro de una flor.",
+				"en": "One of the often colourful parts around the centre of a flower."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pétalo",
+						"en": "petal"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cette fleur a cinq pétales blancs.",
+					"es": "Esta flor tiene cinco pétalos blancos.",
+					"en": "This flower has five white petals.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un pétale est tombé sur la table.",
+					"es": "Un pétalo cayó sobre la mesa.",
+					"en": "A petal fell on the table.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "epine",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "épine",
+			"gender": "f",
+			"article": "l'",
+			"plural": "épines",
+			"translations": {
+				"es": "espina",
+				"en": "thorn"
+			},
+			"definitions": {
+				"fr": "Pointe dure qui pousse sur certaines plantes.",
+				"es": "Punta dura que crece en algunas plantas.",
+				"en": "Sharp point that grows on some plants."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "espina",
+						"en": "thorn"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Cette plante a de longues épines.",
+					"es": "Esta planta tiene espinas largas.",
+					"en": "This plant has long thorns.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Une épine a troué mon gant.",
+					"es": "Una espina perforó mi guante.",
+					"en": "A thorn made a hole in my glove.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "vague",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "vague",
+			"gender": "f",
+			"article": "la",
+			"plural": "vagues",
+			"translations": {
+				"es": "ola",
+				"en": "wave"
+			},
+			"definitions": {
+				"fr": "Mouvement de l'eau qui monte et descend en avançant.",
+				"es": "Movimiento del agua que sube y baja mientras avanza.",
+				"en": "Moving rise and fall of the water's surface."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ola",
+						"en": "wave"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les vagues sont hautes ce matin.",
+					"es": "Las olas están altas esta mañana.",
+					"en": "The waves are high this morning.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Une vague a mouillé mes pieds.",
+					"es": "Una ola me mojó los pies.",
+					"en": "A wave got my feet wet.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "paysage",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "paysage",
+			"gender": "m",
+			"article": "le",
+			"plural": "paysages",
+			"translations": {
+				"es": "paisaje",
+				"en": "landscape"
+			},
+			"definitions": {
+				"fr": "Ensemble des éléments d'un lieu que l'on voit depuis un point donné.",
+				"es": "Conjunto de elementos de un lugar que se ven desde un punto.",
+				"en": "Features of an area seen from a particular spot."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "paisaje",
+						"en": "landscape"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous admirons le paysage depuis le train.",
+					"es": "Admiramos el paisaje desde el tren.",
+					"en": "We admire the landscape from the train.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le paysage change après le pont.",
+					"es": "El paisaje cambia después del puente.",
+					"en": "The landscape changes after the bridge.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "prairie",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "prairie",
+			"gender": "f",
+			"article": "la",
+			"plural": "prairies",
+			"translations": {
+				"es": "pradera",
+				"en": "meadow"
+			},
+			"definitions": {
+				"fr": "Terrain couvert d'herbe où poussent souvent des fleurs sauvages.",
+				"es": "Terreno cubierto de hierba donde suelen crecer flores silvestres.",
+				"en": "Grassy area where wildflowers often grow."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pradera",
+						"en": "meadow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les chevaux courent dans la prairie.",
+					"es": "Los caballos corren por la pradera.",
+					"en": "The horses run through the meadow.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Au printemps, la prairie est pleine de fleurs.",
+					"es": "En primavera la pradera está llena de flores.",
+					"en": "In spring the meadow is full of flowers.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sentier",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "sentier",
+			"gender": "m",
+			"article": "le",
+			"plural": "sentiers",
+			"translations": {
+				"es": "sendero",
+				"en": "path"
+			},
+			"definitions": {
+				"fr": "Chemin étroit que l'on suit à pied.",
+				"es": "Camino estrecho que se recorre a pie.",
+				"en": "Narrow path for walking."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sendero",
+						"en": "path"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce sentier mène au lac.",
+					"es": "Este sendero lleva al lago.",
+					"en": "This path leads to the lake.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous suivons le sentier jusqu'au village.",
+					"es": "Seguimos el sendero hasta el pueblo.",
+					"en": "We follow the path to the village.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "grotte",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "grotte",
+			"gender": "f",
+			"article": "la",
+			"plural": "grottes",
+			"translations": {
+				"es": "cueva",
+				"en": "cave"
+			},
+			"definitions": {
+				"fr": "Cavité naturelle dans la roche.",
+				"es": "Cavidad natural en la roca.",
+				"en": "Natural hollow in rock."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cueva",
+						"en": "cave"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'entrée de la grotte est étroite.",
+					"es": "La entrada de la cueva es estrecha.",
+					"en": "The cave entrance is narrow.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous visitons la grotte avec un guide.",
+					"es": "Visitamos la cueva con un guía.",
+					"en": "We visit the cave with a guide.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "volcan",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "volcan",
+			"gender": "m",
+			"article": "le",
+			"plural": "volcans",
+			"translations": {
+				"es": "volcán",
+				"en": "volcano"
+			},
+			"definitions": {
+				"fr": "Ouverture dans la terre par laquelle peuvent sortir de la lave et des gaz, et relief qui se forme autour.",
+				"es": "Abertura de la tierra por la que pueden salir lava y gases y relieve que se forma a su alrededor.",
+				"en": "Opening in the earth where lava and gases can escape, and the landform around it."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "volcán",
+						"en": "volcano"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "On voit le volcan depuis la plage.",
+					"es": "Se ve el volcán desde la playa.",
+					"en": "You can see the volcano from the beach.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a plusieurs volcans sur cette île.",
+					"es": "Hay varios volcanes en esta isla.",
+					"en": "There are several volcanoes on this island.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "boue",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "boue",
+			"gender": "f",
+			"article": "la",
+			"plural": "boues",
+			"translations": {
+				"es": "barro",
+				"en": "mud"
+			},
+			"definitions": {
+				"fr": "Mélange mou de terre et d'eau.",
+				"es": "Mezcla blanda de tierra y agua.",
+				"en": "Soft mixture of earth and water."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "barro",
+						"en": "mud"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes bottes sont couvertes de boue.",
+					"es": "Mis botas están cubiertas de barro.",
+					"en": "My boots are covered in mud.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le vélo est resté coincé dans la boue.",
+					"es": "La bicicleta se quedó atascada en el barro.",
+					"en": "The bike got stuck in the mud.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poussiere",
+			"type": "noun",
+			"level": "a2",
+			"theme": "nature",
+			"status": "draft",
+			"word": "poussière",
+			"gender": "f",
+			"article": "la",
+			"plural": "poussières",
+			"translations": {
+				"es": "polvo",
+				"en": "dust"
+			},
+			"definitions": {
+				"fr": "Très petites particules qui flottent dans l'air ou se déposent sur les surfaces.",
+				"es": "Partículas diminutas que flotan en el aire o se depositan en superficies.",
+				"en": "Tiny particles that float in the air or settle on surfaces."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "polvo",
+						"en": "dust"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il y a de la poussière sur les étagères.",
+					"es": "Hay polvo en los estantes.",
+					"en": "There's dust on the shelves.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le vent soulève la poussière du chemin.",
+					"es": "El viento levanta el polvo del camino.",
+					"en": "The wind blows dust up from the path.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
