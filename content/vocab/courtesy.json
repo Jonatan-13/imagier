@@ -1571,6 +1571,282 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "prenez-soin-de-vous",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "prenez soin de vous",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "cuídese / cuídense",
+				"en": "take care"
+			},
+			"definitions": {
+				"fr": "Formule pour souhaiter à quelqu'un de veiller sur sa santé en prenant congé.",
+				"es": "Despedida para desear que alguien cuide de su salud.",
+				"en": "Farewell wishing someone well and encouraging them to look after themselves."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuídese / cuídense",
+						"en": "take care"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Au revoir, madame, prenez soin de vous !",
+					"es": "¡Adiós, señora, cuídese!",
+					"en": "Goodbye, madam, take care!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Prenez soin de vous et à bientôt !",
+					"es": "¡Cuídense y hasta pronto!",
+					"en": "Take care and see you soon!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bon-retablissement",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bon rétablissement",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "que te mejores",
+				"en": "get well soon"
+			},
+			"definitions": {
+				"fr": "Souhait de guérison adressé à une personne malade ou blessée.",
+				"es": "Deseo de recuperación para una persona enferma o herida.",
+				"en": "Wish for someone to recover from illness or injury."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "que te mejores",
+						"en": "get well soon"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bon rétablissement, Léa !",
+					"es": "¡Que te mejores, Léa!",
+					"en": "Get well soon, Léa!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous vous souhaitons un bon rétablissement.",
+					"es": "Le deseamos una pronta recuperación.",
+					"en": "We wish you a speedy recovery.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "apres-vous",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "après vous",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "después de usted",
+				"en": "after you"
+			},
+			"definitions": {
+				"fr": "Formule de politesse pour laisser passer quelqu'un en premier.",
+				"es": "Expresión de cortesía para dejar pasar primero a otra persona.",
+				"en": "Polite way to let someone go first."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "después de usted",
+						"en": "after you"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Après vous, monsieur !",
+					"es": "¡Después de usted, señor!",
+					"en": "After you, sir!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je vous tiens la porte. Après vous !",
+					"es": "Le sostengo la puerta. ¡Después de usted!",
+					"en": "I'll hold the door. After you!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "servez-vous",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "servez-vous",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "sírvase / sírvanse",
+				"en": "help yourself"
+			},
+			"definitions": {
+				"fr": "Invitation à prendre soi-même ce qui est proposé.",
+				"es": "Invitación a tomar lo que se ofrece.",
+				"en": "Invitation to take what is offered."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sírvase / sírvanse",
+						"en": "help yourself"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le café est prêt, servez-vous !",
+					"es": "¡El café está listo, sírvanse!",
+					"en": "The coffee is ready, help yourselves!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Servez-vous, il reste du gâteau.",
+					"es": "Sírvase, queda pastel.",
+					"en": "Help yourself, there's cake left.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "faites-comme-chez-vous",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "faites comme chez vous",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "siéntase como en casa",
+				"en": "make yourself at home"
+			},
+			"definitions": {
+				"fr": "Invitation à se mettre à l'aise chez quelqu'un.",
+				"es": "Invitación a sentirse a gusto en casa de otra persona.",
+				"en": "Invitation to relax in someone else's home."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "siéntase como en casa",
+						"en": "make yourself at home"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Entrez et faites comme chez vous !",
+					"es": "¡Entre y siéntase como en casa!",
+					"en": "Come in and make yourself at home!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Faites comme chez vous, la cuisine est à droite.",
+					"es": "Siéntanse como en casa, la cocina está a la derecha.",
+					"en": "Make yourselves at home, the kitchen is on the right.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bon-sejour",
+			"type": "phrase",
+			"level": "a2",
+			"theme": "courtesy",
+			"status": "draft",
+			"word": "bon séjour",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "que disfrute de su estancia",
+				"en": "enjoy your stay"
+			},
+			"definitions": {
+				"fr": "Souhait adressé à une personne qui passe quelque temps dans un lieu.",
+				"es": "Buen deseo para alguien que pasa un tiempo en un lugar.",
+				"en": "Wish for someone to enjoy their time in a place."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "que disfrute de su estancia",
+						"en": "enjoy your stay"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Bon séjour à Paris !",
+					"es": "¡Que disfrute de su estancia en París!",
+					"en": "Enjoy your stay in Paris!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Voici votre clé. Bon séjour !",
+					"es": "Aquí tiene su llave. ¡Que disfrute de su estancia!",
+					"en": "Here's your key. Enjoy your stay!",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
