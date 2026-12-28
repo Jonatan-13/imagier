@@ -1,0 +1,926 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "space",
+	"entries": [
+		{
+			"id": "en-haut",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "en haut",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "arriba",
+				"en": "up / at the top"
+			},
+			"definitions": {
+				"fr": "Dans la partie supérieure d'un lieu ou d'un objet.",
+				"es": "En la parte superior de un lugar o de un objeto.",
+				"en": "In the upper part of a place or object."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "arriba",
+						"en": "up / at the top"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma chambre est en haut.",
+					"es": "Mi habitación está arriba.",
+					"en": "My room is upstairs.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Écris ton nom en haut de la page.",
+					"es": "Escribe tu nombre en la parte superior de la página.",
+					"en": "Write your name at the top of the page.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "en-bas",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "en bas",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "abajo",
+				"en": "down / at the bottom"
+			},
+			"definitions": {
+				"fr": "Dans la partie inférieure d'un lieu ou d'un objet.",
+				"es": "En la parte inferior de un lugar o de un objeto.",
+				"en": "In the lower part of a place or object."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "abajo",
+						"en": "down / at the bottom"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je t'attends en bas.",
+					"es": "Te espero abajo.",
+					"en": "I'll wait for you downstairs.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La date est en bas de la page.",
+					"es": "La fecha está al pie de la página.",
+					"en": "The date is at the bottom of the page.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "au-dessus-de",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "au-dessus de",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "encima de",
+				"en": "above"
+			},
+			"definitions": {
+				"fr": "À une position plus haute que quelque chose.",
+				"es": "En una posición más alta que otra cosa.",
+				"en": "At a higher position than something."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "encima de",
+						"en": "above"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La lampe est au-dessus de la table.",
+					"es": "La lámpara está encima de la mesa.",
+					"en": "The lamp is above the table.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Un avion passe au-dessus du village.",
+					"es": "Un avión pasa por encima del pueblo.",
+					"en": "A plane flies over the village.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "en-dessous-de",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "en dessous de",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "debajo de",
+				"en": "below"
+			},
+			"definitions": {
+				"fr": "À une position plus basse que quelque chose.",
+				"es": "En una posición más baja que otra cosa.",
+				"en": "At a lower position than something."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "debajo de",
+						"en": "below"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La date est en dessous du titre.",
+					"es": "La fecha está debajo del título.",
+					"en": "The date is below the title.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Écris en dessous de la photo.",
+					"es": "Escribe debajo de la foto.",
+					"en": "Write below the photo.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sous",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "sous",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "debajo de",
+				"en": "under"
+			},
+			"definitions": {
+				"fr": "À une position plus basse, souvent directement au-dessous d'un objet.",
+				"es": "En una posición inferior, a menudo justo debajo de un objeto.",
+				"en": "In a lower position, often directly beneath an object."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "debajo de",
+						"en": "under"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le chat dort sous le lit.",
+					"es": "El gato duerme debajo de la cama.",
+					"en": "The cat sleeps under the bed.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bateau passe sous le pont.",
+					"es": "El barco pasa bajo el puente.",
+					"en": "The boat passes under the bridge.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sur",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "sur",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "sobre",
+				"en": "on"
+			},
+			"definitions": {
+				"fr": "En contact avec une surface.",
+				"es": "En contacto con una superficie.",
+				"en": "In contact with a surface."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sobre",
+						"en": "on"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le livre est sur la table.",
+					"es": "El libro está sobre la mesa.",
+					"en": "The book is on the table.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il y a une photo sur le mur.",
+					"es": "Hay una foto en la pared.",
+					"en": "There's a photo on the wall.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dans",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "dans",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "en / dentro de",
+				"en": "in"
+			},
+			"definitions": {
+				"fr": "À l'intérieur d'un lieu ou d'un objet.",
+				"es": "En el interior de un lugar u objeto.",
+				"en": "Within a place or object."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "en / dentro de",
+						"en": "in"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les clés sont dans mon sac.",
+					"es": "Las llaves están en mi bolso.",
+					"en": "The keys are in my bag.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous sommes dans la cuisine.",
+					"es": "Estamos en la cocina.",
+					"en": "We're in the kitchen.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dedans",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "dedans",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "dentro",
+				"en": "inside"
+			},
+			"definitions": {
+				"fr": "À l'intérieur d'un endroit déjà connu.",
+				"es": "En el interior de un lugar ya conocido.",
+				"en": "Inside a place already understood from context."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dentro",
+						"en": "inside"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ouvre la boîte. Qu'est-ce qu'il y a dedans ?",
+					"es": "Abre la caja. ¿Qué hay dentro?",
+					"en": "Open the box. What's inside?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il pleut, on reste dedans.",
+					"es": "Llueve, nos quedamos dentro.",
+					"en": "It's raining, so we're staying inside.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dehors",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "dehors",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "fuera",
+				"en": "outside"
+			},
+			"definitions": {
+				"fr": "À l'extérieur d'un lieu.",
+				"es": "En el exterior de un lugar.",
+				"en": "In the open air or outside a place."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "fuera",
+						"en": "outside"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Les enfants jouent dehors.",
+					"es": "Los niños juegan afuera.",
+					"en": "The children are playing outside.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il fait froid dehors.",
+					"es": "Hace frío afuera.",
+					"en": "It's cold outside.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "devant",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "devant",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "delante de",
+				"en": "in front of"
+			},
+			"definitions": {
+				"fr": "Du côté de la face avant de quelque chose.",
+				"es": "En la parte delantera de algo.",
+				"en": "On the front side of something."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "delante de",
+						"en": "in front of"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bus s'arrête devant l'école.",
+					"es": "El autobús para delante de la escuela.",
+					"en": "The bus stops in front of the school.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je suis devant la porte.",
+					"es": "Estoy delante de la puerta.",
+					"en": "I'm in front of the door.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "derriere",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "derrière",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "detrás de",
+				"en": "behind"
+			},
+			"definitions": {
+				"fr": "Du côté arrière de quelque chose.",
+				"es": "En la parte posterior de algo.",
+				"en": "On the back side of something."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "detrás de",
+						"en": "behind"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le jardin est derrière la maison.",
+					"es": "El jardín está detrás de la casa.",
+					"en": "The garden is behind the house.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Qui est derrière toi ?",
+					"es": "¿Quién está detrás de ti?",
+					"en": "Who's behind you?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "entre",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "entre",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "entre",
+				"en": "between"
+			},
+			"definitions": {
+				"fr": "Dans l'espace qui sépare deux choses.",
+				"es": "En el espacio que separa dos cosas.",
+				"en": "In the space separating two things."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "entre",
+						"en": "between"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je suis entre Paul et Léa.",
+					"es": "Estoy entre Paul y Léa.",
+					"en": "I'm between Paul and Léa.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La pharmacie est entre la banque et le café.",
+					"es": "La farmacia está entre el banco y el café.",
+					"en": "The pharmacy is between the bank and the café.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "a-cote-de",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "à côté de",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "al lado de",
+				"en": "next to"
+			},
+			"definitions": {
+				"fr": "Tout près, sur le côté.",
+				"es": "Muy cerca, a un lado.",
+				"en": "Immediately beside someone or something."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "al lado de",
+						"en": "next to"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Viens à côté de moi.",
+					"es": "Ven a mi lado.",
+					"en": "Come next to me.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le cinéma est à côté du musée.",
+					"es": "El cine está al lado del museo.",
+					"en": "The cinema is next to the museum.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pres-de",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "près de",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "cerca de",
+				"en": "near"
+			},
+			"definitions": {
+				"fr": "À une courte distance de.",
+				"es": "A poca distancia de.",
+				"en": "A short distance from."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cerca de",
+						"en": "near"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'habite près de la gare.",
+					"es": "Vivo cerca de la estación.",
+					"en": "I live near the station.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le vélo est près du mur.",
+					"es": "La bicicleta está cerca de la pared.",
+					"en": "The bicycle is near the wall.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "loin-de",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "loin de",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "lejos de",
+				"en": "far from"
+			},
+			"definitions": {
+				"fr": "À une grande distance de.",
+				"es": "A gran distancia de.",
+				"en": "A long distance from."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lejos de",
+						"en": "far from"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'aéroport est loin du centre.",
+					"es": "El aeropuerto está lejos del centro.",
+					"en": "The airport is far from the centre.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tu habites loin de l'école ?",
+					"es": "¿Vives lejos de la escuela?",
+					"en": "Do you live far from school?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "a-gauche",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "à gauche",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "a la izquierda",
+				"en": "on the left"
+			},
+			"definitions": {
+				"fr": "Du côté opposé à la droite.",
+				"es": "En el lado opuesto a la derecha.",
+				"en": "On the side opposite the right."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "a la izquierda",
+						"en": "on the left"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La sortie est à gauche.",
+					"es": "La salida está a la izquierda.",
+					"en": "The exit is on the left.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Tournez à gauche au feu.",
+					"es": "Gire a la izquierda en el semáforo.",
+					"en": "Turn left at the traffic light.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "a-droite",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "à droite",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "a la derecha",
+				"en": "on the right"
+			},
+			"definitions": {
+				"fr": "Du côté opposé à la gauche.",
+				"es": "En el lado opuesto a la izquierda.",
+				"en": "On the side opposite the left."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "a la derecha",
+						"en": "on the right"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La banque est à droite.",
+					"es": "El banco está a la derecha.",
+					"en": "The bank is on the right.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Prends la première rue à droite.",
+					"es": "Toma la primera calle a la derecha.",
+					"en": "Take the first street on the right.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tout-droit",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "tout droit",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "todo recto",
+				"en": "straight ahead"
+			},
+			"definitions": {
+				"fr": "Sans changer de direction.",
+				"es": "Sin cambiar de dirección.",
+				"en": "Without changing direction."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "todo recto",
+						"en": "straight ahead"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Allez tout droit.",
+					"es": "Siga todo recto.",
+					"en": "Go straight ahead.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Continue tout droit jusqu'au pont.",
+					"es": "Sigue recto hasta el puente.",
+					"en": "Keep going straight until you reach the bridge.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ici",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "ici",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "aquí",
+				"en": "here"
+			},
+			"definitions": {
+				"fr": "À l'endroit où se trouve la personne qui parle.",
+				"es": "En el lugar donde está quien habla.",
+				"en": "At the speaker's location."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "aquí",
+						"en": "here"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Viens ici !",
+					"es": "¡Ven aquí!",
+					"en": "Come here!",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je travaille ici.",
+					"es": "Trabajo aquí.",
+					"en": "I work here.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "la",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "space",
+			"status": "draft",
+			"word": "là",
+			"grammar": {
+				"kind": "fixed"
+			},
+			"translations": {
+				"es": "ahí / allí",
+				"en": "there"
+			},
+			"definitions": {
+				"fr": "À l'endroit que l'on montre ou dont on parle.",
+				"es": "En el lugar que se señala o se menciona.",
+				"en": "At the place being pointed out or discussed."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ahí / allí",
+						"en": "there"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Pose ton sac là.",
+					"es": "Deja tu bolso ahí.",
+					"en": "Put your bag there.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La gare est là, en face.",
+					"es": "La estación está allí, enfrente.",
+					"en": "The station is there, across the street.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}

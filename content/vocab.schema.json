@@ -24,7 +24,8 @@
 				"body",
 				"emotions",
 				"time",
-				"transport"
+				"transport",
+				"space"
 			]
 		},
 		"entries": {
@@ -64,7 +65,8 @@
 									"body",
 									"emotions",
 									"time",
-									"transport"
+									"transport",
+									"space"
 								]
 							},
 							"status": {
@@ -340,7 +342,8 @@
 									"body",
 									"emotions",
 									"time",
-									"transport"
+									"transport",
+									"space"
 								]
 							},
 							"status": {
@@ -617,7 +620,8 @@
 									"body",
 									"emotions",
 									"time",
-									"transport"
+									"transport",
+									"space"
 								]
 							},
 							"status": {
@@ -851,7 +855,8 @@
 									"body",
 									"emotions",
 									"time",
-									"transport"
+									"transport",
+									"space"
 								]
 							},
 							"status": {
@@ -1062,7 +1067,8 @@
 									"body",
 									"emotions",
 									"time",
-									"transport"
+									"transport",
+									"space"
 								]
 							},
 							"status": {
