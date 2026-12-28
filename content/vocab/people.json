@@ -2856,6 +2856,259 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "responsable",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "responsable",
+			"gender": "mf",
+			"articles": [
+				"le",
+				"la"
+			],
+			"plural": "responsables",
+			"translations": {
+				"es": "responsable",
+				"en": "manager"
+			},
+			"definitions": {
+				"fr": "Personne qui dirige une équipe ou un service.",
+				"es": "Persona que dirige un equipo o un departamento.",
+				"en": "Person in charge of a team or department."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "responsable",
+						"en": "manager"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je voudrais parler à la responsable du magasin.",
+					"es": "Quisiera hablar con la responsable de la tienda.",
+					"en": "I'd like to speak to the shop manager.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le responsable organise une réunion chaque lundi.",
+					"es": "El responsable organiza una reunión cada lunes.",
+					"en": "The manager holds a meeting every Monday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "employe",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "employé",
+			"gender": "m",
+			"article": "l'",
+			"plural": "employés",
+			"feminine": {
+				"word": "employée",
+				"article": "l'",
+				"plural": "employées"
+			},
+			"translations": {
+				"es": "empleado / empleada",
+				"en": "employee"
+			},
+			"definitions": {
+				"fr": "Personne qui travaille pour un employeur en échange d'un salaire.",
+				"es": "Persona que trabaja para un empleador a cambio de un salario.",
+				"en": "Person who works for an employer for pay."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "empleado / empleada",
+						"en": "employee"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un employé de la banque m'a aidé.",
+					"es": "Un empleado del banco me ayudó.",
+					"en": "A bank employee helped me.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La nouvelle employée commence lundi.",
+					"es": "La nueva empleada empieza el lunes.",
+					"en": "The new employee starts on Monday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "employeur",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "employeur",
+			"gender": "m",
+			"article": "l'",
+			"plural": "employeurs",
+			"feminine": {
+				"word": "employeuse",
+				"article": "l'",
+				"plural": "employeuses"
+			},
+			"translations": {
+				"es": "empleador / empleadora",
+				"en": "employer"
+			},
+			"definitions": {
+				"fr": "Personne ou organisation qui embauche et paie des salariés.",
+				"es": "Persona u organización que contrata y paga a trabajadores.",
+				"en": "Person or organisation that hires and pays workers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "empleador / empleadora",
+						"en": "employer"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon employeur paie une partie de mon abonnement de train.",
+					"es": "Mi empleador paga parte de mi abono de tren.",
+					"en": "My employer pays part of the cost of my rail pass.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Son employeuse lui propose un nouveau contrat.",
+					"es": "Su empleadora le ofrece un nuevo contrato.",
+					"en": "Her employer offers her a new contract.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "mecanicien",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "mécanicien",
+			"gender": "m",
+			"article": "le",
+			"plural": "mécaniciens",
+			"feminine": {
+				"word": "mécanicienne",
+				"article": "la",
+				"plural": "mécaniciennes"
+			},
+			"translations": {
+				"es": "mecánico / mecánica",
+				"en": "mechanic"
+			},
+			"definitions": {
+				"fr": "Personne dont le métier est d'entretenir et de réparer des véhicules ou des machines.",
+				"es": "Persona que se dedica al mantenimiento y la reparación de vehículos o máquinas.",
+				"en": "Person who services and repairs vehicles or machines."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mecánico / mecánica",
+						"en": "mechanic"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le mécanicien vérifie les freins.",
+					"es": "El mecánico revisa los frenos.",
+					"en": "The mechanic checks the brakes.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La mécanicienne a réparé ma voiture hier.",
+					"es": "La mecánica reparó mi coche ayer.",
+					"en": "The mechanic repaired my car yesterday.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "retraite",
+			"type": "noun",
+			"level": "a2",
+			"theme": "people",
+			"status": "draft",
+			"word": "retraité",
+			"gender": "m",
+			"article": "le",
+			"plural": "retraités",
+			"feminine": {
+				"word": "retraitée",
+				"article": "la",
+				"plural": "retraitées"
+			},
+			"translations": {
+				"es": "jubilado / jubilada",
+				"en": "retiree"
+			},
+			"definitions": {
+				"fr": "Personne qui a terminé sa vie professionnelle et pris sa retraite.",
+				"es": "Persona que ha terminado su vida laboral y se ha jubilado.",
+				"en": "Person who has retired from working life."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "jubilado / jubilada",
+						"en": "retiree"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce retraité donne des cours de dessin.",
+					"es": "Este jubilado da clases de dibujo.",
+					"en": "This retiree teaches drawing.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Une retraitée de mon quartier organise des promenades.",
+					"es": "Una jubilada de mi barrio organiza paseos.",
+					"en": "A retiree in my neighbourhood organises walks.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
