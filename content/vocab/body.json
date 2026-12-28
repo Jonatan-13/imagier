@@ -927,6 +927,1202 @@
 					"status": "draft"
 				}
 			]
+		},
+		{
+			"id": "langue",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "langue",
+			"gender": "f",
+			"article": "la",
+			"plural": "langues",
+			"translations": {
+				"es": "lengua",
+				"en": "tongue"
+			},
+			"definitions": {
+				"fr": "Organe mobile de la bouche qui sert à goûter et à parler.",
+				"es": "Órgano móvil de la boca que sirve para saborear y hablar.",
+				"en": "Moving part of the mouth used for tasting and speaking."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "lengua",
+						"en": "tongue"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le médecin me demande de tirer la langue.",
+					"es": "El médico me pide que saque la lengua.",
+					"en": "The doctor asks me to stick out my tongue.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je me suis mordu la langue.",
+					"es": "Me mordí la lengua.",
+					"en": "I bit my tongue.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "coude",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "coude",
+			"gender": "m",
+			"article": "le",
+			"plural": "coudes",
+			"translations": {
+				"es": "codo",
+				"en": "elbow"
+			},
+			"definitions": {
+				"fr": "Articulation entre le bras et l'avant-bras.",
+				"es": "Articulación entre el brazo y el antebrazo.",
+				"en": "Joint between the upper arm and forearm."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "codo",
+						"en": "elbow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je plie le coude pour lever la main.",
+					"es": "Doblo el codo para levantar la mano.",
+					"en": "I bend my elbow to raise my hand.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il pose les coudes sur la table.",
+					"es": "Apoya los codos en la mesa.",
+					"en": "He rests his elbows on the table.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "estomac",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "estomac",
+			"gender": "m",
+			"article": "l'",
+			"plural": "estomacs",
+			"translations": {
+				"es": "estómago",
+				"en": "stomach"
+			},
+			"definitions": {
+				"fr": "Organe où les aliments se mélangent aux sucs digestifs.",
+				"es": "Órgano donde los alimentos se mezclan con los jugos digestivos.",
+				"en": "Organ where food mixes with digestive juices."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "estómago",
+						"en": "stomach"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai mal à l'estomac depuis ce matin.",
+					"es": "Me duele el estómago desde esta mañana.",
+					"en": "My stomach has been hurting since this morning.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon estomac fait du bruit quand j'ai faim.",
+					"es": "Mi estómago hace ruido cuando tengo hambre.",
+					"en": "My stomach rumbles when I'm hungry.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "genou",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "genou",
+			"gender": "m",
+			"article": "le",
+			"plural": "genoux",
+			"translations": {
+				"es": "rodilla",
+				"en": "knee"
+			},
+			"definitions": {
+				"fr": "Articulation entre la cuisse et le bas de la jambe.",
+				"es": "Articulación entre el muslo y la parte inferior de la pierna.",
+				"en": "Joint between the thigh and lower leg."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "rodilla",
+						"en": "knee"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je plie les genoux pour ramasser le ballon.",
+					"es": "Doblo las rodillas para recoger el balón.",
+					"en": "I bend my knees to pick up the ball.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Son pantalon est troué au genou.",
+					"es": "Su pantalón tiene un agujero en la rodilla.",
+					"en": "There's a hole at the knee of his trousers.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poitrine",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "poitrine",
+			"gender": "f",
+			"article": "la",
+			"plural": "poitrines",
+			"translations": {
+				"es": "pecho",
+				"en": "chest"
+			},
+			"definitions": {
+				"fr": "Partie avant du corps entre le cou et le ventre.",
+				"es": "Parte delantera del cuerpo entre el cuello y el abdomen.",
+				"en": "Front of the body between the neck and the belly."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pecho",
+						"en": "chest"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle croise les bras sur sa poitrine.",
+					"es": "Cruza los brazos sobre el pecho.",
+					"en": "She folds her arms across her chest.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il serre le livre contre sa poitrine.",
+					"es": "Aprieta el libro contra el pecho.",
+					"en": "He holds the book against his chest.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ventre",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "ventre",
+			"gender": "m",
+			"article": "le",
+			"plural": "ventres",
+			"translations": {
+				"es": "vientre",
+				"en": "belly"
+			},
+			"definitions": {
+				"fr": "Partie avant du corps sous la poitrine.",
+				"es": "Parte delantera del cuerpo debajo del pecho.",
+				"en": "Front of the body below the chest."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "vientre",
+						"en": "belly"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bébé dort sur le dos et son ventre bouge doucement.",
+					"es": "El bebé duerme boca arriba y su barriga se mueve suavemente.",
+					"en": "The baby sleeps on his back and his belly moves gently.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le chat montre son ventre.",
+					"es": "El gato muestra la barriga.",
+					"en": "The cat shows its belly.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "peau",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "peau",
+			"gender": "f",
+			"article": "la",
+			"plural": "peaux",
+			"translations": {
+				"es": "piel",
+				"en": "skin"
+			},
+			"definitions": {
+				"fr": "Couche qui recouvre et protège le corps.",
+				"es": "Capa que cubre y protege el cuerpo.",
+				"en": "Layer covering and protecting the body."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "piel",
+						"en": "skin"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ma peau est sèche en hiver.",
+					"es": "Tengo la piel seca en invierno.",
+					"en": "My skin is dry in winter.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La peau de ses mains est douce.",
+					"es": "La piel de sus manos es suave.",
+					"en": "The skin on her hands is soft.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "os",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "os",
+			"gender": "m",
+			"article": "l'",
+			"plural": "os",
+			"translations": {
+				"es": "hueso",
+				"en": "bone"
+			},
+			"definitions": {
+				"fr": "Une des parties dures qui forment le squelette.",
+				"es": "Una de las partes duras que forman el esqueleto.",
+				"en": "One of the hard parts of the skeleton."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hueso",
+						"en": "bone"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le médecin me montre un os sur la radio.",
+					"es": "El médico me muestra un hueso en la radiografía.",
+					"en": "The doctor shows me a bone on the X-ray.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La main contient plusieurs petits os.",
+					"es": "La mano tiene varios huesos pequeños.",
+					"en": "The hand contains several small bones.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "muscle",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "muscle",
+			"gender": "m",
+			"article": "le",
+			"plural": "muscles",
+			"translations": {
+				"es": "músculo",
+				"en": "muscle"
+			},
+			"definitions": {
+				"fr": "Partie du corps qui se contracte pour produire un mouvement.",
+				"es": "Parte del cuerpo que se contrae para producir movimiento.",
+				"en": "Body tissue that contracts to produce movement."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "músculo",
+						"en": "muscle"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je sens les muscles de mes jambes quand je monte les escaliers.",
+					"es": "Siento los músculos de las piernas al subir las escaleras.",
+					"en": "I can feel my leg muscles when I climb the stairs.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le cœur est un muscle.",
+					"es": "El corazón es un músculo.",
+					"en": "The heart is a muscle.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "coeur",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "cœur",
+			"gender": "m",
+			"article": "le",
+			"plural": "cœurs",
+			"translations": {
+				"es": "corazón",
+				"en": "heart"
+			},
+			"definitions": {
+				"fr": "Organe qui fait circuler le sang dans le corps.",
+				"es": "Órgano que bombea la sangre por el cuerpo.",
+				"en": "Organ that pumps blood around the body."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "corazón",
+						"en": "heart"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon cœur bat vite après la course.",
+					"es": "Mi corazón late rápido después de la carrera.",
+					"en": "My heart beats fast after the race.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle écoute les battements de mon cœur.",
+					"es": "Escucha los latidos de mi corazón.",
+					"en": "She listens to my heartbeat.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sang",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "sang",
+			"gender": "m",
+			"article": "le",
+			"plural": "sangs",
+			"translations": {
+				"es": "sangre",
+				"en": "blood"
+			},
+			"definitions": {
+				"fr": "Liquide rouge qui circule dans le corps.",
+				"es": "Líquido rojo que circula por el cuerpo.",
+				"en": "Red liquid that circulates through the body."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "sangre",
+						"en": "blood"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le sang circule dans les veines.",
+					"es": "La sangre circula por las venas.",
+					"en": "Blood flows through the veins.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon frère donne son sang.",
+					"es": "Mi hermano dona sangre.",
+					"en": "My brother donates blood.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poignet",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "poignet",
+			"gender": "m",
+			"article": "le",
+			"plural": "poignets",
+			"translations": {
+				"es": "muñeca",
+				"en": "wrist"
+			},
+			"definitions": {
+				"fr": "Articulation qui relie la main à l'avant-bras.",
+				"es": "Articulación que une la mano con el antebrazo.",
+				"en": "Joint connecting the hand to the forearm."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "muñeca",
+						"en": "wrist"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je porte ma montre au poignet droit.",
+					"es": "Llevo el reloj en la muñeca derecha.",
+					"en": "I wear my watch on my right wrist.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ce bracelet est trop grand pour mon poignet.",
+					"es": "Esta pulsera es demasiado grande para mi muñeca.",
+					"en": "This bracelet is too big for my wrist.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cheville",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "cheville",
+			"gender": "f",
+			"article": "la",
+			"plural": "chevilles",
+			"translations": {
+				"es": "tobillo",
+				"en": "ankle"
+			},
+			"definitions": {
+				"fr": "Articulation qui relie le pied à la jambe.",
+				"es": "Articulación que une el pie con la pierna.",
+				"en": "Joint connecting the foot to the leg."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tobillo",
+						"en": "ankle"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes chaussettes couvrent mes chevilles.",
+					"es": "Mis calcetines me cubren los tobillos.",
+					"en": "My socks cover my ankles.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle porte un bracelet à la cheville.",
+					"es": "Lleva una pulsera en el tobillo.",
+					"en": "She wears a bracelet around her ankle.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "orteil",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "orteil",
+			"gender": "m",
+			"article": "l'",
+			"plural": "orteils",
+			"translations": {
+				"es": "dedo del pie",
+				"en": "toe"
+			},
+			"definitions": {
+				"fr": "Un des doigts du pied.",
+				"es": "Cada uno de los dedos del pie.",
+				"en": "One of the digits at the end of the foot."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dedo del pie",
+						"en": "toe"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je bouge les orteils dans le sable.",
+					"es": "Muevo los dedos de los pies en la arena.",
+					"en": "I wiggle my toes in the sand.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon gros orteil touche le bout de la chaussure.",
+					"es": "El dedo gordo del pie toca la punta del zapato.",
+					"en": "My big toe touches the end of my shoe.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pouce",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "pouce",
+			"gender": "m",
+			"article": "le",
+			"plural": "pouces",
+			"translations": {
+				"es": "pulgar",
+				"en": "thumb"
+			},
+			"definitions": {
+				"fr": "Doigt court et épais qui peut toucher les autres doigts de la main.",
+				"es": "Dedo corto y grueso que puede tocar los demás dedos de la mano.",
+				"en": "Short thick digit that can touch the other fingers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pulgar",
+						"en": "thumb"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il lève le pouce pour dire oui.",
+					"es": "Levanta el pulgar para decir que sí.",
+					"en": "He gives a thumbs-up to say yes.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je tiens la pièce entre le pouce et l'index.",
+					"es": "Sostengo la moneda entre el pulgar y el índice.",
+					"en": "I hold the coin between my thumb and index finger.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "levre",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "lèvre",
+			"gender": "f",
+			"article": "la",
+			"plural": "lèvres",
+			"translations": {
+				"es": "labio",
+				"en": "lip"
+			},
+			"definitions": {
+				"fr": "Une des deux parties souples qui entourent la bouche.",
+				"es": "Cada una de las dos partes blandas que rodean la boca.",
+				"en": "One of the two soft edges of the mouth."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "labio",
+						"en": "lip"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai les lèvres sèches.",
+					"es": "Tengo los labios secos.",
+					"en": "My lips are dry.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle se mord la lèvre en réfléchissant.",
+					"es": "Se muerde el labio mientras piensa.",
+					"en": "She bites her lip while thinking.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "joue",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "joue",
+			"gender": "f",
+			"article": "la",
+			"plural": "joues",
+			"translations": {
+				"es": "mejilla",
+				"en": "cheek"
+			},
+			"definitions": {
+				"fr": "Partie du visage entre le nez et l'oreille, sous l'œil.",
+				"es": "Parte de la cara entre la nariz y la oreja, debajo del ojo.",
+				"en": "Part of the face below the eye between the nose and ear."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mejilla",
+						"en": "cheek"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le froid lui donne les joues rouges.",
+					"es": "El frío le pone las mejillas rojas.",
+					"en": "The cold makes his cheeks red.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle embrasse sa mère sur la joue.",
+					"es": "Besa a su madre en la mejilla.",
+					"en": "She kisses her mother on the cheek.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "front",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "front",
+			"gender": "m",
+			"article": "le",
+			"plural": "fronts",
+			"translations": {
+				"es": "frente",
+				"en": "forehead"
+			},
+			"definitions": {
+				"fr": "Partie du visage au-dessus des sourcils.",
+				"es": "Parte de la cara encima de las cejas.",
+				"en": "Part of the face above the eyebrows."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "frente",
+						"en": "forehead"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il essuie son front avec une serviette.",
+					"es": "Se seca la frente con una toalla.",
+					"en": "He wipes his forehead with a towel.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ses cheveux tombent sur son front.",
+					"es": "El pelo le cae sobre la frente.",
+					"en": "Her hair falls across her forehead.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "menton",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "menton",
+			"gender": "m",
+			"article": "le",
+			"plural": "mentons",
+			"translations": {
+				"es": "barbilla",
+				"en": "chin"
+			},
+			"definitions": {
+				"fr": "Partie du visage qui dépasse sous la bouche.",
+				"es": "Parte de la cara que sobresale debajo de la boca.",
+				"en": "Part of the face that projects below the mouth."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "barbilla",
+						"en": "chin"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il pose le menton sur sa main.",
+					"es": "Apoya la barbilla en la mano.",
+					"en": "He rests his chin on his hand.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a une petite cicatrice au menton.",
+					"es": "Tiene una pequeña cicatriz en la barbilla.",
+					"en": "She has a small scar on her chin.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "ongle",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "ongle",
+			"gender": "m",
+			"article": "l'",
+			"plural": "ongles",
+			"translations": {
+				"es": "uña",
+				"en": "fingernail"
+			},
+			"definitions": {
+				"fr": "Plaque dure au bout d'un doigt ou d'un orteil.",
+				"es": "Placa dura en el extremo de un dedo de la mano o del pie.",
+				"en": "Hard covering at the end of a finger or toe."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "uña",
+						"en": "fingernail"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je me coupe les ongles des mains.",
+					"es": "Me corto las uñas de las manos.",
+					"en": "I trim my fingernails.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle s'est cassé un ongle en ouvrant la boîte.",
+					"es": "Se rompió una uña al abrir la caja.",
+					"en": "She broke a fingernail opening the box.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "paupiere",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "paupière",
+			"gender": "f",
+			"article": "la",
+			"plural": "paupières",
+			"translations": {
+				"es": "párpado",
+				"en": "eyelid"
+			},
+			"definitions": {
+				"fr": "Partie mobile de la peau qui recouvre l'œil quand on le ferme.",
+				"es": "Pliegue de piel que cubre el ojo al cerrarlo.",
+				"en": "Movable fold of skin that covers the eye when it closes."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "párpado",
+						"en": "eyelid"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes paupières sont lourdes, j'ai sommeil.",
+					"es": "Me pesan los párpados, tengo sueño.",
+					"en": "My eyelids feel heavy. I'm sleepy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bébé ouvre doucement les paupières.",
+					"es": "El bebé abre los párpados despacio.",
+					"en": "The baby slowly opens its eyelids.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "sourcil",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "sourcil",
+			"gender": "m",
+			"article": "le",
+			"plural": "sourcils",
+			"translations": {
+				"es": "ceja",
+				"en": "eyebrow"
+			},
+			"definitions": {
+				"fr": "Ligne de poils au-dessus de l'œil.",
+				"es": "Línea de pelo sobre el ojo.",
+				"en": "Line of hair above the eye."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ceja",
+						"en": "eyebrow"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle lève un sourcil.",
+					"es": "Levanta una ceja.",
+					"en": "She raises an eyebrow.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il fronce les sourcils quand il lit.",
+					"es": "Frunce el ceño cuando lee.",
+					"en": "He furrows his eyebrows when he reads.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cil",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "cil",
+			"gender": "m",
+			"article": "le",
+			"plural": "cils",
+			"translations": {
+				"es": "pestaña",
+				"en": "eyelash"
+			},
+			"definitions": {
+				"fr": "Un des poils au bord de la paupière.",
+				"es": "Uno de los pelos del borde del párpado.",
+				"en": "One of the hairs along the edge of an eyelid."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pestaña",
+						"en": "eyelash"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai un cil dans l'œil.",
+					"es": "Tengo una pestaña en el ojo.",
+					"en": "I've got an eyelash in my eye.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a de longs cils.",
+					"es": "Tiene las pestañas largas.",
+					"en": "She has long eyelashes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "gorge",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "gorge",
+			"gender": "f",
+			"article": "la",
+			"plural": "gorges",
+			"translations": {
+				"es": "garganta",
+				"en": "throat"
+			},
+			"definitions": {
+				"fr": "Partie intérieure du cou derrière la bouche.",
+				"es": "Parte interior del cuello detrás de la boca.",
+				"en": "Inside of the neck behind the mouth."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "garganta",
+						"en": "throat"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'ai mal à la gorge.",
+					"es": "Me duele la garganta.",
+					"en": "I have a sore throat.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Après le concert, j'avais la gorge sèche.",
+					"es": "Después del concierto tenía la garganta seca.",
+					"en": "My throat was dry after the concert.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "poumon",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "poumon",
+			"gender": "m",
+			"article": "le",
+			"plural": "poumons",
+			"translations": {
+				"es": "pulmón",
+				"en": "lung"
+			},
+			"definitions": {
+				"fr": "Un des deux organes de la poitrine qui servent à respirer.",
+				"es": "Uno de los dos órganos del pecho que sirven para respirar.",
+				"en": "One of the two organs in the chest used for breathing."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pulmón",
+						"en": "lung"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'air entre dans les poumons quand on inspire.",
+					"es": "El aire entra en los pulmones al inspirar.",
+					"en": "Air enters the lungs when we breathe in.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le dessin montre le poumon gauche.",
+					"es": "El dibujo muestra el pulmón izquierdo.",
+					"en": "The drawing shows the left lung.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cerveau",
+			"type": "noun",
+			"level": "a2",
+			"theme": "body",
+			"status": "draft",
+			"word": "cerveau",
+			"gender": "m",
+			"article": "le",
+			"plural": "cerveaux",
+			"translations": {
+				"es": "cerebro",
+				"en": "brain"
+			},
+			"definitions": {
+				"fr": "Organe dans la tête qui permet de penser et de commander les mouvements.",
+				"es": "Órgano de la cabeza que permite pensar y dirigir los movimientos.",
+				"en": "Organ in the head that lets us think and control movement."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cerebro",
+						"en": "brain"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le crâne protège le cerveau.",
+					"es": "El cráneo protege el cerebro.",
+					"en": "The skull protects the brain.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "En classe, nous étudions le cerveau humain.",
+					"es": "En clase estudiamos el cerebro humano.",
+					"en": "We're studying the human brain in class.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
 		}
 	]
 }
