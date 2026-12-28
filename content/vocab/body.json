@@ -1,0 +1,932 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "body",
+	"entries": [
+		{
+			"id": "corps",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "corps",
+			"gender": "m",
+			"article": "le",
+			"plural": "corps",
+			"translations": {
+				"es": "cuerpo",
+				"en": "body"
+			},
+			"definitions": {
+				"fr": "Ensemble des parties physiques d'une personne.",
+				"es": "Conjunto de las partes físicas de una persona.",
+				"en": "All the physical parts of a person."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuerpo",
+						"en": "body"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je dessine un corps humain.",
+					"es": "Dibujo un cuerpo humano.",
+					"en": "I draw a human body.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je bouge tout mon corps.",
+					"es": "Muevo todo el cuerpo.",
+					"en": "I move my whole body.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tete",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "tête",
+			"gender": "f",
+			"article": "la",
+			"plural": "têtes",
+			"translations": {
+				"es": "cabeza",
+				"en": "head"
+			},
+			"definitions": {
+				"fr": "Partie du corps au-dessus du cou.",
+				"es": "Parte del cuerpo situada encima del cuello.",
+				"en": "Part of the body above the neck."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cabeza",
+						"en": "head"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je tourne la tête.",
+					"es": "Giro la cabeza.",
+					"en": "I turn my head.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle porte un chapeau sur la tête.",
+					"es": "Lleva un sombrero en la cabeza.",
+					"en": "She has a hat on her head.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "visage",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "visage",
+			"gender": "m",
+			"article": "le",
+			"plural": "visages",
+			"translations": {
+				"es": "cara",
+				"en": "face"
+			},
+			"definitions": {
+				"fr": "Partie avant de la tête avec les yeux, le nez et la bouche.",
+				"es": "Parte delantera de la cabeza con los ojos, la nariz y la boca.",
+				"en": "Front of the head with the eyes, nose and mouth."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cara",
+						"en": "face"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je me lave le visage.",
+					"es": "Me lavo la cara.",
+					"en": "I wash my face.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Son visage est rond.",
+					"es": "Su cara es redonda.",
+					"en": "His face is round.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "oeil",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "œil",
+			"gender": "m",
+			"article": "l'",
+			"plural": "yeux",
+			"translations": {
+				"es": "ojo",
+				"en": "eye"
+			},
+			"definitions": {
+				"fr": "Organe qui permet de voir.",
+				"es": "Órgano que permite ver.",
+				"en": "Organ used for seeing."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "ojo",
+						"en": "eye"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je ferme un œil.",
+					"es": "Cierro un ojo.",
+					"en": "I close one eye.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle a les yeux verts.",
+					"es": "Tiene los ojos verdes.",
+					"en": "She has green eyes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "oreille",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "oreille",
+			"gender": "f",
+			"article": "l'",
+			"plural": "oreilles",
+			"translations": {
+				"es": "oreja",
+				"en": "ear"
+			},
+			"definitions": {
+				"fr": "Partie de la tête qui permet d'entendre.",
+				"es": "Parte de la cabeza que permite oír.",
+				"en": "Part of the head used for hearing."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "oreja",
+						"en": "ear"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je touche mon oreille droite.",
+					"es": "Me toco la oreja derecha.",
+					"en": "I touch my right ear.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bonnet couvre mes oreilles.",
+					"es": "El gorro me cubre las orejas.",
+					"en": "The hat covers my ears.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "nez",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "nez",
+			"gender": "m",
+			"article": "le",
+			"plural": "nez",
+			"translations": {
+				"es": "nariz",
+				"en": "nose"
+			},
+			"definitions": {
+				"fr": "Partie du visage qui permet de sentir les odeurs.",
+				"es": "Parte de la cara que permite percibir olores.",
+				"en": "Part of the face used for smelling."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "nariz",
+						"en": "nose"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon nez est froid.",
+					"es": "Tengo la nariz fría.",
+					"en": "My nose is cold.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il a un petit nez.",
+					"es": "Tiene la nariz pequeña.",
+					"en": "He has a small nose.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bouche",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "bouche",
+			"gender": "f",
+			"article": "la",
+			"plural": "bouches",
+			"translations": {
+				"es": "boca",
+				"en": "mouth"
+			},
+			"definitions": {
+				"fr": "Ouverture du visage qui sert à manger et à parler.",
+				"es": "Abertura de la cara que sirve para comer y hablar.",
+				"en": "Opening in the face used for eating and speaking."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "boca",
+						"en": "mouth"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ouvre la bouche.",
+					"es": "Abre la boca.",
+					"en": "Open your mouth.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bébé ferme la bouche.",
+					"es": "El bebé cierra la boca.",
+					"en": "The baby closes its mouth.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dent",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "dent",
+			"gender": "f",
+			"article": "la",
+			"plural": "dents",
+			"translations": {
+				"es": "diente",
+				"en": "tooth"
+			},
+			"definitions": {
+				"fr": "Partie dure de la bouche qui sert à mordre ou à mâcher.",
+				"es": "Parte dura de la boca que sirve para morder o masticar.",
+				"en": "Hard part of the mouth used to bite or chew."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "diente",
+						"en": "tooth"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bébé a une dent.",
+					"es": "El bebé tiene un diente.",
+					"en": "The baby has one tooth.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je me brosse les dents.",
+					"es": "Me cepillo los dientes.",
+					"en": "I brush my teeth.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cou",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "cou",
+			"gender": "m",
+			"article": "le",
+			"plural": "cous",
+			"translations": {
+				"es": "cuello",
+				"en": "neck"
+			},
+			"definitions": {
+				"fr": "Partie du corps qui relie la tête au tronc.",
+				"es": "Parte del cuerpo que une la cabeza con el tronco.",
+				"en": "Part of the body connecting the head and torso."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "cuello",
+						"en": "neck"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets une écharpe autour du cou.",
+					"es": "Me pongo una bufanda alrededor del cuello.",
+					"en": "I wrap a scarf around my neck.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La girafe a un long cou.",
+					"es": "La jirafa tiene el cuello largo.",
+					"en": "The giraffe has a long neck.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "epaule",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "épaule",
+			"gender": "f",
+			"article": "l'",
+			"plural": "épaules",
+			"translations": {
+				"es": "hombro",
+				"en": "shoulder"
+			},
+			"definitions": {
+				"fr": "Partie du corps où le bras rejoint le tronc.",
+				"es": "Parte del cuerpo donde el brazo se une al tronco.",
+				"en": "Part of the body where the arm joins the torso."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "hombro",
+						"en": "shoulder"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je porte mon sac sur l'épaule.",
+					"es": "Llevo mi bolso al hombro.",
+					"en": "I carry my bag on my shoulder.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il hausse les épaules.",
+					"es": "Se encoge de hombros.",
+					"en": "He shrugs his shoulders.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bras",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "bras",
+			"gender": "m",
+			"article": "le",
+			"plural": "bras",
+			"translations": {
+				"es": "brazo",
+				"en": "arm"
+			},
+			"definitions": {
+				"fr": "Membre qui va de l'épaule au poignet.",
+				"es": "Extremidad que va del hombro a la muñeca.",
+				"en": "Limb from the shoulder to the wrist."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "brazo",
+						"en": "arm"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lève le bras droit.",
+					"es": "Levanto el brazo derecho.",
+					"en": "I raise my right arm.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle ouvre les bras.",
+					"es": "Abre los brazos.",
+					"en": "She opens her arms.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "main",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "main",
+			"gender": "f",
+			"article": "la",
+			"plural": "mains",
+			"translations": {
+				"es": "mano",
+				"en": "hand"
+			},
+			"definitions": {
+				"fr": "Partie du corps au bout du bras, avec les doigts.",
+				"es": "Parte del cuerpo al final del brazo, con los dedos.",
+				"en": "Part at the end of the arm with fingers."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "mano",
+						"en": "hand"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je lève la main.",
+					"es": "Levanto la mano.",
+					"en": "I raise my hand.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous nous lavons les mains.",
+					"es": "Nos lavamos las manos.",
+					"en": "We wash our hands.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "doigt",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "doigt",
+			"gender": "m",
+			"article": "le",
+			"plural": "doigts",
+			"translations": {
+				"es": "dedo",
+				"en": "finger"
+			},
+			"definitions": {
+				"fr": "Une des parties mobiles au bout de la main.",
+				"es": "Una de las partes móviles del extremo de la mano.",
+				"en": "One of the moving parts at the end of the hand."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "dedo",
+						"en": "finger"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il montre la lune du doigt.",
+					"es": "Señala la luna con el dedo.",
+					"en": "He points at the moon with his finger.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je compte sur mes doigts.",
+					"es": "Cuento con los dedos.",
+					"en": "I count on my fingers.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "dos",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "dos",
+			"gender": "m",
+			"article": "le",
+			"plural": "dos",
+			"translations": {
+				"es": "espalda",
+				"en": "back"
+			},
+			"definitions": {
+				"fr": "Partie arrière du tronc.",
+				"es": "Parte posterior del tronco.",
+				"en": "Back part of the torso."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "espalda",
+						"en": "back"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je porte un sac sur le dos.",
+					"es": "Llevo una mochila en la espalda.",
+					"en": "I carry a bag on my back.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle dort sur le dos.",
+					"es": "Duerme boca arriba.",
+					"en": "She sleeps on her back.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "jambe",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "jambe",
+			"gender": "f",
+			"article": "la",
+			"plural": "jambes",
+			"translations": {
+				"es": "pierna",
+				"en": "leg"
+			},
+			"definitions": {
+				"fr": "Membre qui va de la hanche au pied.",
+				"es": "Extremidad que va de la cadera al pie.",
+				"en": "Limb from the hip to the foot."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pierna",
+						"en": "leg"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je plie la jambe gauche.",
+					"es": "Doblo la pierna izquierda.",
+					"en": "I bend my left leg.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Il a de longues jambes.",
+					"es": "Tiene las piernas largas.",
+					"en": "He has long legs.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "pied",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "pied",
+			"gender": "m",
+			"article": "le",
+			"plural": "pieds",
+			"translations": {
+				"es": "pie",
+				"en": "foot"
+			},
+			"definitions": {
+				"fr": "Partie du corps au bout de la jambe qui sert à marcher.",
+				"es": "Parte del cuerpo al final de la pierna que sirve para caminar.",
+				"en": "Part at the end of the leg used for walking."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pie",
+						"en": "foot"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je pose le pied par terre.",
+					"es": "Pongo el pie en el suelo.",
+					"en": "I put my foot on the ground.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai les pieds froids.",
+					"es": "Tengo los pies fríos.",
+					"en": "My feet are cold.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "cheveux",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "cheveux",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "pelo",
+				"en": "hair"
+			},
+			"definitions": {
+				"fr": "Ensemble des poils qui poussent sur la tête.",
+				"es": "Conjunto de pelos que crecen en la cabeza.",
+				"en": "Hair that grows on the head."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pelo",
+						"en": "hair"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle a les cheveux courts.",
+					"es": "Tiene el pelo corto.",
+					"en": "She has short hair.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je me lave les cheveux.",
+					"es": "Me lavo el pelo.",
+					"en": "I wash my hair.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "barbe",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "barbe",
+			"gender": "f",
+			"article": "la",
+			"plural": "barbes",
+			"translations": {
+				"es": "barba",
+				"en": "beard"
+			},
+			"definitions": {
+				"fr": "Poils qui poussent sur le menton et les joues.",
+				"es": "Pelo que crece en la barbilla y las mejillas.",
+				"en": "Hair that grows on the chin and cheeks."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "barba",
+						"en": "beard"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mon père a une barbe.",
+					"es": "Mi padre tiene barba.",
+					"en": "My father has a beard.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Sa barbe est grise.",
+					"es": "Su barba es gris.",
+					"en": "His beard is grey.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "moustache",
+			"type": "noun",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "moustache",
+			"gender": "f",
+			"article": "la",
+			"plural": "moustaches",
+			"translations": {
+				"es": "bigote",
+				"en": "moustache"
+			},
+			"definitions": {
+				"fr": "Poils qui poussent au-dessus de la lèvre supérieure.",
+				"es": "Pelo que crece sobre el labio superior.",
+				"en": "Hair that grows above the upper lip."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bigote",
+						"en": "moustache"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il porte une moustache.",
+					"es": "Lleva bigote.",
+					"en": "He has a moustache.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je dessine une moustache.",
+					"es": "Dibujo un bigote.",
+					"en": "I draw a moustache.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "fesses",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "body",
+			"status": "draft",
+			"word": "fesses",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "nalgas",
+				"en": "bottom"
+			},
+			"definitions": {
+				"fr": "Parties arrondies du corps sur lesquelles on s'assoit.",
+				"es": "Partes redondeadas del cuerpo sobre las que nos sentamos.",
+				"en": "Rounded parts of the body we sit on."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "nalgas",
+						"en": "bottom"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le bébé tombe sur les fesses.",
+					"es": "El bebé se cae de nalgas.",
+					"en": "The baby falls on its bottom.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'ai du sable sur les fesses.",
+					"es": "Tengo arena en las nalgas.",
+					"en": "I've got sand on my bottom.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}
