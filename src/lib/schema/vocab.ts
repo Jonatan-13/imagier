@@ -19,7 +19,8 @@ export const THEMES = [
 	'clothing',
 	'body',
 	'emotions',
-	'time'
+	'time',
+	'transport'
 ] as const;
 export const REVIEW_STATUS = ['draft', 'reviewed'] as const;
 export const EXAMPLE_SOURCES = ['ai', 'tatoeba', 'manual'] as const;

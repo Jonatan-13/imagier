@@ -1,0 +1,1409 @@
+{
+	"$schema": "../vocab.schema.json",
+	"theme": "transport",
+	"entries": [
+		{
+			"id": "avion",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "avion",
+			"gender": "m",
+			"article": "l'",
+			"plural": "avions",
+			"translations": {
+				"es": "avión",
+				"en": "plane"
+			},
+			"definitions": {
+				"fr": "Véhicule à ailes qui vole pour transporter des personnes ou des marchandises.",
+				"es": "Vehículo con alas que vuela para transportar personas o mercancías.",
+				"en": "Winged aircraft that carries people or goods."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "avión",
+						"en": "plane"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'avion décolle à midi.",
+					"es": "El avión despega al mediodía.",
+					"en": "The plane takes off at noon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je voyage en avion.",
+					"es": "Viajo en avión.",
+					"en": "I travel by plane.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bateau",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "bateau",
+			"gender": "m",
+			"article": "le",
+			"plural": "bateaux",
+			"translations": {
+				"es": "barco",
+				"en": "boat"
+			},
+			"definitions": {
+				"fr": "Moyen de transport qui se déplace sur l'eau.",
+				"es": "Medio de transporte que se desplaza por el agua.",
+				"en": "Vessel that travels on water."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "barco",
+						"en": "boat"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous prenons le bateau pour aller sur l'île.",
+					"es": "Tomamos el barco para ir a la isla.",
+					"en": "We take the boat to the island.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Deux bateaux arrivent au port.",
+					"es": "Dos barcos llegan al puerto.",
+					"en": "Two boats arrive at the harbour.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "taxi",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "taxi",
+			"gender": "m",
+			"article": "le",
+			"plural": "taxis",
+			"translations": {
+				"es": "taxi",
+				"en": "taxi"
+			},
+			"definitions": {
+				"fr": "Voiture avec chauffeur que l'on paie pour un trajet.",
+				"es": "Coche con conductor al que se paga por un trayecto.",
+				"en": "Car with a driver you pay to take you somewhere."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "taxi",
+						"en": "taxi"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'appelle un taxi.",
+					"es": "Llamo a un taxi.",
+					"en": "I call a taxi.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le taxi attend devant l'hôtel.",
+					"es": "El taxi espera delante del hotel.",
+					"en": "The taxi is waiting outside the hotel.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "moto",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "moto",
+			"gender": "f",
+			"article": "la",
+			"plural": "motos",
+			"translations": {
+				"es": "moto",
+				"en": "motorcycle"
+			},
+			"definitions": {
+				"fr": "Véhicule à moteur qui roule sur deux roues.",
+				"es": "Vehículo de motor de dos ruedas.",
+				"en": "Motor vehicle with two wheels."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "moto",
+						"en": "motorcycle"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Elle va au travail à moto.",
+					"es": "Va al trabajo en moto.",
+					"en": "She rides a motorcycle to work.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Ma moto est rouge.",
+					"es": "Mi moto es roja.",
+					"en": "My motorcycle is red.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "metro",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "métro",
+			"gender": "m",
+			"article": "le",
+			"plural": "métros",
+			"translations": {
+				"es": "metro",
+				"en": "underground / subway"
+			},
+			"definitions": {
+				"fr": "Train urbain qui circule souvent sous terre.",
+				"es": "Tren urbano que suele circular bajo tierra.",
+				"en": "City train that often runs underground."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "metro",
+						"en": "underground / subway"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prends le métro pour aller au musée.",
+					"es": "Tomo el metro para ir al museo.",
+					"en": "I take the subway to the museum.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Où est la station de métro ?",
+					"es": "¿Dónde está la estación de metro?",
+					"en": "Where is the subway station?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "voiture",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "voiture",
+			"gender": "f",
+			"article": "la",
+			"plural": "voitures",
+			"translations": {
+				"es": "coche",
+				"en": "car"
+			},
+			"definitions": {
+				"fr": "Véhicule à quatre roues pour quelques personnes.",
+				"es": "Vehículo de cuatro ruedas para pocas personas.",
+				"en": "Four-wheeled vehicle for a few people."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "coche",
+						"en": "car"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La voiture est devant la maison.",
+					"es": "El coche está delante de la casa.",
+					"en": "The car is in front of the house.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous allons à la plage en voiture.",
+					"es": "Vamos a la playa en coche.",
+					"en": "We go to the beach by car.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bus",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "bus",
+			"gender": "m",
+			"article": "le",
+			"plural": "bus",
+			"translations": {
+				"es": "autobús",
+				"en": "bus"
+			},
+			"definitions": {
+				"fr": "Grand véhicule qui transporte des passagers entre des arrêts.",
+				"es": "Vehículo grande que lleva pasajeros entre paradas.",
+				"en": "Large vehicle that carries passengers between stops."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "autobús",
+						"en": "bus"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prends le bus à huit heures.",
+					"es": "Tomo el autobús a las ocho.",
+					"en": "I take the bus at eight.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bus arrive dans cinq minutes.",
+					"es": "El autobús llega en cinco minutos.",
+					"en": "The bus arrives in five minutes.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "train",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "train",
+			"gender": "m",
+			"article": "le",
+			"plural": "trains",
+			"translations": {
+				"es": "tren",
+				"en": "train"
+			},
+			"definitions": {
+				"fr": "Véhicule qui circule sur des rails entre des gares.",
+				"es": "Vehículo que circula sobre raíles entre estaciones.",
+				"en": "Vehicle that runs on rails between stations."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tren",
+						"en": "train"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le train part à midi.",
+					"es": "El tren sale al mediodía.",
+					"en": "The train leaves at noon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Nous voyageons en train.",
+					"es": "Viajamos en tren.",
+					"en": "We travel by train.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "velo",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "vélo",
+			"gender": "m",
+			"article": "le",
+			"plural": "vélos",
+			"translations": {
+				"es": "bicicleta",
+				"en": "bicycle"
+			},
+			"definitions": {
+				"fr": "Véhicule à deux roues que l'on fait avancer avec des pédales.",
+				"es": "Vehículo de dos ruedas que se mueve con pedales.",
+				"en": "Two-wheeled vehicle powered by pedals."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "bicicleta",
+						"en": "bicycle"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je vais à l'école à vélo.",
+					"es": "Voy a la escuela en bicicleta.",
+					"en": "I cycle to school.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon vélo est rouge.",
+					"es": "Mi bicicleta es roja.",
+					"en": "My bicycle is red.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "billet",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "billet",
+			"gender": "m",
+			"article": "le",
+			"plural": "billets",
+			"translations": {
+				"es": "billete",
+				"en": "ticket"
+			},
+			"definitions": {
+				"fr": "Document qui donne le droit de faire un trajet.",
+				"es": "Documento que da derecho a realizar un viaje.",
+				"en": "Document that lets you make a journey."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "billete",
+						"en": "ticket"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "J'achète un billet de train.",
+					"es": "Compro un billete de tren.",
+					"en": "I buy a train ticket.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Voici mon billet.",
+					"es": "Aquí está mi billete.",
+					"en": "Here's my ticket.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "aeroport",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "aéroport",
+			"gender": "m",
+			"article": "l'",
+			"plural": "aéroports",
+			"translations": {
+				"es": "aeropuerto",
+				"en": "airport"
+			},
+			"definitions": {
+				"fr": "Lieu où les avions décollent et atterrissent.",
+				"es": "Lugar donde despegan y aterrizan los aviones.",
+				"en": "Place where planes take off and land."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "aeropuerto",
+						"en": "airport"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous arrivons à l'aéroport.",
+					"es": "Llegamos al aeropuerto.",
+					"en": "We arrive at the airport.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le bus va à l'aéroport.",
+					"es": "El autobús va al aeropuerto.",
+					"en": "The bus goes to the airport.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "arret-de-bus",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "arrêt de bus",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "l'",
+				"plural": "arrêts de bus"
+			},
+			"translations": {
+				"es": "parada de autobús",
+				"en": "bus stop"
+			},
+			"definitions": {
+				"fr": "Lieu où les passagers montent dans le bus ou en descendent.",
+				"es": "Lugar donde los pasajeros suben al autobús o bajan de él.",
+				"en": "Place where passengers get on or off a bus."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "parada de autobús",
+						"en": "bus stop"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Où est l'arrêt de bus ?",
+					"es": "¿Dónde está la parada de autobús?",
+					"en": "Where's the bus stop?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je t'attends à l'arrêt de bus.",
+					"es": "Te espero en la parada de autobús.",
+					"en": "I'm waiting for you at the bus stop.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "station-de-metro",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "station de métro",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "f",
+				"number": "singular",
+				"article": "la",
+				"plural": "stations de métro"
+			},
+			"translations": {
+				"es": "estación de metro",
+				"en": "metro station"
+			},
+			"definitions": {
+				"fr": "Lieu où l'on peut prendre le métro.",
+				"es": "Lugar donde se puede tomar el metro.",
+				"en": "Place where you can catch the subway."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "estación de metro",
+						"en": "metro station"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "La station de métro est ici.",
+					"es": "La estación de metro está aquí.",
+					"en": "The subway station is here.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je sors de la station de métro.",
+					"es": "Salgo de la estación de metro.",
+					"en": "I'm leaving the subway station.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "parking",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "parking",
+			"gender": "m",
+			"article": "le",
+			"plural": "parkings",
+			"translations": {
+				"es": "aparcamiento",
+				"en": "car park"
+			},
+			"definitions": {
+				"fr": "Espace pour garer des véhicules.",
+				"es": "Espacio para estacionar vehículos.",
+				"en": "Area where people park vehicles."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "aparcamiento",
+						"en": "car park"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le parking est plein.",
+					"es": "El aparcamiento está lleno.",
+					"en": "The car park is full.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La voiture est au parking.",
+					"es": "El coche está en el aparcamiento.",
+					"en": "The car is in the car park.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "tramway",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "tramway",
+			"gender": "m",
+			"article": "le",
+			"plural": "tramways",
+			"translations": {
+				"es": "tranvía",
+				"en": "tram"
+			},
+			"definitions": {
+				"fr": "Transport public qui circule sur des rails en ville.",
+				"es": "Transporte público que circula sobre raíles en la ciudad.",
+				"en": "Public transport that runs on rails in a city."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "tranvía",
+						"en": "tram"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le tramway traverse la place.",
+					"es": "El tranvía cruza la plaza.",
+					"en": "The tram crosses the square.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je prends le tramway pour aller au travail.",
+					"es": "Tomo el tranvía para ir al trabajo.",
+					"en": "I take the tram to work.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "camion",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "camion",
+			"gender": "m",
+			"article": "le",
+			"plural": "camions",
+			"translations": {
+				"es": "camión",
+				"en": "truck"
+			},
+			"definitions": {
+				"fr": "Grand véhicule pour transporter des marchandises.",
+				"es": "Vehículo grande para transportar mercancías.",
+				"en": "Large vehicle for carrying goods."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "camión",
+						"en": "truck"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le camion transporte des fruits.",
+					"es": "El camión transporta fruta.",
+					"en": "The truck carries fruit.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Deux camions passent devant nous.",
+					"es": "Dos camiones pasan delante de nosotros.",
+					"en": "Two trucks pass in front of us.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "scooter",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "scooter",
+			"gender": "m",
+			"article": "le",
+			"plural": "scooters",
+			"translations": {
+				"es": "moto tipo escúter",
+				"en": "scooter"
+			},
+			"definitions": {
+				"fr": "Deux-roues à moteur avec un espace pour poser les pieds devant soi.",
+				"es": "Vehículo de motor de dos ruedas con espacio para apoyar los pies delante.",
+				"en": "Motorised two-wheeler with a platform for the rider's feet."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "moto tipo escúter",
+						"en": "scooter"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Il va au travail en scooter.",
+					"es": "Va al trabajo en escúter.",
+					"en": "He rides a scooter to work.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Son scooter est bleu.",
+					"es": "Su escúter es azul.",
+					"en": "Her scooter is blue.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "autocar",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "autocar",
+			"gender": "m",
+			"article": "l'",
+			"plural": "autocars",
+			"translations": {
+				"es": "autocar",
+				"en": "coach"
+			},
+			"definitions": {
+				"fr": "Grand véhicule qui transporte des passagers sur de longues distances.",
+				"es": "Vehículo grande para transportar pasajeros en viajes largos.",
+				"en": "Large passenger vehicle for long journeys."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "autocar",
+						"en": "coach"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Nous voyageons en autocar.",
+					"es": "Viajamos en autocar.",
+					"en": "We travel by coach.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'autocar part de la gare.",
+					"es": "El autocar sale de la estación.",
+					"en": "The coach leaves from the station.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "casque",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "casque",
+			"gender": "m",
+			"article": "le",
+			"plural": "casques",
+			"translations": {
+				"es": "casco",
+				"en": "helmet"
+			},
+			"definitions": {
+				"fr": "Protection rigide que l'on porte sur la tête.",
+				"es": "Protección rígida que se lleva en la cabeza.",
+				"en": "Hard covering worn to protect the head."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "casco",
+						"en": "helmet"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je mets mon casque.",
+					"es": "Me pongo el casco.",
+					"en": "I put on my helmet.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Elle porte un casque à vélo.",
+					"es": "Lleva casco cuando va en bicicleta.",
+					"en": "She wears a helmet when cycling.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "siege",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "siège",
+			"gender": "m",
+			"article": "le",
+			"plural": "sièges",
+			"translations": {
+				"es": "asiento",
+				"en": "seat"
+			},
+			"definitions": {
+				"fr": "Place où l'on peut s'asseoir.",
+				"es": "Lugar donde uno puede sentarse.",
+				"en": "Place where someone can sit."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "asiento",
+						"en": "seat"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Ce siège est libre ?",
+					"es": "¿Está libre este asiento?",
+					"en": "Is this seat free?",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Mon siège est près de la fenêtre.",
+					"es": "Mi asiento está junto a la ventana.",
+					"en": "My seat is by the window.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "bagages",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "bagages",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "equipaje",
+				"en": "luggage"
+			},
+			"definitions": {
+				"fr": "Sacs et valises que l'on emporte en voyage.",
+				"es": "Bolsas y maletas que se llevan de viaje.",
+				"en": "Bags and suitcases taken on a trip."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "equipaje",
+						"en": "luggage"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Mes bagages sont lourds.",
+					"es": "Mi equipaje pesa mucho.",
+					"en": "My luggage is heavy.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Où sont nos bagages ?",
+					"es": "¿Dónde está nuestro equipaje?",
+					"en": "Where's our luggage?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "passeport",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "passeport",
+			"gender": "m",
+			"article": "le",
+			"plural": "passeports",
+			"translations": {
+				"es": "pasaporte",
+				"en": "passport"
+			},
+			"definitions": {
+				"fr": "Document officiel qui indique l'identité et la nationalité du voyageur.",
+				"es": "Documento oficial que indica la identidad y nacionalidad del viajero.",
+				"en": "Official document showing a traveller's identity and nationality."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "pasaporte",
+						"en": "passport"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Voici mon passeport.",
+					"es": "Aquí está mi pasaporte.",
+					"en": "Here's my passport.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je mets mon passeport dans mon sac.",
+					"es": "Guardo mi pasaporte en el bolso.",
+					"en": "I put my passport in my bag.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "voyage",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "voyage",
+			"gender": "m",
+			"article": "le",
+			"plural": "voyages",
+			"translations": {
+				"es": "viaje",
+				"en": "trip"
+			},
+			"definitions": {
+				"fr": "Déplacement vers un lieu éloigné.",
+				"es": "Desplazamiento a un lugar lejano.",
+				"en": "Journey to a distant place."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "viaje",
+						"en": "trip"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je prépare mon voyage.",
+					"es": "Preparo mi viaje.",
+					"en": "I'm planning my trip.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Le voyage dure deux jours.",
+					"es": "El viaje dura dos días.",
+					"en": "The trip lasts two days.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "depart",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "départ",
+			"gender": "m",
+			"article": "le",
+			"plural": "départs",
+			"translations": {
+				"es": "salida",
+				"en": "departure"
+			},
+			"definitions": {
+				"fr": "Moment où un trajet commence.",
+				"es": "Momento en que comienza un trayecto.",
+				"en": "Time when a journey begins."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "salida",
+						"en": "departure"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le départ est à six heures.",
+					"es": "La salida es a las seis.",
+					"en": "Departure is at six.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Quelle est l'heure de départ ?",
+					"es": "¿Cuál es la hora de salida?",
+					"en": "What's the departure time?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "arrivee",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "arrivée",
+			"gender": "f",
+			"article": "l'",
+			"plural": "arrivées",
+			"translations": {
+				"es": "llegada",
+				"en": "arrival"
+			},
+			"definitions": {
+				"fr": "Moment où l'on atteint sa destination.",
+				"es": "Momento en que se llega al destino.",
+				"en": "Time when someone reaches a destination."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "llegada",
+						"en": "arrival"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "L'arrivée est prévue à midi.",
+					"es": "La llegada está prevista para el mediodía.",
+					"en": "Arrival is expected at noon.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "J'attends l'arrivée du train.",
+					"es": "Espero la llegada del tren.",
+					"en": "I'm waiting for the train to arrive.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "horaires",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "horaires",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "plural",
+				"article": "les"
+			},
+			"translations": {
+				"es": "horarios",
+				"en": "timetable"
+			},
+			"definitions": {
+				"fr": "Liste des heures de départ et d'arrivée.",
+				"es": "Lista de horas de salida y llegada.",
+				"en": "List of departure and arrival times."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "horarios",
+						"en": "timetable"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je regarde les horaires du bus.",
+					"es": "Consulto los horarios del autobús.",
+					"en": "I check the bus timetable.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Les horaires changent le dimanche.",
+					"es": "Los horarios cambian los domingos.",
+					"en": "The timetable changes on Sundays.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "quai",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "quai",
+			"gender": "m",
+			"article": "le",
+			"plural": "quais",
+			"translations": {
+				"es": "andén",
+				"en": "platform"
+			},
+			"definitions": {
+				"fr": "Espace le long des voies où les voyageurs attendent le train.",
+				"es": "Zona junto a las vías donde los viajeros esperan el tren.",
+				"en": "Area beside the tracks where travellers wait for a train."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "andén",
+						"en": "platform"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le train arrive au quai numéro deux.",
+					"es": "El tren llega al andén número dos.",
+					"en": "The train arrives at platform two.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Je t'attends sur le quai.",
+					"es": "Te espero en el andén.",
+					"en": "I'm waiting for you on the platform.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "aller-simple",
+			"type": "phrase",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "aller simple",
+			"grammar": {
+				"kind": "nounPhrase",
+				"gender": "m",
+				"number": "singular",
+				"article": "l'",
+				"plural": "allers simples"
+			},
+			"translations": {
+				"es": "billete de ida",
+				"en": "one-way ticket"
+			},
+			"definitions": {
+				"fr": "Billet pour un trajet sans retour.",
+				"es": "Billete para un trayecto sin vuelta.",
+				"en": "Ticket for travel in one direction."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "billete de ida",
+						"en": "one-way ticket"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Un aller simple pour Lyon, s'il vous plaît.",
+					"es": "Un billete de ida a Lyon, por favor.",
+					"en": "A one-way ticket to Lyon, please.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "Combien coûte un aller simple ?",
+					"es": "¿Cuánto cuesta un billete de ida?",
+					"en": "How much is a one-way ticket?",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "aller-retour",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "aller-retour",
+			"gender": "m",
+			"article": "l'",
+			"plural": "allers-retours",
+			"translations": {
+				"es": "billete de ida y vuelta",
+				"en": "return ticket"
+			},
+			"definitions": {
+				"fr": "Billet pour aller à destination et revenir.",
+				"es": "Billete para ir a un destino y volver.",
+				"en": "Ticket for a journey to a place and back."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "billete de ida y vuelta",
+						"en": "return ticket"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Je voudrais un aller-retour pour Paris.",
+					"es": "Quisiera un billete de ida y vuelta a París.",
+					"en": "I'd like a return ticket to Paris.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "L'aller-retour coûte trente euros.",
+					"es": "El billete de ida y vuelta cuesta treinta euros.",
+					"en": "The return ticket costs thirty euros.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		},
+		{
+			"id": "conducteur",
+			"type": "noun",
+			"level": "a1",
+			"theme": "transport",
+			"status": "draft",
+			"word": "conducteur",
+			"gender": "m",
+			"article": "le",
+			"plural": "conducteurs",
+			"feminine": {
+				"word": "conductrice",
+				"article": "la",
+				"plural": "conductrices"
+			},
+			"translations": {
+				"es": "conductor / conductora",
+				"en": "driver"
+			},
+			"definitions": {
+				"fr": "Personne qui conduit un véhicule.",
+				"es": "Persona que conduce un vehículo.",
+				"en": "Person who drives a vehicle."
+			},
+			"synonyms": [],
+			"antonyms": [],
+			"images": [
+				{
+					"alt": {
+						"es": "conductor / conductora",
+						"en": "driver"
+					}
+				}
+			],
+			"examples": [
+				{
+					"fr": "Le conducteur ouvre la porte du bus.",
+					"es": "El conductor abre la puerta del autobús.",
+					"en": "The driver opens the bus door.",
+					"source": "ai",
+					"status": "draft"
+				},
+				{
+					"fr": "La conductrice du taxi connaît la ville.",
+					"es": "La conductora del taxi conoce la ciudad.",
+					"en": "The taxi driver knows the city.",
+					"source": "ai",
+					"status": "draft"
+				}
+			]
+		}
+	]
+}
